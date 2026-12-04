@@ -1,8 +1,8 @@
 # Selected-task API extension
 
-The API extension evaluates Jev and Claude 5.5 on the original complete sample of each completed target in Table 3. It does not add these models to the five-model suite, and the open-model results are unchanged. Requests reproduce the visible states, histories, legal options, environments, and seeds of the open-model runs. Closed-record replay verifies every saved request and response against the original sources and scorers, and no answered request is sent again.
+The API extension evaluates Jev and Claude 5.5 on the original complete sample of each completed target in Table 3. The API results retain separate readouts and model coverage. Requests reproduce the visible states, histories, legal options, environments, and seeds of the open-model runs. Closed-record replay verifies every saved request and response against the original sources and scorers, and no answered request is sent again.
 
-Jev 1.14 completes all 27 modes. Claude Haiku 5.5 completes 15 modes, Claude Sonnet 5.5 completes 3 (Bayesian urn, Restless bandit, Nonliteral number), and Claude Opus 5.5 completes 2 (Bayesian urn, Nonliteral number). The rows are in [results.json](../results/aggregate/results.json) with `model_access` set to `api`. Time and cost per target, and the cells that were not completed, are in [API_TIME_COST.md](API_TIME_COST.md).
+Jev 1.14 completes all 27 modes. The current release records 20 completed modes for Claude Haiku 5.5, 3 for Claude Sonnet 5.5 (Bayesian urn, Restless bandit, Nonliteral number), and 2 for Claude Opus 5.5 (Bayesian urn, Nonliteral number). The [latest score file](../results/latest/results.json) contains the results. The [December Haiku release notes](LATEST_RESULTS.md) describe the continuation conditions, and the [time and cost table](API_TIME_COST.md) retains the earlier timing snapshot.
 
 A cell without a value keeps its Table 3 marker.
 
@@ -26,7 +26,7 @@ Jev's multiple-cue row uses the full original prefix, so its `protocol` is `orig
 
 ## Claude 5.5
 
-The models are `claude-opus-5-5`, `claude-sonnet-5-5`, and `claude-haiku-5-5`, with adaptive thinking, summarized display, medium effort, and a 4,096-token output cap. No temperature, top-p, or top-k is sent. The answer is parsed from a single final line of the native text that must name one complete legal option key, and thinking is saved separately. A truncated answer or one without such a line is invalid and counts as wrong. In a closed-loop task an invalid answer ends its run, and a task with an incomplete run is marked part. This occurs in one of ten Restless runs and two of ten instrumental-learning runs for Haiku. Sonnet completes all ten Restless runs. Its separately elicited confidence reports are not used as action probabilities. Non-full Claude Horizon and WCST prefixes appear only in [SUPPLEMENTARY_CONTROLS.md](SUPPLEMENTARY_CONTROLS.md).
+The models are `claude-opus-5-5`, `claude-sonnet-5-5`, and `claude-haiku-5-5`, with adaptive thinking, summarized display, medium effort, and a standard 4,096-token output cap. The December Haiku WCST runs use the [separate caps and reissue protocol](LATEST_RESULTS.md). No temperature, top-p, or top-k is sent. The answer is parsed from a single final line of the native text that must name one complete legal option key, and thinking is saved separately. A truncated answer or one without such a line is invalid and counts as wrong. In a closed-loop task an invalid answer ends its run, and a task with an incomplete run is marked part. The first Haiku runs stopped on one Restless trajectory and two instrumental-learning trajectories. The [December release](LATEST_RESULTS.md) reports their completed continuations. Sonnet completes all ten Restless runs. Its separately elicited confidence reports are not used as action probabilities. Non-full Claude Horizon and WCST prefixes appear only in [SUPPLEMENTARY_CONTROLS.md](SUPPLEMENTARY_CONTROLS.md).
 
 ## Claude stated probabilities
 
@@ -78,7 +78,7 @@ These are complete nonliteral-number API targets, using the original 0 to 100 sc
 
 Sonnet completes all ten original 80-trial runs, with 800 actions and 800 separately elicited confidence reports. All 1,600 responses are valid, with zero truncations, and closed-record replay verifies the original states, questions, run, trial and phase identities, own-action histories, rewards, native requests and responses, parser, usage, and scoring. Its original post-step better-arm accuracy is 91.125%, mean reward is 58.992875, and original quadratic scoring rule is 0.896082. Mean confidence is 0.732088 and the original adjusted quadratic score is 0.919473. The original literal confidence scale remains 0 (guess) to 1 (very certain), including the source two-decimal prefix and 0.99 cap, and raw native reports are retained. These reports are not interpreted as native action probabilities or used to construct human-response NLL. Sonnet message-request round-trip P50 and P95 are 3.411 and 5.307 seconds, excluding token-count requests, and its usage-priced cost is US$9.9886 rather than an account invoice.
 
-The remaining Claude Restless requests were canceled after Jev completed. Haiku retains 1,508 of 1,600 responses, including one invalid final format and zero truncations, with nine complete 80-trial trajectories and one incomplete trajectory. Opus retains 436 valid responses with zero truncations. All saved records pass source verification, but neither model has a complete ten-run score. No incomplete trajectory is retried or filled with generated substitutes.
+The original Claude Restless batch stopped after Jev finished. The first Haiku batch contained nine complete 80-trial trajectories and interrupted one trajectory at an invalid confidence response. The December release retains that first reply, reissues the confidence response once, and continues with the original state and feedback. All ten Haiku trajectories are now complete. The Opus archive retains 436 valid responses from its original partial run.
 
 ### Jev and Haiku on the other tasks
 
@@ -86,7 +86,7 @@ Jev completes ten further human-history tasks and four autonomous tasks on their
 
 Jev's five largest targets (RLWM, stationary bandits, hybrid sampling, Mouselab autonomous and self-assessment) complete on their full samples in the same way.
 
-Haiku completes temporal discounting with 7 of 9 later-reward choices. Its other completed targets are listed in [API_TIME_COST.md](API_TIME_COST.md). Its instrumental-learning run is incomplete (8 of 10 runs) and is marked part.
+Haiku completes temporal discounting with 7 of 9 later-reward choices. Its original instrumental-learning batch completed eight of ten runs, and the December continuation completed all ten. See [the current instrumental result and reissue protocol](LATEST_RESULTS.md).
 
 ## Reference
 

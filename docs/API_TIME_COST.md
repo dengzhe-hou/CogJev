@@ -1,6 +1,6 @@
 # API decision time and cost
 
-These tables cover the targets of Table 3 that each API model completed on its full original sample. Each decision is one saved generation request, and calibration requests that count toward the full run are included.
+These tables retain the timing and cost snapshot from the original API batches. The [December Haiku score update](LATEST_RESULTS.md) records later completions separately. Each decision is one saved generation request, and calibration requests that count toward the full run are included.
 
 Latency is the client round trip of that request, so it includes network and provider service time. Jev was called through OpenRouter and Claude through the Anthropic API, so these times do not compare model speed. Claude times exclude the separate token count request. Quantiles use NumPy linear interpolation.
 

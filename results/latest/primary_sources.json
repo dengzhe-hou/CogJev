@@ -1,5 +1,5 @@
 {
-  "release_id": "seven-model-20261110",
+  "release_id": "seven-model-20261204",
   "paper_source_commit": "20bee5d394268ba2a7c109b0b5069d238da3b80f",
   "models": {
     "Laya": "laya",
@@ -5703,5 +5703,152 @@
     }
   ],
   "model_API_calls_for_export": 0,
-  "restricted_participant_transcripts": false
+  "restricted_participant_transcripts": false,
+  "snapshot_date": "2026-12-04",
+  "api_update": {
+    "model": "claude_haiku_5_5",
+    "label": "Haiku",
+    "paper_source_commit": "24bc8ecd800c7da8b6d61eedb6b63fc170846923",
+    "primary_points": [
+      {
+        "mode_key": "wcst:human_predictive",
+        "value": 0.8510610430527,
+        "n": 75,
+        "decisions": 12754,
+        "expected_printed": "0.851",
+        "source": "haiku_wcst_8192_20261204/one_retry_20261204/WCST_ONE_RETRY_ACCEPTANCE.json",
+        "source_field": "/prediction_with_at_most_one_retry_of_original_truncation/participant_mean_nll_original_epsilon",
+        "runtime_context": {
+          "readout": "stated probability",
+          "max_output_tokens": 8192
+        },
+        "notes": "Four-option JSON probabilities on all 12,754 decisions from 75 participants. NLL uses the original 1e-12 epsilon and equally weights participant means. One reissue is allowed for each initial truncation at the original cap."
+      },
+      {
+        "mode_key": "wcst:autonomous_generative",
+        "value": 0.6026864900777723,
+        "n": 75,
+        "decisions": 12754,
+        "expected_printed": "60.3",
+        "source": "haiku_wcst_8192_20261204/two_truncations_16384_20261204/AUTONOMOUS_CONTINUATION_ACCEPTANCE.json",
+        "source_field": "/original_metric_values_under_scoped_recovery/accuracy/participant_mean",
+        "runtime_context": {
+          "readout": "final legal option key",
+          "max_output_tokens": 8192,
+          "exception_max_output_tokens": 16384,
+          "exception_reissues": 2
+        },
+        "notes": "Complete 75-participant run with 12,754 decisions. Two remaining truncations were reissued at 16,384 tokens. The 97 subsequent decisions used 8,192 tokens. First replies are retained."
+      },
+      {
+        "mode_key": "nonstationary_bandit",
+        "value": 0.9125,
+        "n": 800,
+        "decisions": 800,
+        "expected_printed": "91.2",
+        "source": "haiku_restless_resume_20261204/CLOSED_SOURCE_ACCEPTANCE.json",
+        "source_field": "/result/haiku/official_scores/accuracy_post_step_original",
+        "runtime_context": {
+          "readout": "final legal option key",
+          "max_output_tokens": 4096,
+          "confidence_reissues": 1
+        },
+        "notes": "730 of 800 scored actions across ten 80-trial runs under the original post-step scorer. One invalid confidence response was reissued once at the original cap. First replies are retained."
+      },
+      {
+        "mode_key": "instrumental_learning",
+        "value": 0.9510416666666667,
+        "n": 960,
+        "decisions": 960,
+        "expected_printed": "95.1",
+        "source": "haiku_instrumental_resume_20261204/second_format_continuation_20261204/CLOSED_SOURCE_ACCEPTANCE.json",
+        "source_field": "/score/value",
+        "runtime_context": {
+          "readout": "final legal option key",
+          "max_output_tokens": 4096,
+          "choice_reissues": 4
+        },
+        "notes": "913 of 960 scored actions across ten complete runs. The original tie rule is retained. Four invalid choices were each reissued once at the original cap. First replies are retained."
+      },
+      {
+        "mode_key": "horizon:human_predictive",
+        "value": 0.38981806508734024,
+        "n": 6720,
+        "decisions": 6720,
+        "expected_printed": "0.390",
+        "source": "haiku_horizon_20261203/overleaf_update/HORIZON_NUMBERS.json",
+        "source_field": "/human_nll",
+        "runtime_context": {
+          "readout": "stated probability"
+        },
+        "notes": "Response-weighted NLL on 6,720 held-out choices across six human timelines. It uses stated JSON probabilities and the original 1e-8 epsilon."
+      },
+      {
+        "mode_key": "horizon:autonomous_generative",
+        "value": 0.8998271889400922,
+        "n": 34720,
+        "decisions": 34720,
+        "expected_printed": "90.0",
+        "source": "haiku_horizon_20261203/overleaf_update/HORIZON_NUMBERS.json",
+        "source_field": "/optimal_percent",
+        "runtime_context": {
+          "readout": "final legal option key"
+        },
+        "notes": "31,242 of 34,720 free choices select the arm with the higher expected reward across 31 timelines. Each history uses the response to the model's own choice."
+      }
+    ],
+    "additional_metrics": [
+      {
+        "mode_key": "horizon:autonomous_generative",
+        "metric": "reward",
+        "metric_variant": "mean_reward_free",
+        "target": "realized_reward",
+        "unit": "task_specific_reward_units",
+        "value": 56.59063940092166,
+        "source_field": "/reward_mean"
+      },
+      {
+        "mode_key": "wcst:autonomous_generative",
+        "metric": "perseveration_error",
+        "metric_variant": "perseveration_error",
+        "target": "source_perseveration_error",
+        "unit": "fraction",
+        "value": 0.01632929085978777,
+        "source_field": "/original_metric_values_under_scoped_recovery/perseveration_error/participant_mean"
+      },
+      {
+        "mode_key": "wcst:autonomous_generative",
+        "metric": "set_loss_error",
+        "metric_variant": "set_loss_error",
+        "target": "source_set_loss_error",
+        "unit": "fraction",
+        "value": 0.006401176099609906,
+        "source_field": "/original_metric_values_under_scoped_recovery/set_loss_error/participant_mean"
+      }
+    ],
+    "restless_reversal_windows": {
+      "weighting": "Mean of offset-level pre-step better-arm choice proportions over the same ten environment seeds.",
+      "source_field": "/result",
+      "rows": [
+        {
+          "first_offset": 0,
+          "last_offset": 4,
+          "haiku": 0.84,
+          "sonnet": 0.8466666666666667
+        },
+        {
+          "first_offset": 5,
+          "last_offset": 14,
+          "haiku": 1,
+          "sonnet": 1
+        },
+        {
+          "first_offset": 15,
+          "last_offset": 19,
+          "haiku": 0.9166666666666666,
+          "sonnet": 0.9633333333333334
+        }
+      ]
+    }
+  }
 }

@@ -23,6 +23,42 @@ def save(path, value):
     path.write_text(json.dumps(value, ensure_ascii=False, indent=2, allow_nan=False) + '\n')
 
 
+
+def apply_api_update(aggregate, targets, originals, sources):
+    """Replace the archived API table cells with the accepted manuscript values."""
+    update = sources['api_update']
+    model, label = update['model'], update['label']
+    primary = {}
+    for index, point in enumerate(update['primary_points']):
+        key = point['mode_key']
+        target = targets[key]
+        row = originals[target['cells'][label]['row_id']]
+        assert row['model'] == model and row['mode_key'] == key, (model, key)
+        row.pop('table2_marker', None)
+        row.update(value=point['value'], value_raw=str(point['value']), n=point['n'],
+                   n_raw=str(point['n']), value_status='finite', status='available_full_protocol',
+                   model_access='api', release_id=sources['release_id'], notes=point['notes'],
+                   runtime_context={'device': 'provider_hosted', **point['runtime_context']},
+                   source={'asset': 'primary_sources.json', 'source_field': f'/api_update/primary_points/{index}',
+                           'retained_source': point['source'], 'retained_field': point['source_field'],
+                           'paper_source_commit': update['paper_source_commit']})
+        precision = len(target['cells']['Uniform']['printed'].split('.')[-1])
+        selected = cell(row, 'results.json', '%' in target['primary_target'], precision)
+        assert selected['printed'].removesuffix('s') == point['expected_printed'], (key, selected)
+        target['cells'][label] = selected
+        primary[key] = row
+
+    for index, point in enumerate(update['additional_metrics']):
+        base = primary[point['mode_key']]
+        context = {key: point[key] for key in ('metric', 'metric_variant', 'target', 'unit')}
+        source = {**base['source'], 'source_field': f'/api_update/additional_metrics/{index}',
+                  'retained_field': point['source_field']}
+        aggregate['rows'].append({**base, **context,
+                                  'row_id': f"latest/{model}/{base['mode_key']}/{point['metric']}",
+                                  'value': point['value'], 'value_raw': str(point['value']),
+                                  'source': source})
+    return len(primary)
+
 def build():
     sources = load(LATEST / 'primary_sources.json')
     controls = load(LATEST / 'readout_sources.json')['rows']
@@ -55,6 +91,7 @@ def build():
         selected = cell(row, 'results.json', percent, precision)
         assert selected['printed'] == point['expected_printed'], (point['mode_key'], label, selected)
         target['cells'][label] = selected
+    api_count = apply_api_update(aggregate, targets, originals, sources)
     for target in table['rows']:
         cells = target['cells']
         if target['direction']:
@@ -96,11 +133,11 @@ def build():
         aggregate['rows'].append(row)
     aggregate['model_labels'].update(nox4b='Decision-2.0-Nox-4B', clm8b='CLM-v0.1-8B')
     aggregate['historical_aggregate_snapshot_utc'] = aggregate.pop('snapshot_utc')
-    aggregate.update(release_id=sources['release_id'], snapshot_date='2026-11-10',
+    aggregate.update(release_id=sources['release_id'], snapshot_date=sources['snapshot_date'],
                      primary_model_count=7, primary_row_ids=primary_ids,
-                     scope='Seven-model primary release and accepted shared-readout controls. Historical additional aggregate rows remain source-linked.',
+                     scope='Seven-model primary scores, selected-task API updates and accepted shared-readout controls. Other aggregate rows retain their historical sources.',
                      row_count=len(aggregate['rows']))
-    table.update(description='Latest seven-model primary scores, checked against the accepted manuscript table. The original arXiv table remains under results/aggregate/.',
+    table.update(description='Latest seven-model primary scores and selected-task API results. Checked against the accepted manuscript table.',
                  release_id=sources['release_id'], columns=['Uniform', *models, 'Jev', 'Opus', 'Sonnet', 'Haiku', 'Reference'])
     save(LATEST / 'results.json', aggregate)
     save(LATEST / 'table2.json', table)
@@ -116,7 +153,8 @@ def build():
         for row in table['rows']:
             writer.writerow([row['domain'], row['table2_row'], row['primary_target'], row['direction'],
                              *(row['cells'][name]['printed'] for name in table['columns'])])
-    print(f"Built {len(primary_ids)} primary scores, {len(controls)} readout metrics, and 27 table rows.")
+    print(f"Built {len(primary_ids)} open-model primary scores, {api_count} refreshed API cells, "
+          f"{len(controls)} readout metrics, and 27 table rows.")
 
 
 if __name__ == '__main__':

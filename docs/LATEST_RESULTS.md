@@ -1,8 +1,8 @@
 # Seven-model results
 
-The active website release is `seven-model-20261110`. It contains Laya, Intern-Decision-4B, Llama-3.1-8B-Instruct, Minitaur8B, Qwen3.5-4B, Decision-2.0-Nox-4B and CLM-v0.1-8B. All seven cover 24 tasks and 27 primary evaluation modes. These are retained, accepted results, not new inference for this release.
+The active website release is `seven-model-20261204`. It contains Laya, Intern-Decision-4B, Llama-3.1-8B-Instruct, Minitaur8B, Qwen3.5-4B, Decision-2.0-Nox-4B and CLM-v0.1-8B. All seven cover 24 tasks and 27 primary evaluation modes. These are retained, accepted results, not new inference for this release.
 
-The [main score table](../results/latest/table2.csv) contains all 189 open-model primary scores and keeps the existing API and reference columns. Every open-model cell was checked at the manuscript's displayed precision against the current accepted table. The original five-model arXiv aggregate and table remain unchanged under [results/aggregate](../results/aggregate/). The current website uses [results/latest](../results/latest/). The arXiv paper and separately maintained dataset mirrors have their own release history.
+The [main score table](../results/latest/table2.csv) contains all 189 open-model primary scores and the current selected-task API and reference scores. Every open-model cell was checked at the manuscript's displayed precision against the current accepted table. The original five-model arXiv aggregate and table remain unchanged under [results/aggregate](../results/aggregate/). The current website uses [results/latest](../results/latest/). The arXiv paper and separately maintained dataset mirrors have their own release history.
 
 ## Rebuild the release
 
@@ -11,9 +11,26 @@ python scripts/build_latest_results.py
 python scripts/build_homepage.py
 ```
 
-The first command reads accepted aggregate inputs and writes current JSON and CSV files. It checks all 189 displayed primary scores against their retained table definitions. It also exports 70 existing Horizon and WCST readout metrics. Neither command loads a model, obtains participant records or calls a provider. The homepage builder additionally requires the `markdown` package.
+The first command reads accepted aggregate inputs and writes current JSON and CSV files. It checks the 189 open-model and six updated Haiku table cells against their manuscript values. It also exports the 70 existing Horizon and WCST legal-readout metrics. Neither command loads a model, obtains participant records or calls a provider. The homepage builder additionally requires the `markdown` package.
 
 Each current row retains its original target, unit and aggregation. Accuracy is stored as a fraction even when a table prints a percentage. Positive infinite NLL remains `Infinity`. Temporal discounting remains a preference with no better direction. Bold and underlining in the main table mark the best and second-best open-model scores before rounding, including ties. They do not imply statistical significance.
+
+## December Haiku 5.5 scores
+
+The accepted score inputs are in [primary_sources.json](../results/latest/primary_sources.json). The source fields record the original scorer and the manuscript commit. The table uses the manuscript's displayed precision. The suffix **s** marks NLL from stated JSON probabilities.
+
+| Task mode | Score | Coverage |
+| --- | ---: | --- |
+| Horizon human prediction | NLL 0.390 | 6,720 choices from 6 participants |
+| Horizon autonomous | 90.0% optimal choices and mean reward 56.59 | 34,720 decisions on 31 timelines |
+| WCST human prediction | NLL 0.851 | 12,754 decisions from 75 participants |
+| WCST autonomous | 60.3% accuracy, 1.63% perseveration error and 0.64% set-loss error | 12,754 decisions from 75 participants |
+| Restless bandit | 91.2% correct choices | 730 of 800 actions across 10 runs |
+| Instrumental learning | 95.1% correct choices | 913 of 960 actions across 10 runs |
+
+Horizon NLL is response-weighted. Both WCST modes use participant means. WCST NLL uses the original 1e-12 epsilon. Haiku WCST reissued eleven initial truncations once at 8,192 tokens. Two remaining interruptions in autonomous runs used 16,384 tokens for the reissue, followed by 97 decisions at 8,192.
+
+Restless keeps the original post-step score in Table 3. The reversal comparison uses the pre-step better arm and gives each offset equal weight. Haiku scores 84.0% at offsets 0 to 4, 100% at 5 to 14, and 91.7% at 15 to 19. Restless reissued one invalid confidence response, and instrumental learning reissued four invalid choices once each at the original 4,096-token cap. The first responses were retained for all reissues.
 
 ## Readout comparisons
 

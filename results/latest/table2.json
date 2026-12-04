@@ -1,5 +1,5 @@
 {
-  "description": "Latest seven-model primary scores, checked against the accepted manuscript table. The original arXiv table remains under results/aggregate/.",
+  "description": "Latest seven-model primary scores and selected-task API results. Checked against the accepted manuscript table.",
   "columns": [
     "Uniform",
     "Laya",
@@ -1231,11 +1231,11 @@
           "n": null
         },
         "Haiku": {
-          "printed": "n.a.",
+          "printed": "0.851s",
           "file": "results.json",
           "row_id": "a00040",
-          "value_raw": "",
-          "n": null
+          "value_raw": "0.8510610430527",
+          "n": 75
         },
         "Reference": {
           "printed": "0.840",
@@ -1354,11 +1354,11 @@
           "n": null
         },
         "Haiku": {
-          "printed": "n.f.",
+          "printed": "60.3",
           "file": "results.json",
           "row_id": "a00044",
-          "value_raw": "",
-          "n": null
+          "value_raw": "0.6026864900777723",
+          "n": 75
         },
         "Reference": {
           "printed": "48.9",
@@ -1477,11 +1477,11 @@
           "n": 800
         },
         "Haiku": {
-          "printed": "part.",
+          "printed": "91.2",
           "file": "results.json",
           "row_id": "a00048",
-          "value_raw": "",
-          "n": null
+          "value_raw": "0.9125",
+          "n": 800
         },
         "Reference": {
           "printed": "68.8",
@@ -1600,11 +1600,11 @@
           "n": null
         },
         "Haiku": {
-          "printed": "part.",
+          "printed": "95.1",
           "file": "results.json",
           "row_id": "a00052",
-          "value_raw": "",
-          "n": null
+          "value_raw": "0.9510416666666667",
+          "n": 960
         },
         "Reference": {
           "printed": "94.9",
@@ -1846,11 +1846,11 @@
           "n": null
         },
         "Haiku": {
-          "printed": "n.f.",
+          "printed": "90.0",
           "file": "results.json",
           "row_id": "a00060",
-          "value_raw": "",
-          "n": null
+          "value_raw": "0.8998271889400922",
+          "n": 34720
         },
         "Reference": {
           "printed": "74.6",
@@ -3317,5 +3317,5 @@
       }
     }
   ],
-  "release_id": "seven-model-20261110"
+  "release_id": "seven-model-20261204"
 }

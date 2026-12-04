@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "scope": "Seven-model primary release and accepted shared-readout controls. Historical additional aggregate rows remain source-linked.",
-  "row_count": 2085,
+  "scope": "Seven-model primary scores, selected-task API updates and accepted shared-readout controls. Other aggregate rows retain their historical sources.",
+  "row_count": 2088,
   "model_labels": {
     "laya": "Laya English",
     "intern_decision_4b": "Intern-Decision-4B",
@@ -296,7 +296,7 @@
       "runtime_context": {
         "device": "cuda:0"
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "bayesian_urn_inference"
     },
     {
@@ -633,7 +633,7 @@
       "runtime_context": {
         "device": "cuda:0"
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "bayesian_urn_inference"
     },
     {
@@ -970,7 +970,7 @@
       "runtime_context": {
         "device": "cuda:0"
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "bayesian_urn_inference"
     },
     {
@@ -1307,7 +1307,7 @@
       "runtime_context": {
         "device": "cuda:0"
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "bayesian_urn_inference"
     },
     {
@@ -1644,7 +1644,7 @@
       "runtime_context": {
         "device": "cuda:0"
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "bayesian_urn_inference"
     },
     {
@@ -2362,7 +2362,7 @@
         "device": "cuda:0",
         "batch_size": 1
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "multiple_cue_judgment"
     },
     {
@@ -4694,7 +4694,7 @@
         "device": "cuda:0",
         "batch_size": 1
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "multiple_cue_judgment"
     },
     {
@@ -7491,7 +7491,7 @@
         "device": "cuda:0",
         "batch_size": 1
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "multiple_cue_judgment"
     },
     {
@@ -9141,7 +9141,7 @@
         "device": "cuda:0",
         "batch_size": 1
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "multiple_cue_judgment"
     },
     {
@@ -10853,7 +10853,7 @@
         "device": "cuda:0",
         "batch_size": 1
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "multiple_cue_judgment"
     },
     {
@@ -12007,7 +12007,7 @@
         "device": "cuda:0",
         "batch_size": 1
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "multi_attribute_choice"
     },
     {
@@ -12262,7 +12262,7 @@
         "device": "cuda:0",
         "batch_size": 1
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "multi_attribute_choice"
     },
     {
@@ -12517,7 +12517,7 @@
         "device": "cuda:0",
         "batch_size": 1
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "multi_attribute_choice"
     },
     {
@@ -12772,7 +12772,7 @@
         "device": "cuda:0",
         "batch_size": 1
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "multi_attribute_choice"
     },
     {
@@ -13027,7 +13027,7 @@
         "device": "cuda:0",
         "batch_size": 1
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "multi_attribute_choice"
     },
     {
@@ -13459,7 +13459,7 @@
       "runtime_context": {
         "device": "cuda:0"
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "probability_coherence_judgment"
     },
     {
@@ -13617,7 +13617,7 @@
         "device": "cuda:0",
         "batch_size": 1
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "shj_category_learning"
     },
     {
@@ -13872,7 +13872,7 @@
         "device": "cuda:0",
         "batch_size": 1
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "shj_category_learning"
     },
     {
@@ -14127,7 +14127,7 @@
         "device": "cuda:0",
         "batch_size": 1
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "shj_category_learning"
     },
     {
@@ -14382,7 +14382,7 @@
         "device": "cuda:0",
         "batch_size": 1
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "shj_category_learning"
     },
     {
@@ -14637,7 +14637,7 @@
         "device": "cuda:0",
         "batch_size": 1
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "shj_category_learning"
     },
     {
@@ -14892,7 +14892,7 @@
         "device": "cuda:0",
         "batch_size": 1
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "medin_category_learning"
     },
     {
@@ -15860,7 +15860,7 @@
         "device": "cuda:0",
         "batch_size": 1
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "medin_category_learning"
     },
     {
@@ -16828,7 +16828,7 @@
         "device": "cuda:0",
         "batch_size": 1
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "medin_category_learning"
     },
     {
@@ -17796,7 +17796,7 @@
         "device": "cuda:0",
         "batch_size": 1
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "medin_category_learning"
     },
     {
@@ -18764,7 +18764,7 @@
         "device": "cuda:0",
         "batch_size": 1
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "medin_category_learning"
     },
     {
@@ -19732,7 +19732,7 @@
         "device": "cuda:0",
         "batch_size": 1
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "weather_prediction"
     },
     {
@@ -20111,7 +20111,7 @@
         "device": "cuda:0",
         "batch_size": 1
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "weather_prediction"
     },
     {
@@ -20490,7 +20490,7 @@
         "device": "cuda:0",
         "batch_size": 1
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "weather_prediction"
     },
     {
@@ -20869,7 +20869,7 @@
         "device": "cuda:0",
         "batch_size": 1
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "weather_prediction"
     },
     {
@@ -21248,7 +21248,7 @@
         "device": "cuda:0",
         "batch_size": 1
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "weather_prediction"
     },
     {
@@ -21658,7 +21658,7 @@
         "device": "cuda:0",
         "batch_size": 1
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "rlwm"
     },
     {
@@ -21913,7 +21913,7 @@
         "device": "cuda:0",
         "batch_size": 1
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "rlwm"
     },
     {
@@ -22168,7 +22168,7 @@
         "device": "cuda:0",
         "batch_size": 1
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "rlwm"
     },
     {
@@ -22392,7 +22392,7 @@
         "device": "cuda:0",
         "batch_size": 1
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "recent_probes"
     },
     {
@@ -22771,7 +22771,7 @@
         "device": "cuda:0",
         "batch_size": 1
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "recent_probes"
     },
     {
@@ -23150,7 +23150,7 @@
         "device": "cuda:0",
         "batch_size": 1
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "recent_probes"
     },
     {
@@ -23529,7 +23529,7 @@
         "device": "cuda:0",
         "batch_size": 1
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "recent_probes"
     },
     {
@@ -23908,7 +23908,7 @@
         "device": "cuda:0",
         "batch_size": 1
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "recent_probes"
     },
     {
@@ -24284,7 +24284,7 @@
         "original_scorer": "src/wcst_task.py metrics/generative/accuracy/participant_mean; Uniform 1/4"
       },
       "runtime_context": {},
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "wcst:autonomous_generative"
     },
     {
@@ -24459,7 +24459,7 @@
         "original_scorer": "src/wcst_task.py metrics/predictive/human_nll_legal/participant_mean; Uniform log 4"
       },
       "runtime_context": {},
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "wcst:human_predictive"
     },
     {
@@ -24914,7 +24914,7 @@
         "original_scorer": "src/wcst_task.py metrics/generative/accuracy/participant_mean; Uniform 1/4"
       },
       "runtime_context": {},
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "wcst:autonomous_generative"
     },
     {
@@ -25089,7 +25089,7 @@
         "original_scorer": "src/wcst_task.py metrics/predictive/human_nll_legal/participant_mean; Uniform log 4"
       },
       "runtime_context": {},
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "wcst:human_predictive"
     },
     {
@@ -25600,7 +25600,7 @@
         "original_scorer": "src/wcst_task.py metrics/generative/accuracy/participant_mean; Uniform 1/4"
       },
       "runtime_context": {},
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "wcst:autonomous_generative"
     },
     {
@@ -25775,7 +25775,7 @@
         "original_scorer": "src/wcst_task.py metrics/predictive/human_nll_legal/participant_mean; Uniform log 4"
       },
       "runtime_context": {},
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "wcst:human_predictive"
     },
     {
@@ -26288,7 +26288,7 @@
       "runtime_context": {
         "device": "cuda:1"
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "nonstationary_bandit"
     },
     {
@@ -26625,7 +26625,7 @@
       "runtime_context": {
         "device": "cuda:0"
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "nonstationary_bandit"
     },
     {
@@ -26962,7 +26962,7 @@
       "runtime_context": {
         "device": "cuda:1"
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "nonstationary_bandit"
     },
     {
@@ -27299,7 +27299,7 @@
       "runtime_context": {
         "device": "cuda:0"
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "nonstationary_bandit"
     },
     {
@@ -27636,7 +27636,7 @@
       "runtime_context": {
         "device": "cuda:0"
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "nonstationary_bandit"
     },
     {
@@ -28753,7 +28753,7 @@
       "runtime_context": {
         "device": "cuda:0"
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "horizon:human_predictive"
     },
     {
@@ -28940,7 +28940,7 @@
       "runtime_context": {
         "device": "cuda:0"
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "horizon:human_predictive"
     },
     {
@@ -29095,7 +29095,7 @@
         "original_scorer": "src/horizon_scoring.py legal NLL eps 1e-8 response-weighted; Uniform log 2"
       },
       "runtime_context": {},
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "horizon:human_predictive"
     },
     {
@@ -29214,7 +29214,7 @@
         "original_scorer": "src/horizon_scoring.py legal NLL eps 1e-8 response-weighted; Uniform log 2"
       },
       "runtime_context": {},
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "horizon:human_predictive"
     },
     {
@@ -29335,7 +29335,7 @@
       "runtime_context": {
         "device": "cuda:0"
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "horizon:human_predictive"
     },
     {
@@ -32458,7 +32458,7 @@
         "original_scorer": "src/paper_hybrid_predictive.py action_nll_unsmoothed response-weighted; Uniform log 4"
       },
       "runtime_context": {},
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "hybrid_information_sampling"
     },
     {
@@ -32577,7 +32577,7 @@
         "original_scorer": "src/paper_hybrid_predictive.py action_nll_unsmoothed response-weighted; Uniform log 4"
       },
       "runtime_context": {},
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "hybrid_information_sampling"
     },
     {
@@ -32696,7 +32696,7 @@
         "original_scorer": "src/paper_hybrid_predictive.py action_nll_unsmoothed response-weighted; Uniform log 4"
       },
       "runtime_context": {},
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "hybrid_information_sampling"
     },
     {
@@ -32815,7 +32815,7 @@
         "original_scorer": "src/paper_hybrid_predictive.py action_nll_unsmoothed response-weighted; Uniform log 4"
       },
       "runtime_context": {},
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "hybrid_information_sampling"
     },
     {
@@ -32934,7 +32934,7 @@
         "original_scorer": "src/paper_hybrid_predictive.py action_nll_unsmoothed response-weighted; Uniform log 4"
       },
       "runtime_context": {},
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "hybrid_information_sampling"
     },
     {
@@ -33027,7 +33027,7 @@
       "runtime_context": {
         "device": "cuda:0"
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "mouselab_tree:human_predictive"
     },
     {
@@ -33244,7 +33244,7 @@
       "runtime_context": {
         "device": "cuda:0"
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "mouselab_tree:autonomous_generative"
     },
     {
@@ -33281,7 +33281,7 @@
       "runtime_context": {
         "device": "cuda:0"
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "mouselab_tree:human_predictive"
     },
     {
@@ -33378,7 +33378,7 @@
       "runtime_context": {
         "device": "cuda:0"
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "mouselab_tree:human_predictive"
     },
     {
@@ -33565,7 +33565,7 @@
       "runtime_context": {
         "device": "cuda:0"
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "mouselab_tree:autonomous_generative"
     },
     {
@@ -33602,7 +33602,7 @@
       "runtime_context": {
         "device": "cuda:0"
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "mouselab_tree:human_predictive"
     },
     {
@@ -33789,7 +33789,7 @@
       "runtime_context": {
         "device": "cuda:1"
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "mouselab_tree:autonomous_generative"
     },
     {
@@ -33826,7 +33826,7 @@
       "runtime_context": {
         "device": "cuda:0"
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "mouselab_tree:human_predictive"
     },
     {
@@ -34013,7 +34013,7 @@
       "runtime_context": {
         "device": "cuda:0"
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "bart"
     },
     {
@@ -34140,7 +34140,7 @@
       "runtime_context": {
         "device": "cuda:0"
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "bart"
     },
     {
@@ -34267,7 +34267,7 @@
       "runtime_context": {
         "device": "cuda:0"
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "bart"
     },
     {
@@ -34394,7 +34394,7 @@
       "runtime_context": {
         "device": "cuda:0"
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "bart"
     },
     {
@@ -34521,7 +34521,7 @@
       "runtime_context": {
         "device": "cuda:0"
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "bart"
     },
     {
@@ -35068,7 +35068,7 @@
       "runtime_context": {
         "device": "cuda:0"
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "two_step"
     },
     {
@@ -35195,7 +35195,7 @@
       "runtime_context": {
         "device": "cuda:1"
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "two_step"
     },
     {
@@ -35322,7 +35322,7 @@
       "runtime_context": {
         "device": "cuda:0"
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "two_step"
     },
     {
@@ -35449,7 +35449,7 @@
       "runtime_context": {
         "device": "cuda:0"
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "two_step"
     },
     {
@@ -35576,7 +35576,7 @@
       "runtime_context": {
         "device": "cuda:1"
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "two_step"
     },
     {
@@ -35675,7 +35675,7 @@
         "device": "cuda:1",
         "batch_size": 1
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "false_belief_story_qa"
     },
     {
@@ -35992,7 +35992,7 @@
         "device": "cuda:0",
         "batch_size": 1
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "false_belief_story_qa"
     },
     {
@@ -36309,7 +36309,7 @@
         "device": "cuda:0",
         "batch_size": 1
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "false_belief_story_qa"
     },
     {
@@ -36595,7 +36595,7 @@
         "device": "cuda:1",
         "batch_size": 1
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "politeness_pragmatics"
     },
     {
@@ -36912,7 +36912,7 @@
         "device": "cuda:0",
         "batch_size": 1
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "politeness_pragmatics"
     },
     {
@@ -37229,7 +37229,7 @@
         "device": "cuda:0",
         "batch_size": 1
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "politeness_pragmatics"
     },
     {
@@ -37546,7 +37546,7 @@
         "device": "cuda:1",
         "batch_size": 1
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "pragmatic_language_interpretation"
     },
     {
@@ -37770,7 +37770,7 @@
         "device": "cuda:0",
         "batch_size": 1
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "pragmatic_language_interpretation"
     },
     {
@@ -37994,7 +37994,7 @@
         "device": "cuda:0",
         "batch_size": 1
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "pragmatic_language_interpretation"
     },
     {
@@ -38559,7 +38559,7 @@
         "device": "cuda:1",
         "batch_size": 1
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "nonliteral_number_interpretation"
     },
     {
@@ -38938,7 +38938,7 @@
         "device": "cuda:0",
         "batch_size": 1
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "nonliteral_number_interpretation"
     },
     {
@@ -39317,7 +39317,7 @@
         "device": "cuda:0",
         "batch_size": 1
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "nonliteral_number_interpretation"
     },
     {
@@ -39534,7 +39534,7 @@
       "runtime_context": {
         "device": "cuda:1"
       },
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "performance_self_assessment"
     },
     {
@@ -40287,7 +40287,7 @@
         "original_scorer": "src/rlwm_typed.py / psych_extended.summarize strict correct/n (invalid counts as not correct); Uniform 1/K_i"
       },
       "runtime_context": {},
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "rlwm"
     },
     {
@@ -40546,7 +40546,7 @@
         "original_scorer": "src/psych_social_tasks.py human_response_weighted_mean_nll (weights human_response_count); Uniform log len(options) with same weights"
       },
       "runtime_context": {},
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "politeness_pragmatics"
     },
     {
@@ -40833,7 +40833,7 @@
         "original_scorer": "src/psych_social_tasks.py human_response_weighted_mean_nll; Uniform log len(options)"
       },
       "runtime_context": {},
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "pragmatic_language_interpretation"
     },
     {
@@ -41344,7 +41344,7 @@
         "original_scorer": "src/psych_social_tasks.py absolute_error_to_human_mean_mean; Uniform (h^2+(100-h)^2)/200"
       },
       "runtime_context": {},
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "nonliteral_number_interpretation"
     },
     {
@@ -41407,7 +41407,7 @@
         "original_scorer": "src/psych_social_tasks.py original_answer_exact_match_mean; Uniform 1/len(options)"
       },
       "runtime_context": {},
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "false_belief_story_qa"
     },
     {
@@ -41750,7 +41750,7 @@
         "original_scorer": "src/four_task_interfaces.py groups/all/mean_typed_nll (+inf if any zero); Uniform log K_i"
       },
       "runtime_context": {},
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "performance_self_assessment"
     },
     {
@@ -43185,7 +43185,7 @@
         "original_scorer": "metric_completion_20261026 saved_output_metrics accuracy, every tied maximum optimal; Uniform tied-max fraction /2 (compute_table2_analytic_controls_20261029.py)"
       },
       "runtime_context": {},
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "instrumental_learning"
     },
     {
@@ -43220,7 +43220,7 @@
         "original_scorer": "metric_completion_20261026 saved_output_metrics accuracy, every tied maximum optimal; Uniform tied-max fraction /2 (compute_table2_analytic_controls_20261029.py)"
       },
       "runtime_context": {},
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "instrumental_learning"
     },
     {
@@ -43255,7 +43255,7 @@
         "original_scorer": "metric_completion_20261026 saved_output_metrics accuracy, every tied maximum optimal; Uniform tied-max fraction /2 (compute_table2_analytic_controls_20261029.py)"
       },
       "runtime_context": {},
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "instrumental_learning"
     },
     {
@@ -43290,7 +43290,7 @@
         "original_scorer": "metric_completion_20261026 saved_output_metrics accuracy, every tied maximum optimal; Uniform tied-max fraction /2 (compute_table2_analytic_controls_20261029.py)"
       },
       "runtime_context": {},
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "instrumental_learning"
     },
     {
@@ -43325,7 +43325,7 @@
         "original_scorer": "metric_completion_20261026 saved_output_metrics accuracy, every tied maximum optimal; Uniform tied-max fraction /2 (compute_table2_analytic_controls_20261029.py)"
       },
       "runtime_context": {},
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "instrumental_learning"
     },
     {
@@ -43360,7 +43360,7 @@
         "original_scorer": "metric_completion_20261026 accuracy: free choices, strict greater latent mean; Uniform 1/2"
       },
       "runtime_context": {},
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "horizon:autonomous_generative"
     },
     {
@@ -43423,7 +43423,7 @@
         "original_scorer": "metric_completion_20261026 accuracy: free choices, strict greater latent mean; Uniform 1/2"
       },
       "runtime_context": {},
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "horizon:autonomous_generative"
     },
     {
@@ -43486,7 +43486,7 @@
         "original_scorer": "metric_completion_20261026 accuracy: free choices, strict greater latent mean; Uniform 1/2"
       },
       "runtime_context": {},
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "horizon:autonomous_generative"
     },
     {
@@ -43549,7 +43549,7 @@
         "original_scorer": "closeout_bandit_metrics.py: mean over all steps of chosen arm latent mean == max; Uniform per condition #max/#arms (analytic controls)"
       },
       "runtime_context": {},
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "stationary_multiarmed_bandit"
     },
     {
@@ -43584,7 +43584,7 @@
         "original_scorer": "closeout_bandit_metrics.py: mean over all steps of chosen arm latent mean == max; Uniform per condition #max/#arms (analytic controls)"
       },
       "runtime_context": {},
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "stationary_multiarmed_bandit"
     },
     {
@@ -43619,7 +43619,7 @@
         "original_scorer": "closeout_bandit_metrics.py: mean over all steps of chosen arm latent mean == max; Uniform per condition #max/#arms (analytic controls)"
       },
       "runtime_context": {},
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "stationary_multiarmed_bandit"
     },
     {
@@ -44214,7 +44214,7 @@
         "original_scorer": "src/wcst_task.py metrics/generative/accuracy/participant_mean; Uniform 1/4"
       },
       "runtime_context": {},
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "wcst:autonomous_generative"
     },
     {
@@ -44333,7 +44333,7 @@
         "original_scorer": "src/wcst_task.py metrics/predictive/human_nll_legal/participant_mean; Uniform log 4"
       },
       "runtime_context": {},
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "wcst:human_predictive"
     },
     {
@@ -45404,7 +45404,7 @@
         "original_scorer": "src/wcst_task.py metrics/generative/accuracy/participant_mean; Uniform 1/4"
       },
       "runtime_context": {},
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "wcst:autonomous_generative"
     },
     {
@@ -45523,7 +45523,7 @@
         "original_scorer": "src/wcst_task.py metrics/predictive/human_nll_legal/participant_mean; Uniform log 4"
       },
       "runtime_context": {},
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "wcst:human_predictive"
     },
     {
@@ -45838,7 +45838,7 @@
         "original_scorer": "src/rlwm_typed.py / psych_extended.summarize strict correct/n (invalid counts as not correct); Uniform 1/K_i"
       },
       "runtime_context": {},
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "rlwm"
     },
     {
@@ -46125,7 +46125,7 @@
         "original_scorer": "src/psych_social_tasks.py original_answer_exact_match_mean; Uniform 1/len(options)"
       },
       "runtime_context": {},
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "false_belief_story_qa"
     },
     {
@@ -46328,7 +46328,7 @@
         "original_scorer": "src/psych_social_tasks.py human_response_weighted_mean_nll (weights human_response_count); Uniform log len(options) with same weights"
       },
       "runtime_context": {},
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "politeness_pragmatics"
     },
     {
@@ -46615,7 +46615,7 @@
         "original_scorer": "src/psych_social_tasks.py human_response_weighted_mean_nll; Uniform log len(options)"
       },
       "runtime_context": {},
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "pragmatic_language_interpretation"
     },
     {
@@ -47493,7 +47493,7 @@
         "original_scorer": "src/four_task_interfaces.py groups/all/mean_numeric_absolute_error; Uniform (h(h+1)+(100-h)(101-h))/202 (compute_table2_analytic_controls_20261029.py)"
       },
       "runtime_context": {},
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "probability_coherence_judgment"
     },
     {
@@ -47780,7 +47780,7 @@
         "original_scorer": "src/four_task_interfaces.py groups/all/mean_numeric_absolute_error; Uniform (h(h+1)+(100-h)(101-h))/202 (compute_table2_analytic_controls_20261029.py)"
       },
       "runtime_context": {},
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "probability_coherence_judgment"
     },
     {
@@ -48067,7 +48067,7 @@
         "original_scorer": "src/four_task_interfaces.py groups/all/mean_numeric_absolute_error; Uniform (h(h+1)+(100-h)(101-h))/202 (compute_table2_analytic_controls_20261029.py)"
       },
       "runtime_context": {},
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "probability_coherence_judgment"
     },
     {
@@ -48354,7 +48354,7 @@
         "original_scorer": "src/four_task_interfaces.py groups/all/mean_numeric_absolute_error; Uniform (h(h+1)+(100-h)(101-h))/202 (compute_table2_analytic_controls_20261029.py)"
       },
       "runtime_context": {},
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "probability_coherence_judgment"
     },
     {
@@ -48641,7 +48641,7 @@
         "original_scorer": "src/four_task_interfaces.py groups/all/mean_typed_nll (+inf if any zero); Uniform log K_i"
       },
       "runtime_context": {},
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "performance_self_assessment"
     },
     {
@@ -49376,7 +49376,7 @@
         "original_scorer": "src/four_task_interfaces.py groups/all/mean_typed_nll (+inf if any zero); Uniform log K_i"
       },
       "runtime_context": {},
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "performance_self_assessment"
     },
     {
@@ -50839,7 +50839,7 @@
         "original_scorer": "src/four_task_interfaces.py groups/all/mean_typed_nll (+inf if any zero); Uniform log K_i"
       },
       "runtime_context": {},
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "performance_self_assessment"
     },
     {
@@ -51742,7 +51742,7 @@
         "original_scorer": "src/paper_mouselab_generative.py mean_terminal_expected_reward; Uniform exact prior expectation 7.0078 (constant)"
       },
       "runtime_context": {},
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "mouselab_tree:autonomous_generative"
     },
     {
@@ -51861,7 +51861,7 @@
         "original_scorer": "src/paper_mouselab_generative.py mean_terminal_expected_reward; Uniform exact prior expectation 7.0078 (constant)"
       },
       "runtime_context": {},
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "mouselab_tree:autonomous_generative"
     },
     {
@@ -51980,7 +51980,7 @@
         "original_scorer": "metric_completion_20261026 accuracy: free choices, strict greater latent mean; Uniform 1/2"
       },
       "runtime_context": {},
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "horizon:autonomous_generative"
     },
     {
@@ -52071,7 +52071,7 @@
         "original_scorer": "metric_completion_20261026 accuracy: free choices, strict greater latent mean; Uniform 1/2"
       },
       "runtime_context": {},
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "horizon:autonomous_generative"
     },
     {
@@ -53115,7 +53115,7 @@
         "original_scorer": "src/psych_social_tasks.py absolute_error_to_human_mean_mean; Uniform (h^2+(100-h)^2)/200"
       },
       "runtime_context": {},
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "nonliteral_number_interpretation"
     },
     {
@@ -54102,7 +54102,7 @@
         "original_scorer": "closeout_bandit_metrics.py: mean over all steps of chosen arm latent mean == max; Uniform per condition #max/#arms (analytic controls)"
       },
       "runtime_context": {},
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "stationary_multiarmed_bandit"
     },
     {
@@ -55117,7 +55117,7 @@
         "original_scorer": "closeout_bandit_metrics.py: mean over all steps of chosen arm latent mean == max; Uniform per condition #max/#arms (analytic controls)"
       },
       "runtime_context": {},
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "stationary_multiarmed_bandit"
     },
     {
@@ -57023,26 +57023,28 @@
       "aggregation": "participant_mean",
       "target": "observed_human_response",
       "mode_key": "wcst:human_predictive",
-      "value_status": "undefined",
-      "status": "not_applicable_readout",
-      "notes": "Table 3 API column (Claude Haiku 5.5). Table 3 prints n.a. 129 saved decisions; full sample 12754. calibration-only rows of the four-row verbalized-probability quote ; no full run.",
-      "n_raw": "",
-      "n": null,
-      "value_raw": "",
-      "value": null,
+      "value_status": "finite",
+      "status": "available_full_protocol",
+      "notes": "Four-option JSON probabilities on all 12,754 decisions from 75 participants. NLL uses the original 1e-12 epsilon and equally weights participant means. One reissue is allowed for each initial truncation at the original cap.",
+      "n_raw": "75",
+      "n": 75,
+      "value_raw": "0.8510610430527",
+      "value": 0.8510610430527,
       "common_metric": true,
       "source": {
-        "values_file": "table2_values_20261030.json (main results table, paper commit 5a0f491)",
-        "record": "runs/runs/claude_verbalized_probability_20261030/calib4/records/wcst_prediction/responses.jsonl",
-        "field": null
+        "asset": "primary_sources.json",
+        "source_field": "/api_update/primary_points/0",
+        "retained_source": "haiku_wcst_8192_20261204/one_retry_20261204/WCST_ONE_RETRY_ACCEPTANCE.json",
+        "retained_field": "/prediction_with_at_most_one_retry_of_original_truncation/participant_mean_nll_original_epsilon",
+        "paper_source_commit": "24bc8ecd800c7da8b6d61eedb6b63fc170846923"
       },
       "runtime_context": {
         "device": "provider_hosted",
-        "api_snapshot": null,
-        "readout": null,
-        "model_calls": null
+        "readout": "stated probability",
+        "max_output_tokens": 8192
       },
-      "table2_marker": "n.a."
+      "model_access": "api",
+      "release_id": "seven-model-20261204"
     },
     {
       "row_id": "a00041",
@@ -57159,26 +57161,30 @@
       "aggregation": "participant_mean",
       "target": "original_rule_correct_card",
       "mode_key": "wcst:autonomous_generative",
-      "value_status": "undefined",
-      "status": "non_full_prefix_only",
-      "notes": "Table 3 API column (Claude Haiku 5.5). Table 3 prints n.f. 200 saved decisions; full sample 12754. 200-call pilot prefix only (n.f. in Table 3).",
-      "n_raw": "",
-      "n": null,
-      "value_raw": "",
-      "value": null,
+      "value_status": "finite",
+      "status": "available_full_protocol",
+      "notes": "Complete 75-participant run with 12,754 decisions. Two remaining truncations were reissued at 16,384 tokens. The 97 subsequent decisions used 8,192 tokens. First replies are retained.",
+      "n_raw": "75",
+      "n": 75,
+      "value_raw": "0.6026864900777723",
+      "value": 0.6026864900777723,
       "common_metric": true,
       "source": {
-        "values_file": "table2_values_20261030.json (main results table, paper commit 5a0f491)",
-        "record": "runs/probes_20261028/p2/results_claude_extension_20261029/haiku55_pilot_200x2",
-        "field": null
+        "asset": "primary_sources.json",
+        "source_field": "/api_update/primary_points/1",
+        "retained_source": "haiku_wcst_8192_20261204/two_truncations_16384_20261204/AUTONOMOUS_CONTINUATION_ACCEPTANCE.json",
+        "retained_field": "/original_metric_values_under_scoped_recovery/accuracy/participant_mean",
+        "paper_source_commit": "24bc8ecd800c7da8b6d61eedb6b63fc170846923"
       },
       "runtime_context": {
         "device": "provider_hosted",
-        "api_snapshot": null,
-        "readout": null,
-        "model_calls": null
+        "readout": "final legal option key",
+        "max_output_tokens": 8192,
+        "exception_max_output_tokens": 16384,
+        "exception_reissues": 2
       },
-      "table2_marker": "n.f."
+      "model_access": "api",
+      "release_id": "seven-model-20261204"
     },
     {
       "row_id": "a00045",
@@ -57295,26 +57301,29 @@
       "aggregation": "mean_of_10_equal_length_80_trial_run_scores",
       "target": "original_objective_answer_or_optimal_action_label",
       "mode_key": "nonstationary_bandit",
-      "value_status": "undefined",
-      "status": "partial_records_retained",
-      "notes": "Table 3 API column (Claude Haiku 5.5). Table 3 prints part. 1508 saved decisions; full sample 1600. partial: 9 of 10 runs complete; run 0 ended at an invalid response after 68 responses; no full-sample score.",
-      "n_raw": "",
-      "n": null,
-      "value_raw": "",
-      "value": null,
+      "value_status": "finite",
+      "status": "available_full_protocol",
+      "notes": "730 of 800 scored actions across ten 80-trial runs under the original post-step scorer. One invalid confidence response was reissued once at the original cap. First replies are retained.",
+      "n_raw": "800",
+      "n": 800,
+      "value_raw": "0.9125",
+      "value": 0.9125,
       "common_metric": true,
       "source": {
-        "values_file": "table2_values_20261030.json (main results table, paper commit 5a0f491)",
-        "record": "runs/runs/claude_restless_20261029/CLAUDE_RESTLESS_CLOSED_RECORD_SOURCE_ACCEPTANCE_20261029.json",
-        "field": null
+        "asset": "primary_sources.json",
+        "source_field": "/api_update/primary_points/2",
+        "retained_source": "haiku_restless_resume_20261204/CLOSED_SOURCE_ACCEPTANCE.json",
+        "retained_field": "/result/haiku/official_scores/accuracy_post_step_original",
+        "paper_source_commit": "24bc8ecd800c7da8b6d61eedb6b63fc170846923"
       },
       "runtime_context": {
         "device": "provider_hosted",
-        "api_snapshot": null,
-        "readout": null,
-        "model_calls": null
+        "readout": "final legal option key",
+        "max_output_tokens": 4096,
+        "confidence_reissues": 1
       },
-      "table2_marker": "part."
+      "model_access": "api",
+      "release_id": "seven-model-20261204"
     },
     {
       "row_id": "a00049",
@@ -57431,26 +57440,29 @@
       "aggregation": "response_weighted_mean",
       "target": "maximal_original_latent_arm_mean",
       "mode_key": "instrumental_learning",
-      "value_status": "undefined",
-      "status": "partial_records_retained",
-      "notes": "Table 3 API column (Claude Haiku 5.5). Table 3 prints part. 843 saved decisions; full sample 10 runs (960 decisions for Jev). partial: 8 of 10 runs complete (full_protocol_reached false); no Table 3 score.",
-      "n_raw": "",
-      "n": null,
-      "value_raw": "",
-      "value": null,
+      "value_status": "finite",
+      "status": "available_full_protocol",
+      "notes": "913 of 960 scored actions across ten complete runs. The original tie rule is retained. Four invalid choices were each reissued once at the original cap. First replies are retained.",
+      "n_raw": "960",
+      "n": 960,
+      "value_raw": "0.9510416666666667",
+      "value": 0.9510416666666667,
       "common_metric": true,
       "source": {
-        "values_file": "table2_values_20261030.json (main results table, paper commit 5a0f491)",
-        "record": "runs/runs/api_small_tasks_20261030/environment_tasks/claude-haiku-5-5/instrumental_learning/ACCEPTANCE.json",
-        "field": null
+        "asset": "primary_sources.json",
+        "source_field": "/api_update/primary_points/3",
+        "retained_source": "haiku_instrumental_resume_20261204/second_format_continuation_20261204/CLOSED_SOURCE_ACCEPTANCE.json",
+        "retained_field": "/score/value",
+        "paper_source_commit": "24bc8ecd800c7da8b6d61eedb6b63fc170846923"
       },
       "runtime_context": {
         "device": "provider_hosted",
-        "api_snapshot": null,
-        "readout": null,
-        "model_calls": null
+        "readout": "final legal option key",
+        "max_output_tokens": 4096,
+        "choice_reissues": 4
       },
-      "table2_marker": "part."
+      "model_access": "api",
+      "release_id": "seven-model-20261204"
     },
     {
       "row_id": "a00053",
@@ -57569,24 +57581,25 @@
       "mode_key": "horizon:human_predictive",
       "value_status": "finite",
       "status": "available_full_protocol",
-      "notes": "Table 3 API column (Claude Haiku 5.5). Readout: stated probability.",
+      "notes": "Response-weighted NLL on 6,720 held-out choices across six human timelines. It uses stated JSON probabilities and the original 1e-8 epsilon.",
       "n_raw": "6720",
       "n": 6720,
       "value_raw": "0.38981806508734024",
       "value": 0.38981806508734024,
       "common_metric": true,
       "source": {
-        "values_file": "table2_values_20261030.json (main results table, paper commit 5a0f491)",
-        "record": "runs/claude_verbalized_probability_20261030/horizon_full/RESULTS_HORIZON.json",
-        "field": "/table_value_source_epsilon_1e8/participant_mean_same_data"
+        "asset": "primary_sources.json",
+        "source_field": "/api_update/primary_points/4",
+        "retained_source": "haiku_horizon_20261203/overleaf_update/HORIZON_NUMBERS.json",
+        "retained_field": "/human_nll",
+        "paper_source_commit": "24bc8ecd800c7da8b6d61eedb6b63fc170846923"
       },
       "runtime_context": {
         "device": "provider_hosted",
-        "api_snapshot": null,
-        "readout": "stated probability",
-        "model_calls": 6720
+        "readout": "stated probability"
       },
-      "table2_marker": null
+      "model_access": "api",
+      "release_id": "seven-model-20261204"
     },
     {
       "row_id": "a00057",
@@ -57703,26 +57716,27 @@
       "aggregation": "response_weighted_mean",
       "target": "latent_mean_optimal_arm",
       "mode_key": "horizon:autonomous_generative",
-      "value_status": "undefined",
-      "status": "non_full_prefix_only",
-      "notes": "Table 3 API column (Claude Haiku 5.5). Table 3 prints n.f. 200 saved decisions; full sample 34720. 200-call pilot prefix only (n.f. in Table 3).",
-      "n_raw": "",
-      "n": null,
-      "value_raw": "",
-      "value": null,
+      "value_status": "finite",
+      "status": "available_full_protocol",
+      "notes": "31,242 of 34,720 free choices select the arm with the higher expected reward across 31 timelines. Each history uses the response to the model's own choice.",
+      "n_raw": "34720",
+      "n": 34720,
+      "value_raw": "0.8998271889400922",
+      "value": 0.8998271889400922,
       "common_metric": true,
       "source": {
-        "values_file": "table2_values_20261030.json (main results table, paper commit 5a0f491)",
-        "record": "runs/probes_20261028/p2/results_claude_extension_20261029/haiku55_pilot_200x2",
-        "field": null
+        "asset": "primary_sources.json",
+        "source_field": "/api_update/primary_points/5",
+        "retained_source": "haiku_horizon_20261203/overleaf_update/HORIZON_NUMBERS.json",
+        "retained_field": "/optimal_percent",
+        "paper_source_commit": "24bc8ecd800c7da8b6d61eedb6b63fc170846923"
       },
       "runtime_context": {
         "device": "provider_hosted",
-        "api_snapshot": null,
-        "readout": null,
-        "model_calls": null
+        "readout": "final legal option key"
       },
-      "table2_marker": "n.f."
+      "model_access": "api",
+      "release_id": "seven-model-20261204"
     },
     {
       "row_id": "a00061",
@@ -59460,7 +59474,7 @@
         "model_calls": 9
       },
       "table2_marker": null,
-      "release_id": "seven-model-20261110"
+      "release_id": "seven-model-20261204"
     },
     {
       "row_id": "t00002",
@@ -59498,7 +59512,7 @@
         "model_calls": 9
       },
       "table2_marker": null,
-      "release_id": "seven-model-20261110"
+      "release_id": "seven-model-20261204"
     },
     {
       "row_id": "t00003",
@@ -59536,7 +59550,7 @@
         "model_calls": 9
       },
       "table2_marker": null,
-      "release_id": "seven-model-20261110"
+      "release_id": "seven-model-20261204"
     },
     {
       "row_id": "t00004",
@@ -59574,7 +59588,7 @@
         "model_calls": 13
       },
       "table2_marker": null,
-      "release_id": "seven-model-20261110"
+      "release_id": "seven-model-20261204"
     },
     {
       "row_id": "t00005",
@@ -59612,7 +59626,7 @@
         "model_calls": 13
       },
       "table2_marker": null,
-      "release_id": "seven-model-20261110"
+      "release_id": "seven-model-20261204"
     },
     {
       "row_id": "latest/nox4b/bayesian_urn_inference",
@@ -59634,7 +59648,7 @@
       "n": 400,
       "n_raw": "400",
       "value_status": "finite",
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "bayesian_urn_inference",
       "runtime_context": {
         "action_rule": "native",
@@ -59670,7 +59684,7 @@
       "n": 400,
       "n_raw": "400",
       "value_status": "finite",
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "bayesian_urn_inference",
       "runtime_context": {
         "action_rule": "native",
@@ -59706,7 +59720,7 @@
       "n": 6136,
       "n_raw": "6136",
       "value_status": "finite",
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "multiple_cue_judgment",
       "runtime_context": {
         "action_rule": "native",
@@ -59742,7 +59756,7 @@
       "n": 6136,
       "n_raw": "6136",
       "value_status": "finite",
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "multiple_cue_judgment",
       "runtime_context": {
         "action_rule": "native",
@@ -59778,7 +59792,7 @@
       "n": 576,
       "n_raw": "576",
       "value_status": "finite",
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "multi_attribute_choice",
       "runtime_context": {
         "action_rule": "native",
@@ -59814,7 +59828,7 @@
       "n": 576,
       "n_raw": "576",
       "value_status": "finite",
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "multi_attribute_choice",
       "runtime_context": {
         "action_rule": "native",
@@ -59850,7 +59864,7 @@
       "n": 2460,
       "n_raw": "2460",
       "value_status": "finite",
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "probability_coherence_judgment",
       "runtime_context": {
         "action_rule": "native",
@@ -59886,7 +59900,7 @@
       "n": 2460,
       "n_raw": "2460",
       "value_status": "finite",
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "probability_coherence_judgment",
       "runtime_context": {
         "action_rule": "native",
@@ -59922,7 +59936,7 @@
       "n": 3664,
       "n_raw": "3664",
       "value_status": "finite",
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "shj_category_learning",
       "runtime_context": {
         "action_rule": "native",
@@ -59958,7 +59972,7 @@
       "n": 3664,
       "n_raw": "3664",
       "value_status": "finite",
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "shj_category_learning",
       "runtime_context": {
         "action_rule": "native",
@@ -59994,7 +60008,7 @@
       "n": 6300,
       "n_raw": "6300",
       "value_status": "finite",
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "medin_category_learning",
       "runtime_context": {
         "action_rule": "native",
@@ -60030,7 +60044,7 @@
       "n": 6300,
       "n_raw": "6300",
       "value_status": "finite",
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "medin_category_learning",
       "runtime_context": {
         "action_rule": "native",
@@ -60066,7 +60080,7 @@
       "n": 400,
       "n_raw": "400",
       "value_status": "finite",
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "weather_prediction",
       "runtime_context": {
         "action_rule": "native",
@@ -60102,7 +60116,7 @@
       "n": 400,
       "n_raw": "400",
       "value_status": "finite",
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "weather_prediction",
       "runtime_context": {
         "action_rule": "native",
@@ -60138,7 +60152,7 @@
       "n": 52911,
       "n_raw": "52911",
       "value_status": "finite",
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "rlwm",
       "runtime_context": {
         "action_rule": "native",
@@ -60174,7 +60188,7 @@
       "n": 52911,
       "n_raw": "52911",
       "value_status": "finite",
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "rlwm",
       "runtime_context": {
         "action_rule": "native",
@@ -60210,7 +60224,7 @@
       "n": 3774,
       "n_raw": "3774",
       "value_status": "finite",
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "recent_probes",
       "runtime_context": {
         "action_rule": "native",
@@ -60246,7 +60260,7 @@
       "n": 3774,
       "n_raw": "3774",
       "value_status": "finite",
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "recent_probes",
       "runtime_context": {
         "action_rule": "native",
@@ -60282,7 +60296,7 @@
       "n": 75,
       "n_raw": "75",
       "value_status": "finite",
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "wcst:human_predictive",
       "runtime_context": {
         "action_rule": "native",
@@ -60318,7 +60332,7 @@
       "n": 75,
       "n_raw": "75",
       "value_status": "finite",
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "wcst:human_predictive",
       "runtime_context": {
         "action_rule": "native",
@@ -60354,7 +60368,7 @@
       "n": 75,
       "n_raw": "75",
       "value_status": "finite",
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "wcst:autonomous_generative",
       "runtime_context": {
         "action_rule": "native",
@@ -60390,7 +60404,7 @@
       "n": 75,
       "n_raw": "75",
       "value_status": "finite",
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "wcst:autonomous_generative",
       "runtime_context": {
         "action_rule": "native",
@@ -60426,7 +60440,7 @@
       "n": 800,
       "n_raw": "800",
       "value_status": "finite",
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "nonstationary_bandit",
       "runtime_context": {
         "action_rule": "native",
@@ -60462,7 +60476,7 @@
       "n": 800,
       "n_raw": "800",
       "value_status": "finite",
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "nonstationary_bandit",
       "runtime_context": {
         "action_rule": "native",
@@ -60498,7 +60512,7 @@
       "n": 960,
       "n_raw": "960",
       "value_status": "finite",
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "instrumental_learning",
       "runtime_context": {
         "action_rule": "native",
@@ -60534,7 +60548,7 @@
       "n": 960,
       "n_raw": "960",
       "value_status": "finite",
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "instrumental_learning",
       "runtime_context": {
         "action_rule": "native",
@@ -60570,7 +60584,7 @@
       "n": 6720,
       "n_raw": "6720",
       "value_status": "finite",
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "horizon:human_predictive",
       "runtime_context": {
         "action_rule": "native",
@@ -60606,7 +60620,7 @@
       "n": 6720,
       "n_raw": "6720",
       "value_status": "finite",
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "horizon:human_predictive",
       "runtime_context": {
         "action_rule": "native",
@@ -60642,7 +60656,7 @@
       "n": 34720,
       "n_raw": "34720",
       "value_status": "finite",
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "horizon:autonomous_generative",
       "runtime_context": {
         "action_rule": "native",
@@ -60678,7 +60692,7 @@
       "n": 34720,
       "n_raw": "34720",
       "value_status": "finite",
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "horizon:autonomous_generative",
       "runtime_context": {
         "action_rule": "native",
@@ -60714,7 +60728,7 @@
       "n": 312000,
       "n_raw": "312000",
       "value_status": "finite",
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "stationary_multiarmed_bandit",
       "runtime_context": {
         "action_rule": "native",
@@ -60750,7 +60764,7 @@
       "n": 312000,
       "n_raw": "312000",
       "value_status": "finite",
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "stationary_multiarmed_bandit",
       "runtime_context": {
         "action_rule": "native",
@@ -60786,7 +60800,7 @@
       "n": 163135,
       "n_raw": "163135",
       "value_status": "finite",
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "hybrid_information_sampling",
       "runtime_context": {
         "action_rule": "native",
@@ -60822,7 +60836,7 @@
       "n": 163135,
       "n_raw": "163135",
       "value_status": "finite",
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "hybrid_information_sampling",
       "runtime_context": {
         "action_rule": "native",
@@ -60858,7 +60872,7 @@
       "n": 20363,
       "n_raw": "20363",
       "value_status": "finite",
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "mouselab_tree:human_predictive",
       "runtime_context": {
         "action_rule": "native",
@@ -60894,7 +60908,7 @@
       "n": 20363,
       "n_raw": "20363",
       "value_status": "finite",
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "mouselab_tree:human_predictive",
       "runtime_context": {
         "action_rule": "native",
@@ -60930,7 +60944,7 @@
       "n": 23750,
       "n_raw": "23750",
       "value_status": "finite",
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "mouselab_tree:autonomous_generative",
       "runtime_context": {
         "action_rule": "native",
@@ -60966,7 +60980,7 @@
       "n": 23750,
       "n_raw": "23750",
       "value_status": "finite",
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "mouselab_tree:autonomous_generative",
       "runtime_context": {
         "action_rule": "native",
@@ -61002,7 +61016,7 @@
       "n": 900,
       "n_raw": "900",
       "value_status": "finite",
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "bart",
       "runtime_context": {
         "action_rule": "native",
@@ -61038,7 +61052,7 @@
       "n": 900,
       "n_raw": "900",
       "value_status": "finite",
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "bart",
       "runtime_context": {
         "action_rule": "native",
@@ -61074,7 +61088,7 @@
       "n": 6,
       "n_raw": "6",
       "value_status": "finite",
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "temporal_discounting",
       "runtime_context": {
         "action_rule": "native",
@@ -61110,7 +61124,7 @@
       "n": 6,
       "n_raw": "6",
       "value_status": "finite",
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "temporal_discounting",
       "runtime_context": {
         "action_rule": "native",
@@ -61146,7 +61160,7 @@
       "n": 2000,
       "n_raw": "2000",
       "value_status": "finite",
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "two_step",
       "runtime_context": {
         "action_rule": "native",
@@ -61182,7 +61196,7 @@
       "n": 2000,
       "n_raw": "2000",
       "value_status": "finite",
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "two_step",
       "runtime_context": {
         "action_rule": "native",
@@ -61218,7 +61232,7 @@
       "n": 5994,
       "n_raw": "5994",
       "value_status": "finite",
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "false_belief_story_qa",
       "runtime_context": {
         "action_rule": "native",
@@ -61254,7 +61268,7 @@
       "n": 5994,
       "n_raw": "5994",
       "value_status": "finite",
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "false_belief_story_qa",
       "runtime_context": {
         "action_rule": "native",
@@ -61290,7 +61304,7 @@
       "n": 128,
       "n_raw": "128",
       "value_status": "finite",
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "politeness_pragmatics",
       "runtime_context": {
         "action_rule": "native",
@@ -61326,7 +61340,7 @@
       "n": 128,
       "n_raw": "128",
       "value_status": "finite",
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "politeness_pragmatics",
       "runtime_context": {
         "action_rule": "native",
@@ -61362,7 +61376,7 @@
       "n": 170,
       "n_raw": "170",
       "value_status": "finite",
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "pragmatic_language_interpretation",
       "runtime_context": {
         "action_rule": "native",
@@ -61398,7 +61412,7 @@
       "n": 170,
       "n_raw": "170",
       "value_status": "finite",
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "pragmatic_language_interpretation",
       "runtime_context": {
         "action_rule": "native",
@@ -61434,7 +61448,7 @@
       "n": 330,
       "n_raw": "330",
       "value_status": "finite",
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "nonliteral_number_interpretation",
       "runtime_context": {
         "action_rule": "native",
@@ -61470,7 +61484,7 @@
       "n": 330,
       "n_raw": "330",
       "value_status": "finite",
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "nonliteral_number_interpretation",
       "runtime_context": {
         "action_rule": "native",
@@ -61506,7 +61520,7 @@
       "n": 108248,
       "n_raw": "108248",
       "value_status": "finite",
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "performance_self_assessment",
       "runtime_context": {
         "action_rule": "native",
@@ -61542,7 +61556,7 @@
       "n": 108248,
       "n_raw": "108248",
       "value_status": "finite",
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "mode_key": "performance_self_assessment",
       "runtime_context": {
         "action_rule": "native",
@@ -61557,6 +61571,117 @@
         "retained_source": "runs/s1_models_full_20261101/repo/runs/clm8b/performance_self_assessment/performance_self_assessment/primary_protocol/mode_result.json",
         "original_scorer": "src/four_task_interfaces.py groups/all/mean_typed_nll (+inf if any zero); Uniform log K_i"
       }
+    },
+    {
+      "row_id": "latest/claude_haiku_5_5/horizon:autonomous_generative/reward",
+      "task": "horizon",
+      "model": "claude_haiku_5_5",
+      "protocol": "namazova_generative_31_timelines_native",
+      "mode": "autonomous_generative",
+      "metric": "reward",
+      "metric_variant": "mean_reward_free",
+      "scope": "free_choices",
+      "unit": "task_specific_reward_units",
+      "aggregation": "response_weighted_mean",
+      "target": "realized_reward",
+      "mode_key": "horizon:autonomous_generative",
+      "value_status": "finite",
+      "status": "available_full_protocol",
+      "notes": "31,242 of 34,720 free choices select the arm with the higher expected reward across 31 timelines. Each history uses the response to the model's own choice.",
+      "n_raw": "34720",
+      "n": 34720,
+      "value_raw": "56.59063940092166",
+      "value": 56.59063940092166,
+      "common_metric": true,
+      "source": {
+        "asset": "primary_sources.json",
+        "source_field": "/api_update/additional_metrics/0",
+        "retained_source": "haiku_horizon_20261203/overleaf_update/HORIZON_NUMBERS.json",
+        "retained_field": "/reward_mean",
+        "paper_source_commit": "24bc8ecd800c7da8b6d61eedb6b63fc170846923"
+      },
+      "runtime_context": {
+        "device": "provider_hosted",
+        "readout": "final legal option key"
+      },
+      "model_access": "api",
+      "release_id": "seven-model-20261204"
+    },
+    {
+      "row_id": "latest/claude_haiku_5_5/wcst:autonomous_generative/perseveration_error",
+      "task": "wcst",
+      "model": "claude_haiku_5_5",
+      "protocol": "wcst_generative_75_test_participants",
+      "mode": "generative",
+      "metric": "perseveration_error",
+      "metric_variant": "perseveration_error",
+      "scope": "generative",
+      "unit": "fraction",
+      "aggregation": "participant_mean",
+      "target": "source_perseveration_error",
+      "mode_key": "wcst:autonomous_generative",
+      "value_status": "finite",
+      "status": "available_full_protocol",
+      "notes": "Complete 75-participant run with 12,754 decisions. Two remaining truncations were reissued at 16,384 tokens. The 97 subsequent decisions used 8,192 tokens. First replies are retained.",
+      "n_raw": "75",
+      "n": 75,
+      "value_raw": "0.01632929085978777",
+      "value": 0.01632929085978777,
+      "common_metric": true,
+      "source": {
+        "asset": "primary_sources.json",
+        "source_field": "/api_update/additional_metrics/1",
+        "retained_source": "haiku_wcst_8192_20261204/two_truncations_16384_20261204/AUTONOMOUS_CONTINUATION_ACCEPTANCE.json",
+        "retained_field": "/original_metric_values_under_scoped_recovery/perseveration_error/participant_mean",
+        "paper_source_commit": "24bc8ecd800c7da8b6d61eedb6b63fc170846923"
+      },
+      "runtime_context": {
+        "device": "provider_hosted",
+        "readout": "final legal option key",
+        "max_output_tokens": 8192,
+        "exception_max_output_tokens": 16384,
+        "exception_reissues": 2
+      },
+      "model_access": "api",
+      "release_id": "seven-model-20261204"
+    },
+    {
+      "row_id": "latest/claude_haiku_5_5/wcst:autonomous_generative/set_loss_error",
+      "task": "wcst",
+      "model": "claude_haiku_5_5",
+      "protocol": "wcst_generative_75_test_participants",
+      "mode": "generative",
+      "metric": "set_loss_error",
+      "metric_variant": "set_loss_error",
+      "scope": "generative",
+      "unit": "fraction",
+      "aggregation": "participant_mean",
+      "target": "source_set_loss_error",
+      "mode_key": "wcst:autonomous_generative",
+      "value_status": "finite",
+      "status": "available_full_protocol",
+      "notes": "Complete 75-participant run with 12,754 decisions. Two remaining truncations were reissued at 16,384 tokens. The 97 subsequent decisions used 8,192 tokens. First replies are retained.",
+      "n_raw": "75",
+      "n": 75,
+      "value_raw": "0.006401176099609906",
+      "value": 0.006401176099609906,
+      "common_metric": true,
+      "source": {
+        "asset": "primary_sources.json",
+        "source_field": "/api_update/additional_metrics/2",
+        "retained_source": "haiku_wcst_8192_20261204/two_truncations_16384_20261204/AUTONOMOUS_CONTINUATION_ACCEPTANCE.json",
+        "retained_field": "/original_metric_values_under_scoped_recovery/set_loss_error/participant_mean",
+        "paper_source_commit": "24bc8ecd800c7da8b6d61eedb6b63fc170846923"
+      },
+      "runtime_context": {
+        "device": "provider_hosted",
+        "readout": "final legal option key",
+        "max_output_tokens": 8192,
+        "exception_max_output_tokens": 16384,
+        "exception_reissues": 2
+      },
+      "model_access": "api",
+      "release_id": "seven-model-20261204"
     },
     {
       "row_id": "readout/laya/horizon/argmax/mean_reward_free",
@@ -61577,7 +61702,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "runs/acl_review_probes_20261028/collected/worker01/p3/results_full/laya/horizon_argmax/summary.json",
@@ -61610,7 +61735,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "runs/acl_review_probes_20261028/collected/worker01/p3/results_full/laya/horizon_argmax/summary.json",
@@ -61643,7 +61768,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "runs/acl_review_probes_20261028/collected/worker01/p3/results_full/laya/wcst_sample/summary.json",
@@ -61676,7 +61801,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "runs/acl_review_probes_20261028/collected/worker01/p3/results_full/laya/wcst_sample/summary.json",
@@ -61709,7 +61834,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "runs/acl_review_probes_20261028/collected/worker01/p3/results_full/laya/wcst_sample/summary.json",
@@ -61742,7 +61867,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "runs/acl_review_probes_20261028/collected/worker01/p3/results_full/intern_decision_4b/horizon_sample/summary.json",
@@ -61775,7 +61900,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "runs/acl_review_probes_20261028/collected/worker01/p3/results_full/intern_decision_4b/horizon_sample/summary.json",
@@ -61808,7 +61933,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "runs/acl_review_probes_20261028/collected/worker01/p3/results_full/intern_decision_4b/wcst_sample/summary.json",
@@ -61841,7 +61966,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "runs/acl_review_probes_20261028/collected/worker01/p3/results_full/intern_decision_4b/wcst_sample/summary.json",
@@ -61874,7 +61999,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "runs/acl_review_probes_20261028/collected/worker01/p3/results_full/intern_decision_4b/wcst_sample/summary.json",
@@ -61907,7 +62032,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "runs/acl_review_probes_20261028/collected/worker02/p3/results_full/llama8b/horizon_argmax/summary.json",
@@ -61940,7 +62065,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "runs/acl_review_probes_20261028/collected/worker02/p3/results_full/llama8b/horizon_argmax/summary.json",
@@ -61973,7 +62098,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "runs/acl_review_probes_20261028/collected/worker02/p3/results_full/llama8b/horizon_sample/summary.json",
@@ -62006,7 +62131,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "runs/acl_review_probes_20261028/collected/worker02/p3/results_full/llama8b/horizon_sample/summary.json",
@@ -62039,7 +62164,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "runs/acl_review_probes_20261028/collected/worker02/p3/results_full/llama8b/wcst_argmax/summary.json",
@@ -62072,7 +62197,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "runs/acl_review_probes_20261028/collected/worker02/p3/results_full/llama8b/wcst_argmax/summary.json",
@@ -62105,7 +62230,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "runs/acl_review_probes_20261028/collected/worker02/p3/results_full/llama8b/wcst_argmax/summary.json",
@@ -62138,7 +62263,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "runs/acl_review_probes_20261028/collected/worker02/p3/results_full/llama8b/wcst_sample/summary.json",
@@ -62171,7 +62296,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "runs/acl_review_probes_20261028/collected/worker02/p3/results_full/llama8b/wcst_sample/summary.json",
@@ -62204,7 +62329,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "runs/acl_review_probes_20261028/collected/worker02/p3/results_full/llama8b/wcst_sample/summary.json",
@@ -62237,7 +62362,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "runs/acl_review_probes_20261028/collected/worker04/p3/results_full/minitaur8b/horizon_argmax/summary.json",
@@ -62270,7 +62395,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "runs/acl_review_probes_20261028/collected/worker04/p3/results_full/minitaur8b/horizon_argmax/summary.json",
@@ -62303,7 +62428,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "runs/acl_review_probes_20261028/collected/worker04/p3/results_full/minitaur8b/horizon_sample/summary.json",
@@ -62336,7 +62461,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "runs/acl_review_probes_20261028/collected/worker04/p3/results_full/minitaur8b/horizon_sample/summary.json",
@@ -62369,7 +62494,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "runs/acl_review_probes_20261028/collected/worker04/p3/results_full/minitaur8b/wcst_argmax/summary.json",
@@ -62402,7 +62527,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "runs/acl_review_probes_20261028/collected/worker04/p3/results_full/minitaur8b/wcst_argmax/summary.json",
@@ -62435,7 +62560,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "runs/acl_review_probes_20261028/collected/worker04/p3/results_full/minitaur8b/wcst_argmax/summary.json",
@@ -62468,7 +62593,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "runs/acl_review_probes_20261028/collected/worker04/p3/results_full/minitaur8b/wcst_sample/summary.json",
@@ -62501,7 +62626,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "runs/acl_review_probes_20261028/collected/worker04/p3/results_full/minitaur8b/wcst_sample/summary.json",
@@ -62534,7 +62659,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "runs/acl_review_probes_20261028/collected/worker04/p3/results_full/minitaur8b/wcst_sample/summary.json",
@@ -62567,7 +62692,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "runs/acl_review_probes_20261028/collected/worker03/p3/results_full/qwen35_4b/horizon_sample/summary.json",
@@ -62600,7 +62725,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "runs/acl_review_probes_20261028/collected/worker03/p3/results_full/qwen35_4b/horizon_sample/summary.json",
@@ -62633,7 +62758,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "runs/acl_review_probes_20261028/collected/worker03/p3/results_full/qwen35_4b/wcst_sample/summary.json",
@@ -62666,7 +62791,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "runs/acl_review_probes_20261028/collected/worker03/p3/results_full/qwen35_4b/wcst_sample/summary.json",
@@ -62699,7 +62824,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "runs/acl_review_probes_20261028/collected/worker03/p3/results_full/qwen35_4b/wcst_sample/summary.json",
@@ -62732,7 +62857,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "backups/vislab_project_snapshot_20261028/runs/wcst_models_20261015/laya/summary.json",
@@ -62765,7 +62890,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "backups/vislab_project_snapshot_20261028/runs/wcst_models_20261015/laya/summary.json",
@@ -62798,7 +62923,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "backups/vislab_project_snapshot_20261028/runs/wcst_models_20261015/laya/summary.json",
@@ -62831,7 +62956,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "backups/vislab_project_snapshot_20261028/runs/wcst_models_20261018/intern_decision_4b/summary.json",
@@ -62864,7 +62989,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "backups/vislab_project_snapshot_20261028/runs/wcst_models_20261018/intern_decision_4b/summary.json",
@@ -62897,7 +63022,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "backups/vislab_project_snapshot_20261028/runs/wcst_models_20261018/intern_decision_4b/summary.json",
@@ -62930,7 +63055,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "backups/vislab_project_snapshot_20261028/runs/wcst_models_20261018/qwen35_4b/summary.json",
@@ -62963,7 +63088,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "backups/vislab_project_snapshot_20261028/runs/wcst_models_20261018/qwen35_4b/summary.json",
@@ -62996,7 +63121,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "backups/vislab_project_snapshot_20261028/runs/wcst_models_20261018/qwen35_4b/summary.json",
@@ -63029,7 +63154,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "runs/first_paper_24_20261026/analysis/retained_metrics_hou_collection_20261027/completed_four/runs/first_paper_24_20261026/metric_runs/horizon_intern_decision_4b_metric_full_20261026/summary.json",
@@ -63062,7 +63187,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "runs/first_paper_24_20261026/analysis/retained_metrics_hou_collection_20261027/completed_four/runs/first_paper_24_20261026/metric_runs/horizon_intern_decision_4b_metric_full_20261026/summary.json",
@@ -63095,7 +63220,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "runs/first_paper_24_20261026/analysis/retained_metrics_hou_collection_20261027/completed_four/runs/first_paper_24_20261026/metric_runs/horizon_qwen35_4b_metric_full_20261026/summary.json",
@@ -63128,7 +63253,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "runs/first_paper_24_20261026/analysis/retained_metrics_hou_collection_20261027/completed_four/runs/first_paper_24_20261026/metric_runs/horizon_qwen35_4b_metric_full_20261026/summary.json",
@@ -63161,7 +63286,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "backups/vislab_project_snapshot_20261028/runs/paper_horizon_laya_generative_20261004/summary.json",
@@ -63194,7 +63319,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "backups/vislab_project_snapshot_20261028/runs/paper_horizon_laya_generative_20261004/summary.json",
@@ -63227,7 +63352,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "runs/mdx_nox_clm_sampling_20261107/parallel4_20261107/review_results/Nox_CLM_sampling_results_20261107.json",
@@ -63260,7 +63385,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "runs/mdx_nox_clm_sampling_20261107/parallel4_20261107/review_results/Nox_CLM_sampling_results_20261107.json",
@@ -63293,7 +63418,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "runs/mdx_nox_clm_sampling_20261107/parallel4_20261107/review_results/Nox_CLM_sampling_results_20261107.json",
@@ -63326,7 +63451,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "runs/mdx_nox_clm_sampling_20261107/parallel4_20261107/review_results/Nox_CLM_sampling_results_20261107.json",
@@ -63359,7 +63484,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "runs/mdx_nox_clm_sampling_20261107/parallel4_20261107/review_results/Nox_CLM_sampling_results_20261107.json",
@@ -63392,7 +63517,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "runs/mdx_nox_clm_sampling_20261107/parallel4_20261107/review_results/Nox_CLM_sampling_results_20261107.json",
@@ -63425,7 +63550,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "runs/mdx_nox_clm_sampling_20261107/parallel4_20261107/review_results/Nox_CLM_sampling_results_20261107.json",
@@ -63458,7 +63583,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "runs/mdx_nox_clm_sampling_20261107/parallel4_20261107/review_results/Nox_CLM_sampling_results_20261107.json",
@@ -63491,7 +63616,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "runs/mdx_nox_clm_sampling_20261107/parallel4_20261107/review_results/Nox_CLM_sampling_results_20261107.json",
@@ -63524,7 +63649,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "runs/mdx_nox_clm_sampling_20261107/parallel4_20261107/review_results/Nox_CLM_sampling_results_20261107.json",
@@ -63557,7 +63682,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "runs/mdx_nox_clm_sampling_20261107/parallel4_20261107/review_results/Nox_CLM_sampling_results_20261107.json",
@@ -63590,7 +63715,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "runs/mdx_nox_clm_sampling_20261107/parallel4_20261107/review_results/Nox_CLM_sampling_results_20261107.json",
@@ -63623,7 +63748,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "runs/mdx_nox_clm_sampling_20261107/parallel4_20261107/review_results/Nox_CLM_sampling_results_20261107.json",
@@ -63656,7 +63781,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "runs/mdx_nox_clm_sampling_20261107/parallel4_20261107/review_results/Nox_CLM_sampling_results_20261107.json",
@@ -63689,7 +63814,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "runs/mdx_nox_clm_sampling_20261107/parallel4_20261107/review_results/Nox_CLM_sampling_results_20261107.json",
@@ -63722,7 +63847,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "runs/mdx_nox_clm_sampling_20261107/parallel4_20261107/review_results/Nox_CLM_sampling_results_20261107.json",
@@ -63755,7 +63880,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "runs/mdx_nox_clm_sampling_20261107/parallel4_20261107/review_results/Nox_CLM_sampling_results_20261107.json",
@@ -63788,7 +63913,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "runs/mdx_nox_clm_sampling_20261107/parallel4_20261107/review_results/Nox_CLM_sampling_results_20261107.json",
@@ -63821,7 +63946,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "runs/mdx_nox_clm_sampling_20261107/parallel4_20261107/review_results/Nox_CLM_sampling_results_20261107.json",
@@ -63854,7 +63979,7 @@
       "value_status": "finite",
       "status": "available_full_protocol",
       "common_metric": true,
-      "release_id": "seven-model-20261110",
+      "release_id": "seven-model-20261204",
       "source": {
         "asset": "readout_sources.json",
         "retained_source": "runs/mdx_nox_clm_sampling_20261107/parallel4_20261107/review_results/Nox_CLM_sampling_results_20261107.json",
@@ -63922,8 +64047,8 @@
     "rows_added": 5
   },
   "historical_aggregate_snapshot_utc": "2026-10-27T18:06:24.511077+00:00",
-  "release_id": "seven-model-20261110",
-  "snapshot_date": "2026-11-10",
+  "release_id": "seven-model-20261204",
+  "snapshot_date": "2026-12-04",
   "primary_model_count": 7,
   "primary_row_ids": [
     "v00009",

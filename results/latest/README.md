@@ -1,6 +1,6 @@
-# Current seven-model release
+# Current benchmark results
 
-`primary_sources.json` retains the accepted unrounded points and their original score denominators for 189 primary cells. `expected_printed` comes from the current accepted manuscript table. `readout_sources.json` retains the 70 complete Horizon and WCST legal-readout metric rows.
+`primary_sources.json` retains the accepted unrounded points and their original score denominators for 189 primary cells. `expected_printed` comes from the current accepted manuscript table. Its `api_update` section retains the audited Haiku values, denominators and continuation notes for the December update. `readout_sources.json` retains the 70 Horizon and WCST legal-readout metric rows.
 
 Run `python scripts/build_latest_results.py` from the repository root to regenerate this directory's `results.json`, `results.csv`, `table2.json` and `table2.csv`. This is aggregate-only table construction, with no model or API calls.
 

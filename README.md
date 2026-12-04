@@ -164,7 +164,7 @@ The current release evaluates seven open models and Jev on 24 tasks (27 modes), 
 | Jev 1.14 | API | All 27 | [`decision_api_choice.py`](examples/templates/decision_api_choice.py) |
 | Claude Opus 5.5 | API | 2 | [`generative_api_choice.py`](examples/templates/generative_api_choice.py) |
 | Claude Sonnet 5.5 | API | 3 | [`generative_api_choice.py`](examples/templates/generative_api_choice.py) |
-| Claude Haiku 5.5 | API | 15 | [`generative_api_choice.py`](examples/templates/generative_api_choice.py) |
+| Claude Haiku 5.5 | API | 20 | [`generative_api_choice.py`](examples/templates/generative_api_choice.py) |
 | Your Hugging Face model | Your weights | Any | [`hf_causal_lm_choice.py`](examples/templates/hf_causal_lm_choice.py) |
 
 > [!NOTE]
