@@ -1,4 +1,4 @@
-# S1CogBench homepage
+# CogJev homepage
 
 This page uses a Leaderboard-First Nerfies design: a centered paper header, the overview, Table 3 as a full-width leaderboard, grey part bands, boxed figures, a BibTeX block and a plain footer.
 

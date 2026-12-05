@@ -2,13 +2,13 @@
 
 Before downloading data or loading a model, run `python -m s1cogbench plan --tasks all --json`. For one integration path, follow [ADD_MODEL.md](ADD_MODEL.md). This inspection does not run a model or verify neural reproduction.
 
-Use Python 3.12 and run every command from the repository root. To try the eight lite targets without a local installation, open [the Colab notebook](https://colab.research.google.com/github/dengzhe-hou/S1CogBench/blob/main/examples/colab_lite.ipynb).
+Use Python 3.12 and run every command from the repository root. To try the eight lite targets without a local installation, open [the Colab notebook](https://colab.research.google.com/github/dengzhe-hou/CogJev/blob/main/examples/colab_lite.ipynb).
 
 ## 1. Install the CPU task environment
 
 ```bash
-git clone https://github.com/dengzhe-hou/S1CogBench.git
-cd S1CogBench
+git clone https://github.com/dengzhe-hou/CogJev.git
+cd CogJev
 python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt

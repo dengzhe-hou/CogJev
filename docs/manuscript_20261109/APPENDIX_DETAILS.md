@@ -1,6 +1,6 @@
 # Supplementary appendix details
 
-These details accompany the second arXiv version of the S1CogBench paper ([arXiv:2611.00911v2](https://arxiv.org/abs/2611.00911v2)). They preserve the complete tables and passages moved out of the PDF on 2026-11-09. Moving them does not change experiments, samples, scores or comparisons. Table names are used because manuscript numbers change.
+These details accompany the second arXiv version of the CogJev paper ([arXiv:2611.00911v2](https://arxiv.org/abs/2611.00911v2)). They preserve the complete tables and passages moved out of the PDF on 2026-11-09. Moving them does not change experiments, samples, scores or comparisons. Table names are used because manuscript numbers change.
 
 - [API time and cost](#api-time-and-cost)
 - [Task sources and coverage](#task-sources-and-coverage)

@@ -1,6 +1,6 @@
 # Extension task
 
-Add one task under `extensions/<task_id>/`. Follow [the task guide](https://github.com/dengzhe-hou/S1CogBench/blob/main/docs/ADD_TASK.md). Model results for the task go in a later pull request.
+Add one task under `extensions/<task_id>/`. Follow [the task guide](https://github.com/dengzhe-hou/CogJev/blob/main/docs/ADD_TASK.md). Model results for the task go in a later pull request.
 
 - [ ] The task is a cognitive or behavioral paradigm, and the source study ran it with human participants.
 - [ ] The source study or benchmark is cited in `TASK['source']`.

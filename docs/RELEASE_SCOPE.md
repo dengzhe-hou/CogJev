@@ -1,6 +1,6 @@
 # Release scope
 
-The active website release is `seven-model-20261204`. It publishes 189 accepted primary scores from seven open models across the original 27 modes, the updated Haiku scores for Horizon, WCST, Restless bandit and instrumental learning, and 70 retained Horizon and WCST legal-readout metrics. See [LATEST_RESULTS.md](LATEST_RESULTS.md) for the score sources and reproduction commands.
+The active website release is `seven-model-20261205`. It publishes 189 accepted primary scores from seven open models across the original 27 modes, the updated Haiku scores for Horizon, WCST, Restless bandit and instrumental learning, and 70 retained Horizon and WCST legal-readout metrics. See [LATEST_RESULTS.md](LATEST_RESULTS.md) for the score sources and reproduction commands.
 
 Current files live in `results/latest/`. The original five-model arXiv aggregate and table remain unchanged in `results/aggregate/`. Older result files are historical snapshots rather than the current website leaderboard. The suite protocol identifier stays `arxiv-2611.00911`, while result snapshots have separate release dates.
 

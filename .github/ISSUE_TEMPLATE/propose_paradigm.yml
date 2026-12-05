@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Extension tasks are reviewed against [the task criteria](https://dengzhe-hou.github.io/S1CogBench/docs/ADD_TASK.html). A proposal lets anyone, you included, turn the paradigm into a task directory later. It does not add the task or any score by itself.
+        Extension tasks are reviewed against [the task criteria](https://dengzhe-hou.github.io/CogJev/docs/ADD_TASK.html). A proposal lets anyone, you included, turn the paradigm into a task directory later. It does not add the task or any score by itself.
   - type: input
     id: paradigm
     attributes:

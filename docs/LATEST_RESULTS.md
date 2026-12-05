@@ -1,6 +1,6 @@
 # Seven-model results
 
-The active website release is `seven-model-20261204`. It contains Laya, Intern-Decision-4B, Llama-3.1-8B-Instruct, Minitaur8B, Qwen3.5-4B, Decision-2.0-Nox-4B and CLM-v0.1-8B. All seven cover 24 tasks and 27 primary evaluation modes. These are retained, accepted results, not new inference for this release.
+The active website release is `seven-model-20261205`. It contains Laya, Intern-Decision-4B, Llama-3.1-8B-Instruct, Minitaur8B, Qwen3.5-4B, Decision-2.0-Nox-4B and CLM-v0.1-8B. All seven cover 24 tasks and 27 primary evaluation modes. These are retained, accepted results, not new inference for this release.
 
 The [main score table](../results/latest/table2.csv) contains all 189 open-model primary scores and the current selected-task API and reference scores. Every open-model cell was checked at the manuscript's displayed precision against the current accepted table. The original five-model arXiv aggregate and table remain unchanged under [results/aggregate](../results/aggregate/). The current website uses [results/latest](../results/latest/). The arXiv paper and separately maintained dataset mirrors have their own release history.
 
@@ -11,7 +11,7 @@ python scripts/build_latest_results.py
 python scripts/build_homepage.py
 ```
 
-The first command reads accepted aggregate inputs and writes current JSON and CSV files. It checks the 189 open-model and six updated Haiku table cells against their manuscript values. It also exports the 70 existing Horizon and WCST legal-readout metrics. Neither command loads a model, obtains participant records or calls a provider. The homepage builder additionally requires the `markdown` package.
+The first command reads accepted aggregate inputs and writes current JSON and CSV files. It checks the 189 open-model and nine updated Haiku table cells against their manuscript values. It also exports the 70 existing Horizon and WCST legal-readout metrics. Neither command loads a model, obtains participant records or calls a provider. The homepage builder additionally requires the `markdown` package.
 
 Each current row retains its original target, unit and aggregation. Accuracy is stored as a fraction even when a table prints a percentage. Positive infinite NLL remains `Infinity`. Temporal discounting remains a preference with no better direction. Bold and underlining in the main table mark the best and second-best open-model scores before rounding, including ties. They do not imply statistical significance.
 
@@ -23,10 +23,19 @@ The accepted score inputs are in [primary_sources.json](../results/latest/primar
 | --- | ---: | --- |
 | Horizon human prediction | NLL 0.390 | 6,720 choices from 6 participants |
 | Horizon autonomous | 90.0% optimal choices and mean reward 56.59 | 34,720 decisions on 31 timelines |
-| WCST human prediction | NLL 0.851 | 12,754 decisions from 75 participants |
+| WCST human prediction | NLL 0.851 and 55.05% correct under human histories | 12,754 decisions from 75 participants |
 | WCST autonomous | 60.3% accuracy, 1.63% perseveration error and 0.64% set-loss error | 12,754 decisions from 75 participants |
 | Restless bandit | 91.2% correct choices | 730 of 800 actions across 10 runs |
 | Instrumental learning | 95.1% correct choices | 913 of 960 actions across 10 runs |
+| Probability coherence | MAE 18.62 percentage points | 2,460 reports |
+| Multiple-cue judgment | See table note | 6,136 valid, 664 with zero observed-choice probability |
+| Mouselab human prediction | See table note | 20,356 valid out of 20,363, 4,414 with zero observed-choice probability |
+
+Each of 145 invalid replies received one reissue. All six multiple-cue replies recovered. Mouselab has seven invalid replies after reissue. The main table marks both cells with an asterisk under the manuscript's paired reporting rule. The [evaluation record](../results/latest/haiku_evaluation.json) retains the completed multiple-cue NLL and Mouselab validity status.
+
+Haiku covers 23 targets and 183,750 decision slots. The 184,714 recorded requests include separate confidence reports and outcome-linked reissues. The median request takes 3.22 seconds (P95 12.37), and the usage-priced total is USD 106.21, or USD 0.578 per 1,000 decision slots.
+
+The [95% intervals](../results/latest/haiku_uniform_intervals.json) and [Haiku figure data](../results/latest/haiku_profiles.json) are available with the release.
 
 Horizon NLL is response-weighted. Both WCST modes use participant means. WCST NLL uses the original 1e-12 epsilon. Haiku WCST reissued eleven initial truncations once at 8,192 tokens. Two remaining interruptions in autonomous runs used 16,384 tokens for the reissue, followed by 97 decisions at 8,192.
 

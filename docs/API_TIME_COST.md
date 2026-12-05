@@ -8,6 +8,12 @@ Costs are usage prices, not invoices. Jev costs are the provider reported charge
 
 The same rows at full precision, with timers and source records, are in [api_time_cost_per_target.csv](../results/aggregate/api_time_cost_per_target.csv).
 
+## Current Haiku timing
+
+Haiku covers 23 targets and 183,750 decision slots. The 184,714 recorded requests include separate confidence reports and outcome-linked reissues. The median request takes 3.22 seconds (P95 12.37), and the usage-priced total is USD 106.21, or USD 0.578 per 1,000 decision slots.
+
+Use the [current timing CSV](../results/latest/api_time_cost_per_target.csv) for the 23 Haiku targets and the original Jev, Opus and Sonnet rows. The tables below describe the earlier snapshot.
+
 ## By model
 
 | Model | Targets | Decisions | Median (s) | P95 (s) | Lowest target median (s) | Highest target median (s) | USD per 1,000 | Lowest target (USD per 1,000) | Highest target (USD per 1,000) | Output tokens |

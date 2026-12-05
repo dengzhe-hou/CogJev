@@ -172,7 +172,7 @@ def build_board(root=ROOT):
                 continue
             board['entries'].append({**row, 'model_label': aggregate['model_labels'].get(row['model'], row['model']),
                                      'origin': 'maintainer',
-                                     'evidence_url': 'https://github.com/dengzhe-hou/S1CogBench/blob/main/docs/LATEST_RESULTS.md'})
+                                     'evidence_url': 'https://github.com/dengzhe-hou/CogJev/blob/main/docs/LATEST_RESULTS.md'})
     for row in aggregate['rows']:
         if 'leaderboard_direction' not in row:
             continue
@@ -182,7 +182,7 @@ def build_board(root=ROOT):
                                  'direction': row['leaderboard_direction'], 'entries': []})
         board['entries'].append({**row, 'model_label': aggregate['model_labels'][row['model']],
                                  'origin': 'maintainer',
-                                 'evidence_url': 'https://github.com/dengzhe-hou/S1CogBench/blob/main/docs/LATEST_RESULTS.md'})
+                                 'evidence_url': 'https://github.com/dengzhe-hou/CogJev/blob/main/docs/LATEST_RESULTS.md'})
     for item in submissions:
         for row, coverage in zip(item['rows'], item['coverage']):
             key = context_key(row)

@@ -1,0 +1,55 @@
+{
+  "model": "claude-haiku-5-5",
+  "release": "seven-model-20261205",
+  "paper_source_commit": "c1ede4ac5191edbfe4b1bfcf5b264c729c6e615d",
+  "prediction_reissues": {
+    "multiple_cue_judgment": {
+      "expected": 6136,
+      "original_invalid": 6,
+      "recovered": 6,
+      "remaining_invalid": 0,
+      "residual_reasons": {},
+      "valid": 6136,
+      "original_zeros": 663,
+      "zeros": 664,
+      "verified_full_nll": "+inf",
+      "main_table_eligible": false,
+      "one_reissue_per_invalid_first_reply": true
+    },
+    "mouselab_prediction": {
+      "expected": 20363,
+      "original_invalid": 139,
+      "recovered": 132,
+      "remaining_invalid": 7,
+      "residual_reasons": {
+        "key_set_differs_from_legal_options": 7
+      },
+      "valid": 20356,
+      "original_zeros": 4377,
+      "zeros": 4414,
+      "verified_full_nll": null,
+      "main_table_eligible": false,
+      "one_reissue_per_invalid_first_reply": true
+    }
+  },
+  "first_output_cap": 4096,
+  "cap_counts": {
+    "4096": 112,
+    "8192": 33
+  },
+  "author_paired_main_table_eligible": false,
+  "wcst_human_history_accuracy": {
+    "participant_mean": 0.5504970456284984,
+    "correct": 7026,
+    "decisions": 12754,
+    "participants": 75,
+    "ties_use_first_in": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ]
+  },
+  "source_aggregation": "Objective accuracy scores the legal argmax against the correct card. NLL scores observed human choices.",
+  "reissue_price_usd": 0.1521453
+}

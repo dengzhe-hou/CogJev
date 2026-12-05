@@ -2,7 +2,7 @@
 
 The API extension evaluates Jev and Claude 5.5 on the original complete sample of each completed target in Table 3. The API results retain separate readouts and model coverage. Requests reproduce the visible states, histories, legal options, environments, and seeds of the open-model runs. Closed-record replay verifies every saved request and response against the original sources and scorers, and no answered request is sent again.
 
-Jev 1.14 completes all 27 modes. The current release records 20 completed modes for Claude Haiku 5.5, 3 for Claude Sonnet 5.5 (Bayesian urn, Restless bandit, Nonliteral number), and 2 for Claude Opus 5.5 (Bayesian urn, Nonliteral number). The [latest score file](../results/latest/results.json) contains the results. The [December Haiku release notes](LATEST_RESULTS.md) describe the continuation conditions, and the [time and cost table](API_TIME_COST.md) retains the earlier timing snapshot.
+Jev 1.14 completes all 27 modes. The current release records 23 evaluated modes for Claude Haiku 5.5, with seven replies still invalid in Mouselab prediction, 3 for Claude Sonnet 5.5 (Bayesian urn, Restless bandit, Nonliteral number), and 2 for Claude Opus 5.5 (Bayesian urn, Nonliteral number). The [latest score file](../results/latest/results.json) contains the results. The [December Haiku release notes](LATEST_RESULTS.md) describe the continuation conditions, and the [time and cost table](API_TIME_COST.md) reports the current pooled timing and cost.
 
 A cell without a value keeps its Table 3 marker.
 

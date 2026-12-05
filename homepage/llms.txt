@@ -1,6 +1,6 @@
-# S1CogBench: What System One Decision Models Can and Cannot Do on Cognitive Experiments
+# CogJev: What System One Decision Models Can and Cannot Do on Cognitive Experiments
 
-> S1CogBench is a benchmark of System One (System-1) decision models, also called typed decision models, on established cognitive experiments. These models, such as Jev, Laya and Intern-Decision, return one fast decision or a probability distribution over the legal options instead of generating text. S1CogBench evaluates seven open models and Jev on 24 cognitive tasks in 27 modes, keeps each task's original conditions and scoring apart from disclosed adaptations, and scores human-response prediction, autonomous execution and event probabilities separately. There is no pooled cognitive score.
+> CogJev is a benchmark of System One (System-1) decision models, also called typed decision models, on established cognitive experiments. These models, such as Jev, Laya and Intern-Decision, return one fast decision or a probability distribution over the legal options instead of generating text. CogJev evaluates seven open models and Jev on 24 cognitive tasks in 27 modes, keeps each task's original conditions and scoring apart from disclosed adaptations, and scores human-response prediction, autonomous execution and event probabilities separately. There is no pooled cognitive score.
 
 Authors: Dengzhe Hou, Kazunori D Yamada. arXiv:2611.00911 (2026).
 
@@ -23,17 +23,17 @@ The active seven-model result release is dated 2026-11-10. The original five-mod
 ## Links
 
 - [Paper](https://arxiv.org/abs/2611.00911)
-- [Project page](https://dengzhe-hou.github.io/S1CogBench/)
-- [Code](https://github.com/dengzhe-hou/S1CogBench)
-- [Current scores](https://dengzhe-hou.github.io/S1CogBench/#leaderboard)
-- [Result release guide](https://github.com/dengzhe-hou/S1CogBench/blob/main/docs/LATEST_RESULTS.md)
-- [Dataset mirror](https://huggingface.co/datasets/dengzhe-hou/S1CogBench)
+- [Project page](https://dengzhe-hou.github.io/CogJev/)
+- [Code](https://github.com/dengzhe-hou/CogJev)
+- [Current scores](https://dengzhe-hou.github.io/CogJev/#leaderboard)
+- [Result release guide](https://github.com/dengzhe-hou/CogJev/blob/main/docs/LATEST_RESULTS.md)
+- [Dataset mirror](https://huggingface.co/datasets/dengzhe-hou/CogJev)
 
 ## Citation
 
 ```bibtex
 @misc{hou2026s1cogbench,
-  title         = {{S1CogBench}: What System One Decision Models Can and Cannot Do on Cognitive Experiments},
+  title         = {{CogJev}: What System One Decision Models Can and Cannot Do on Cognitive Experiments},
   author        = {Hou, Dengzhe and Yamada, Kazunori D},
   year          = {2026},
   eprint        = {2611.00911},

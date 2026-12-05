@@ -1,0 +1,235 @@
+{
+  "model": "claude-haiku-5-5",
+  "release": "seven-model-20261205",
+  "horizon": {
+    "mean": 0.020250000000000018,
+    "ci95_low": -0.013029687392624292,
+    "ci95_high": 0.05352968739262433,
+    "n_units": 6
+  },
+  "bayesian": {
+    "likelihood": {
+      "mean": 0.0009095473908067575,
+      "ci95_low": 0.0007467830050636641,
+      "ci95_high": 0.001072311776549851,
+      "n_units": 200
+    },
+    "prior": {
+      "mean": 0.0010321380435323346,
+      "ci95_low": 0.0008679218745805746,
+      "ci95_high": 0.0011963542124840945,
+      "n_units": 200
+    }
+  },
+  "restless": {
+    "pre_step_accuracy_offsets_0_to_19": [
+      0.5666666666666667,
+      0.7,
+      0.9666666666666667,
+      0.9666666666666667,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0.9666666666666667,
+      0.9666666666666667,
+      0.65
+    ],
+    "runs": 10,
+    "full_accuracy": 0.9125
+  },
+  "rlwm": {
+    "points": [
+      {
+        "source": "haiku",
+        "set_size": 2,
+        "presentation": 1,
+        "mean": 0.3374248817286792,
+        "ci95_low": 0.3225244509208167,
+        "ci95_high": 0.35232531253654165,
+        "n_participants": 79
+      },
+      {
+        "source": "haiku",
+        "set_size": 2,
+        "presentation": 2,
+        "mean": 0.6997698504027617,
+        "ci95_low": 0.6796885183125131,
+        "ci95_high": 0.7198511824930104,
+        "n_participants": 79
+      },
+      {
+        "source": "haiku",
+        "set_size": 2,
+        "presentation": 3,
+        "mean": 0.9780015343306483,
+        "ci95_low": 0.968296701810956,
+        "ci95_high": 0.9877063668503406,
+        "n_participants": 79
+      },
+      {
+        "source": "haiku",
+        "set_size": 2,
+        "presentation": 4,
+        "mean": 0.9978902953586498,
+        "ci95_low": 0.9949394760147696,
+        "ci95_high": 1.00084111470253,
+        "n_participants": 79
+      },
+      {
+        "source": "haiku",
+        "set_size": 2,
+        "presentation": 5,
+        "mean": 1,
+        "ci95_low": 1.0,
+        "ci95_high": 1.0,
+        "n_participants": 79
+      },
+      {
+        "source": "haiku",
+        "set_size": 2,
+        "presentation": 6,
+        "mean": 1,
+        "ci95_low": 1.0,
+        "ci95_high": 1.0,
+        "n_participants": 79
+      },
+      {
+        "source": "haiku",
+        "set_size": 2,
+        "presentation": 7,
+        "mean": 1,
+        "ci95_low": 1.0,
+        "ci95_high": 1.0,
+        "n_participants": 79
+      },
+      {
+        "source": "haiku",
+        "set_size": 2,
+        "presentation": 8,
+        "mean": 1,
+        "ci95_low": 1.0,
+        "ci95_high": 1.0,
+        "n_participants": 79
+      },
+      {
+        "source": "haiku",
+        "set_size": 2,
+        "presentation": 9,
+        "mean": 1,
+        "ci95_low": 1.0,
+        "ci95_high": 1.0,
+        "n_participants": 79
+      },
+      {
+        "source": "haiku",
+        "set_size": 2,
+        "presentation": 10,
+        "mean": 1,
+        "ci95_low": 1.0,
+        "ci95_high": 1.0,
+        "n_participants": 34
+      },
+      {
+        "source": "haiku",
+        "set_size": 6,
+        "presentation": 1,
+        "mean": 0.2395814111841662,
+        "ci95_low": 0.22098990375585192,
+        "ci95_high": 0.2581729186124805,
+        "n_participants": 79
+      },
+      {
+        "source": "haiku",
+        "set_size": 6,
+        "presentation": 2,
+        "mean": 0.6260763818377371,
+        "ci95_low": 0.6034642039015993,
+        "ci95_high": 0.6486885597738749,
+        "n_participants": 79
+      },
+      {
+        "source": "haiku",
+        "set_size": 6,
+        "presentation": 3,
+        "mean": 0.9042375542468618,
+        "ci95_low": 0.8895537595046547,
+        "ci95_high": 0.918921348989069,
+        "n_participants": 79
+      },
+      {
+        "source": "haiku",
+        "set_size": 6,
+        "presentation": 4,
+        "mean": 0.9719492016215769,
+        "ci95_low": 0.9622602215980192,
+        "ci95_high": 0.9816381816451347,
+        "n_participants": 79
+      },
+      {
+        "source": "haiku",
+        "set_size": 6,
+        "presentation": 5,
+        "mean": 0.9915611814345991,
+        "ci95_low": 0.985921573844672,
+        "ci95_high": 0.9972007890245262,
+        "n_participants": 79
+      },
+      {
+        "source": "haiku",
+        "set_size": 6,
+        "presentation": 6,
+        "mean": 0.9967475386779184,
+        "ci95_low": 0.9935207435060526,
+        "ci95_high": 0.9999743338497843,
+        "n_participants": 79
+      },
+      {
+        "source": "haiku",
+        "set_size": 6,
+        "presentation": 7,
+        "mean": 1,
+        "ci95_low": 1.0,
+        "ci95_high": 1.0,
+        "n_participants": 79
+      },
+      {
+        "source": "haiku",
+        "set_size": 6,
+        "presentation": 8,
+        "mean": 1,
+        "ci95_low": 1.0,
+        "ci95_high": 1.0,
+        "n_participants": 79
+      },
+      {
+        "source": "haiku",
+        "set_size": 6,
+        "presentation": 9,
+        "mean": 1,
+        "ci95_low": 1.0,
+        "ci95_high": 1.0,
+        "n_participants": 79
+      },
+      {
+        "source": "haiku",
+        "set_size": 6,
+        "presentation": 10,
+        "mean": 1,
+        "ci95_low": 1.0,
+        "ci95_high": 1.0,
+        "n_participants": 69
+      }
+    ],
+    "source_history": "full original human block"
+  }
+}

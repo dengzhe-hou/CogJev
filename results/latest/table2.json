@@ -247,11 +247,11 @@
           "n": null
         },
         "Haiku": {
-          "printed": "n.a.",
+          "printed": "*",
           "file": "results.json",
           "row_id": "a00008",
           "value_raw": "",
-          "n": null
+          "n": 6136
         },
         "Reference": {
           "printed": "2.029",
@@ -493,11 +493,11 @@
           "n": null
         },
         "Haiku": {
-          "printed": "part.",
+          "printed": "18.62",
           "file": "results.json",
           "row_id": "a00016",
-          "value_raw": "",
-          "n": null
+          "value_raw": "18.62439024390244",
+          "n": 2460
         },
         "Reference": {
           "printed": "16.54",
@@ -2215,11 +2215,11 @@
           "n": null
         },
         "Haiku": {
-          "printed": "n.a.",
+          "printed": "*",
           "file": "results.json",
           "row_id": "a00072",
           "value_raw": "",
-          "n": null
+          "n": 20363
         },
         "Reference": {
           "printed": "1.367",
@@ -3317,5 +3317,5 @@
       }
     }
   ],
-  "release_id": "seven-model-20261204"
+  "release_id": "seven-model-20261205"
 }

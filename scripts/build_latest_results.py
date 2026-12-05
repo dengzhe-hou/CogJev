@@ -35,8 +35,12 @@ def apply_api_update(aggregate, targets, originals, sources):
         row = originals[target['cells'][label]['row_id']]
         assert row['model'] == model and row['mode_key'] == key, (model, key)
         row.pop('table2_marker', None)
-        row.update(value=point['value'], value_raw=str(point['value']), n=point['n'],
-                   n_raw=str(point['n']), value_status='finite', status='available_full_protocol',
+        value = point['value']
+        if 'table_marker' in point:
+            row['table2_marker'] = point['table_marker']
+        row.update(value=value, value_raw='' if value is None else str(value), n=point['n'],
+                   n_raw=str(point['n']), value_status='undefined' if value is None else 'finite',
+                   status=point.get('status', 'available_full_protocol'),
                    model_access='api', release_id=sources['release_id'], notes=point['notes'],
                    runtime_context={'device': 'provider_hosted', **point['runtime_context']},
                    source={'asset': 'primary_sources.json', 'source_field': f'/api_update/primary_points/{index}',
@@ -53,6 +57,8 @@ def apply_api_update(aggregate, targets, originals, sources):
         context = {key: point[key] for key in ('metric', 'metric_variant', 'target', 'unit')}
         source = {**base['source'], 'source_field': f'/api_update/additional_metrics/{index}',
                   'retained_field': point['source_field']}
+        if 'source_name' in point:
+            source['retained_source'] = point['source_name']
         aggregate['rows'].append({**base, **context,
                                   'row_id': f"latest/{model}/{base['mode_key']}/{point['metric']}",
                                   'value': point['value'], 'value_raw': str(point['value']),

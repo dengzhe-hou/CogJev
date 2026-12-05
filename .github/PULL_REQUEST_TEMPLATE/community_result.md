@@ -1,6 +1,6 @@
 # Community result
 
-Add the JSON produced by `python -m s1cogbench package` under `submissions/` and retain the original run locally. Follow [the submission guide](https://github.com/dengzhe-hou/S1CogBench/blob/main/docs/SUBMIT_RESULTS.md).
+Add the JSON produced by `python -m s1cogbench package` under `submissions/` and retain the original run locally. Follow [the submission guide](https://github.com/dengzhe-hou/CogJev/blob/main/docs/SUBMIT_RESULTS.md).
 
 - [ ] The run uses the original full inputs and scorer for each submitted mode.
 - [ ] Checkpoint, code revision, prompt, readout, precision, seeds and hardware are recorded.

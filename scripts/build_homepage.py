@@ -17,15 +17,15 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from s1cogbench.community import build_board
 SITE = ROOT / 'homepage'
-GITHUB = 'https://github.com/dengzhe-hou/S1CogBench/blob/main/'
+GITHUB = 'https://github.com/dengzhe-hou/CogJev/blob/main/'
 PAGE = '''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{title} · S1CogBench</title>
+<title>{title} · CogJev</title>
 <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@600&family=Noto+Sans:wght@400;600;700&display=swap">
 <link rel="stylesheet" href="../style.css"></head><body>
 <nav class="navbar" aria-label="Main navigation"><a href="../index.html#leaderboard">Leaderboard</a><a href="../index.html#tasks">Tasks</a><a href="../index.html#evaluate">Evaluate</a><a href="../index.html#resources">Resources</a></nav>
-<main class="doc-page"><p class="doc-back"><a href="../index.html#resources">Back to S1CogBench</a></p>
+<main class="doc-page"><p class="doc-back"><a href="../index.html#resources">Back to CogJev</a></p>
 {body}
 </main></body></html>
 '''
@@ -70,6 +70,8 @@ def main():
     argparse.ArgumentParser(description=__doc__).parse_args()
     shutil.copytree(ROOT / 'results/aggregate', SITE / 'data', dirs_exist_ok=True)
     for name in ['results.json', 'results.csv', 'table2.json', 'table2.csv', 'primary_sources.json', 'readout_sources.json']:
+        shutil.copy2(ROOT / 'results/latest' / name, SITE / 'data' / name)
+    for name in ['haiku_evaluation.json', 'haiku_uniform_intervals.json', 'haiku_timing.json', 'haiku_profiles.json', 'api_time_cost_per_target.csv', 'haiku_rlwm_curves.csv']:
         shutil.copy2(ROOT / 'results/latest' / name, SITE / 'data' / name)
     shutil.copy2(ROOT / 'results/aggregate/table2.json', SITE / 'data/table2_arxiv_20261031.json')
     shutil.copy2(ROOT / 'results/aggregate/table2.csv', SITE / 'data/table2_arxiv_20261031.csv')

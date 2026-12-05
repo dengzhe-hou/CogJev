@@ -1,10 +1,10 @@
 # Contribute a task to the extension track
 
-S1CogBench keeps its 24 paper tasks fixed. New paradigms join a separate extension track. An extension task is one Python file, `extensions/<task_id>/task.py`, plus any inputs its license lets you share. The command line finds it automatically, and models are evaluated, packaged and submitted the same way as on the paper tasks.
+CogJev keeps its 24 paper tasks fixed. New paradigms join a separate extension track. An extension task is one Python file, `extensions/<task_id>/task.py`, plus any inputs its license lets you share. The command line finds it automatically, and models are evaluated, packaged and submitted the same way as on the paper tasks.
 
 Extension tasks never change the paper suite. `--tasks all` still selects only the 27 paper modes, and the paper tables and maintainer results do not include extension tasks. Their leaderboards appear in a separate group on the project page.
 
-If you would rather not write the task file, describe the paradigm in a [paradigm proposal](https://github.com/dengzhe-hou/S1CogBench/issues/new?template=propose_paradigm.yml). Anyone can later turn a proposal into a task under the criteria below.
+If you would rather not write the task file, describe the paradigm in a [paradigm proposal](https://github.com/dengzhe-hou/CogJev/issues/new?template=propose_paradigm.yml). Anyone can later turn a proposal into a task under the criteria below.
 
 ## What a task needs before review
 
@@ -26,7 +26,7 @@ Copy `extensions/_template/` to `extensions/<task_id>/`. The directory name is t
 
 `TASK` describes the task, its source and its comparison context. The fields `protocol`, `mode`, `metric`, `metric_variant`, `scope`, `unit`, `aggregation` and `target` define which results can be compared, exactly as on the paper tasks ([PROTOCOLS.md](PROTOCOLS.md)). Change `protocol` whenever the protocol changes, so that results under the old and new versions are never ranked together.
 
-Most tasks need only `load_trials(root)`, which returns the trials in source order and lets S1CogBench score them with a built-in metric.
+Most tasks need only `load_trials(root)`, which returns the trials in source order and lets CogJev score them with a built-in metric.
 
 | `metric` | Adapter method | Trial target | Score |
 | --- | --- | --- | --- |

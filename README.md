@@ -1,4 +1,4 @@
-<h1 align="center">S1CogBench</h1>
+<h1 align="center">CogJev</h1>
 
 <h2 align="center">
   What System One Decision Models Can and Cannot Do on Cognitive Experiments
@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://arxiv.org/abs/2611.00911"><img src="https://img.shields.io/badge/arXiv-2611.00911-B31B1B" alt="arXiv paper 2611.00911"></a>
-  <a href="https://huggingface.co/datasets/dengzhe-hou/S1CogBench"><img src="https://img.shields.io/badge/Hugging%20Face-Results-FFB000" alt="Aggregate results on Hugging Face"></a>
+  <a href="https://huggingface.co/datasets/dengzhe-hou/CogJev"><img src="https://img.shields.io/badge/Hugging%20Face-Results-FFB000" alt="Aggregate results on Hugging Face"></a>
   <a href="docs/QUICKSTART.md"><img src="https://img.shields.io/badge/Docs-Quickstart-2878D0" alt="Quickstart documentation"></a>
   <a href="results/latest/table2.csv"><img src="https://img.shields.io/badge/Results-Table%203-2A8C82" alt="Table 3 as a CSV file"></a>
   <a href="task_catalog.json"><img src="https://img.shields.io/badge/Tasks-Catalogue-2A8C82" alt="Task catalogue"></a>
@@ -20,12 +20,12 @@
 </p>
 
 <p align="center">
-  <em>S1CogBench connects cognitive tasks to model evaluation.</em>
+  <em>CogJev connects cognitive tasks to model evaluation.</em>
 </p>
 
-Decision-making in humans and AI involves multiple cognitive abilities. System One decision models produce fast, structured choices. Their cognitive strengths and limitations, however, remain poorly understood. We introduce S1CogBench, a benchmark of 24 established cognitive tasks and 27 evaluation modes, evaluating seven open models and the API model Jev. It combines human-response prediction, autonomous execution, and controlled task manipulations to reveal strengths and failures that aggregate scores miss. We find distinct behavioral profiles across the evaluated models. In these models, strong performance on some learning tasks coexists with failures to gather information or adapt to feedback, while high accuracy does not guarantee human-like responses to changing task demands. Shared readout controls show that model rankings depend partly on how choices are extracted. Separate latency comparisons with generative language models show that long responses are much slower than direct decisions, whereas matched one-token generation adds little overhead. To our knowledge, S1CogBench is the first benchmark of System One decision models on established cognitive experiments. It provides a common empirical basis for identifying their capabilities and limitations before integrating them into automated decision systems.
+Decision-making in humans and AI involves multiple cognitive abilities. System One decision models produce fast, structured choices. Their cognitive strengths and limitations, however, remain poorly understood. We introduce CogJev, a benchmark of 24 established cognitive tasks and 27 evaluation modes. We evaluate seven open models and Jev, with Haiku as a generative comparison on selected tasks. It combines human-response prediction, autonomous execution, and controlled task manipulations to reveal strengths and failures that aggregate scores miss. We find distinct behavioral profiles across the evaluated models. In these models, strong performance on some learning tasks coexists with failures to gather information or adapt to feedback, while high accuracy does not guarantee human-like responses to changing task demands. Shared readout controls show that model rankings depend partly on how choices are extracted. Separate latency comparisons with generative language models show that long responses are much slower than direct decisions, whereas matched one-token generation adds little overhead. To our knowledge, CogJev is the first benchmark of System One decision models on established cognitive experiments. It provides a common empirical basis for identifying their capabilities and limitations before integrating them into automated decision systems.
 
-Read the paper on [arXiv](https://arxiv.org/abs/2611.00911). The original arXiv aggregate is also on [Hugging Face](https://huggingface.co/datasets/dengzhe-hou/S1CogBench).
+Read the paper on [arXiv](https://arxiv.org/abs/2611.00911). The aggregate results are also on [Hugging Face](https://huggingface.co/datasets/dengzhe-hou/CogJev).
 
 ## Add a model or inspect a protocol
 
@@ -46,8 +46,8 @@ Use [the comparison guide](docs/COMPARISON_GUIDE.md) to distinguish action rules
 > Use Python 3.12, as in the commands below. Only a bit-for-bit match with the 2026-10-26 CPU validation needs Python 3.11. Under Python 3.12, 6 of the 27 modes differ from it in the last digits of floats, at most 3e-14 relative, because Python 3.12 made the built-in float `sum()` compensated ([reproduction record](docs/REPRODUCTION.md)).
 
 ```bash
-git clone https://github.com/dengzhe-hou/S1CogBench.git
-cd S1CogBench
+git clone https://github.com/dengzhe-hou/CogJev.git
+cd CogJev
 python3.12 -m venv .venv && source .venv/bin/activate
 python -m pip install -r requirements.txt
 ```
@@ -84,7 +84,7 @@ Add `@<commit>` after the model id to pin a revision, and set `S1_HF_DTYPE=float
 
 **Or get a reliability count in about an hour.** The eight lite targets rank the evaluated models as the full 26 do, and `score` gives a 95% bootstrap interval against uniform choice for each. [The Colab notebook](examples/colab_lite.ipynb) runs these two commands for a Hugging Face model.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dengzhe-hou/S1CogBench/blob/main/examples/colab_lite.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dengzhe-hou/CogJev/blob/main/examples/colab_lite.ipynb)
 
 ```bash
 python -m s1cogbench eval --adapter hf:Qwen/Qwen2.5-1.5B-Instruct --device cuda:0 --tasks lite --output runs/qwen2.5-1.5b-lite
@@ -108,7 +108,7 @@ The count of the 26 directional targets on which a model beats uniform choice wi
 
 ## Submit your model's scores
 
-Evaluate your model, compare its `results.json` locally on the [project page](https://dengzhe-hou.github.io/S1CogBench/#explorer), and package a completed run for the [community leaderboard](https://dengzhe-hou.github.io/S1CogBench/#community).
+Evaluate your model, compare its `results.json` locally on the [project page](https://dengzhe-hou.github.io/CogJev/#explorer), and package a completed run for the [community leaderboard](https://dengzhe-hou.github.io/CogJev/#community).
 
 ```bash
 # Fill examples/submission_metadata.json and save it as runs/my-model/metadata.json.
@@ -129,7 +129,7 @@ cp -r extensions/_template extensions/my_task      # then fill in TASK and load_
 python -m s1cogbench eval --smoke --tasks my_task --output runs/my-task-smoke
 ```
 
-Read [the task guide](docs/ADD_TASK.md) for the review criteria, and [CONTRIBUTING.md](CONTRIBUTING.md) for all ways to contribute. To suggest a paradigm without writing code, open a [paradigm proposal](https://github.com/dengzhe-hou/S1CogBench/issues/new?template=propose_paradigm.yml). To report an error in the documentation, code, data, results or leaderboard, open an [error report](https://github.com/dengzhe-hou/S1CogBench/issues/new?template=correction.yml).
+Read [the task guide](docs/ADD_TASK.md) for the review criteria, and [CONTRIBUTING.md](CONTRIBUTING.md) for all ways to contribute. To suggest a paradigm without writing code, open a [paradigm proposal](https://github.com/dengzhe-hou/CogJev/issues/new?template=propose_paradigm.yml). To report an error in the documentation, code, data, results or leaderboard, open an [error report](https://github.com/dengzhe-hou/CogJev/issues/new?template=correction.yml).
 
 ## From a task source to a result row
 
@@ -219,7 +219,7 @@ Each reference keeps its own target, fit and provenance. A human-action NLL is n
 | Read the latency, generation and readout controls | [Supplementary controls](docs/SUPPLEMENTARY_CONTROLS.md) · [Latency](docs/LATENCY.md) |
 | Share my results | [Submit results](docs/SUBMIT_RESULTS.md) |
 | Add a new cognitive task | [Task guide](docs/ADD_TASK.md) · [Extension tasks](extensions/README.md) |
-| Suggest a paradigm or report an error | [Paradigm proposal](https://github.com/dengzhe-hou/S1CogBench/issues/new?template=propose_paradigm.yml) · [Error report](https://github.com/dengzhe-hou/S1CogBench/issues/new?template=correction.yml) |
+| Suggest a paradigm or report an error | [Paradigm proposal](https://github.com/dengzhe-hou/CogJev/issues/new?template=propose_paradigm.yml) · [Error report](https://github.com/dengzhe-hou/CogJev/issues/new?template=correction.yml) |
 
 ## Repository layout
 
@@ -237,11 +237,11 @@ Each main folder has a README that explains its files.
 
 ## Citation
 
-If you use S1CogBench in your research, please cite.
+If you use CogJev in your research, please cite.
 
 ```bibtex
-@misc{hou2026s1cogbench,
-  title         = {{S1CogBench}: What System One Decision Models Can and Cannot Do on Cognitive Experiments},
+@misc{hou2026cogjev,
+  title         = {{CogJev}: What System One Decision Models Can and Cannot Do on Cognitive Experiments},
   author        = {Hou, Dengzhe and Yamada, Kazunori D},
   year          = {2026},
   eprint        = {2611.00911},
@@ -253,7 +253,7 @@ If you use S1CogBench in your research, please cite.
 
 ## License
 
-Original S1CogBench project software is licensed under [MIT](LICENSE). Third-party code, models and data keep their original terms, and gated participant data and model weights are not bundled. See [license status](docs/LICENSE_STATUS.md).
+Original CogJev project software is licensed under [MIT](LICENSE). Third-party code, models and data keep their original terms, and gated participant data and model weights are not bundled. See [license status](docs/LICENSE_STATUS.md).
 
 
 ## Appendix details

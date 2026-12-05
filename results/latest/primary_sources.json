@@ -1,5 +1,5 @@
 {
-  "release_id": "seven-model-20261204",
+  "release_id": "seven-model-20261205",
   "paper_source_commit": "20bee5d394268ba2a7c109b0b5069d238da3b80f",
   "models": {
     "Laya": "laya",
@@ -5704,11 +5704,11 @@
   ],
   "model_API_calls_for_export": 0,
   "restricted_participant_transcripts": false,
-  "snapshot_date": "2026-12-04",
+  "snapshot_date": "2026-12-05",
   "api_update": {
     "model": "claude_haiku_5_5",
     "label": "Haiku",
-    "paper_source_commit": "24bc8ecd800c7da8b6d61eedb6b63fc170846923",
+    "paper_source_commit": "c1ede4ac5191edbfe4b1bfcf5b264c729c6e615d",
     "primary_points": [
       {
         "mode_key": "wcst:human_predictive",
@@ -5795,6 +5795,59 @@
           "readout": "final legal option key"
         },
         "notes": "31,242 of 34,720 free choices select the arm with the higher expected reward across 31 timelines. Each history uses the response to the model's own choice."
+      },
+      {
+        "mode_key": "probability_coherence_judgment",
+        "value": 18.62439024390244,
+        "n": 2460,
+        "decisions": 2460,
+        "expected_printed": "18.62",
+        "source": "haiku_coherence_20261204/COHERENCE_CLOSED_SOURCE_ACCEPTANCE.json",
+        "source_field": "/mean_absolute_error_percentage_points",
+        "runtime_context": {
+          "readout": "numeric report"
+        },
+        "notes": "Mean absolute difference from the observed human report, in percentage points across 2,460 items."
+      },
+      {
+        "mode_key": "multiple_cue_judgment",
+        "value": null,
+        "n": 6136,
+        "decisions": 6136,
+        "expected_printed": "*",
+        "table_marker": "*",
+        "status": "available_full_protocol",
+        "source": "cogjev_arxiv_v3_final_20261205/CORE_STATS_prediction_reissues.json",
+        "source_field": "/prediction_reissues/multiple_cue_judgment",
+        "runtime_context": {
+          "readout": "stated probability",
+          "first_output_cap": 4096,
+          "reissue_caps": [
+            4096,
+            8192
+          ]
+        },
+        "notes": "Table 3 leaves the two task cells blank under the paired reporting rule. 0 of 6,136 replies remain invalid. 664 valid replies have zero probability for the observed human choice. The corresponding full-task NLL and scope are in haiku_evaluation.json."
+      },
+      {
+        "mode_key": "mouselab_tree:human_predictive",
+        "value": null,
+        "n": 20363,
+        "decisions": 20363,
+        "expected_printed": "*",
+        "table_marker": "*",
+        "status": "partial_records_retained",
+        "source": "cogjev_arxiv_v3_final_20261205/CORE_STATS_prediction_reissues.json",
+        "source_field": "/prediction_reissues/mouselab_prediction",
+        "runtime_context": {
+          "readout": "stated probability",
+          "first_output_cap": 4096,
+          "reissue_caps": [
+            4096,
+            8192
+          ]
+        },
+        "notes": "Table 3 leaves the two task cells blank under the paired reporting rule. 7 of 20,363 replies remain invalid. 4,414 valid replies have zero probability for the observed human choice. The corresponding full-task NLL and scope are in haiku_evaluation.json."
       }
     ],
     "additional_metrics": [
@@ -5824,6 +5877,16 @@
         "unit": "fraction",
         "value": 0.006401176099609906,
         "source_field": "/original_metric_values_under_scoped_recovery/set_loss_error/participant_mean"
+      },
+      {
+        "mode_key": "wcst:human_predictive",
+        "metric": "accuracy",
+        "metric_variant": "argmax_objective_accuracy_participant_mean",
+        "target": "source_correct_action_under_human_history",
+        "unit": "fraction",
+        "value": 0.5504970456284984,
+        "source_field": "/score",
+        "source_name": "cogjev_arxiv_v3_final_20261205/TABLE5_HAIKU_ACCURACY.json"
       }
     ],
     "restless_reversal_windows": {

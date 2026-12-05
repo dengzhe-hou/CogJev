@@ -1,19 +1,19 @@
 cff-version: 1.2.0
-message: "Please cite S1CogBench when using its task interfaces, protocols, or results."
+message: "Please cite CogJev when using its task interfaces, protocols, or results."
 type: software
-title: "S1CogBench: What System One Decision Models Can and Cannot Do on Cognitive Experiments"
+title: "CogJev: What System One Decision Models Can and Cannot Do on Cognitive Experiments"
 authors:
   - family-names: Hou
     given-names: Dengzhe
   - family-names: Yamada
     given-names: Kazunori D
 version: "2026.10.28"
-repository-code: "https://github.com/dengzhe-hou/S1CogBench"
-url: "https://dengzhe-hou.github.io/S1CogBench/"
+repository-code: "https://github.com/dengzhe-hou/CogJev"
+url: "https://dengzhe-hou.github.io/CogJev/"
 license: MIT
 preferred-citation:
   type: article
-  title: "S1CogBench: What System One Decision Models Can and Cannot Do on Cognitive Experiments"
+  title: "CogJev: What System One Decision Models Can and Cannot Do on Cognitive Experiments"
   authors:
     - family-names: Hou
       given-names: Dengzhe

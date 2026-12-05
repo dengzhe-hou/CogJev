@@ -1,8 +1,8 @@
 Domain,Task mode,Primary target,Better direction,Uniform,Laya,Intern,Llama,Minitaur,Qwen,Nox,CLM,Jev,Opus,Sonnet,Haiku,Reference
 Evidence,Bayesian urn,Posterior MAE,lower,0.349,0.291,0.235,0.240,0.294,0.246,0.175,0.286,0.068,0.001,0.001,0.001,0.000
-Evidence,Multiple-cue judgment,Human NLL,lower,2.197,2.342,1.570,2.687,1.984,3.012,1.491,2.675,+∞,n.a.,n.a.,n.a.,2.029
+Evidence,Multiple-cue judgment,Human NLL,lower,2.197,2.342,1.570,2.687,1.984,3.012,1.491,2.675,+∞,n.a.,n.a.,*,2.029
 Evidence,Multi-attribute choice,Human NLL,lower,0.693,0.730,0.546,0.786,0.722,0.613,0.366,1.039,0.329,n.a.,n.a.,0.206s,0.192
-Evidence,Probability coherence,Human MAE (pp),lower,32.13,32.98,18.95,28.57,19.04,21.87,18.03,42.13,17.66,canc.,canc.,part.,16.54
+Evidence,Probability coherence,Human MAE (pp),lower,32.13,32.98,18.95,28.57,19.04,21.87,18.03,42.13,17.66,canc.,canc.,18.62,16.54
 Category,SHJ categories,Accuracy (%),higher,50.0,50.0,65.0,52.9,54.5,71.3,94.5,50.4,87.4,n.e.,n.e.,91.2,93.8
 Category,Medin categories,Accuracy (%),higher,50.0,49.6,72.3,53.5,55.9,53.8,92.8,50.4,86.8,n.e.,n.e.,97.4,96.6
 Category,Weather prediction,Accuracy (%),higher,50.0,54.5,73.0,47.5,53.8,50.5,81.2,52.5,80.8,n.e.,n.e.,80.2,78.2
@@ -16,7 +16,7 @@ Exploration,"Horizon, prediction",Human NLL,lower,0.693,0.702,0.518,0.503,0.409,
 Exploration,"Horizon, autonomous",Optimal (%),higher,50.0,54.8,78.7,66.4,71.7,63.3,86.0,50.0,82.9,n.f.,n.f.,90.0,74.6
 Exploration,Stationary bandits,Optimal arm (%),higher,12.5,17.6,37.4,13.5,9.8,28.9,35.4,15.4,47.0,n.e.,n.e.,n.e.,68.1
 Information,Hybrid sampling,Human NLL,lower,1.386,1.390,1.116,1.515,1.039,2.648,2.044,3.012,+∞,n.a.,n.a.,n.a.,0.264
-Information,"Mouselab, prediction",Human NLL,lower,1.634,1.717,2.109,2.743,2.125,2.464,1.619,7.817,1.458,n.a.,n.a.,n.a.,1.367
+Information,"Mouselab, prediction",Human NLL,lower,1.634,1.717,2.109,2.743,2.125,2.464,1.619,7.817,1.458,n.a.,n.a.,*,1.367
 Information,"Mouselab, autonomous",Expected return,higher,7.01,0.00,0.00,3.77,0.00,17.40,3.77,0.00,8.21,n.e.,n.e.,n.e.,11.77
 Preference,BART,Mean reward,higher,0.84,0.00,0.74,0.28,0.00,0.00,4.72,1.03,1.76,n.e.,n.e.,6.27,10.49
 Preference,Temporal discounting,Delayed reward (%),,50.0,0.0,16.7,0.0,80.0,90.0,16.7,0.0,50.0,n.e.,n.e.,77.8,41.5
