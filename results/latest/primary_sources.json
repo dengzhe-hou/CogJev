@@ -5803,7 +5803,7 @@
         "decisions": 2460,
         "expected_printed": "18.62",
         "source": "haiku_coherence_20261204/COHERENCE_CLOSED_SOURCE_ACCEPTANCE.json",
-        "source_field": "/mean_absolute_error_percentage_points",
+        "source_field": "/summary/primary_mae_original_percentage_points",
         "runtime_context": {
           "readout": "numeric report"
         },

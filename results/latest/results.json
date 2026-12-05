@@ -56226,7 +56226,7 @@
         "asset": "primary_sources.json",
         "source_field": "/api_update/primary_points/6",
         "retained_source": "haiku_coherence_20261204/COHERENCE_CLOSED_SOURCE_ACCEPTANCE.json",
-        "retained_field": "/mean_absolute_error_percentage_points",
+        "retained_field": "/summary/primary_mae_original_percentage_points",
         "paper_source_commit": "c1ede4ac5191edbfe4b1bfcf5b264c729c6e615d"
       },
       "runtime_context": {
