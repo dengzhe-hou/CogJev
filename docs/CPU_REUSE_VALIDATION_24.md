@@ -4,7 +4,7 @@ A separate source copy and independent package environments completed all 24 sel
 
 The environment used Python 3.11.5, CPU PyTorch 2.10.0, and a fresh Julia 1.4.1 depot. These checks establish task execution and scoring with those inputs. They do not repeat inference for five neural checkpoints, acquire gated records independently, or grant redistribution rights.
 
-All 27 modes now run through `python -m s1cogbench eval`, and running this validation's reference policy through it reproduces the table below; see [REPRODUCTION.md](REPRODUCTION.md). The earlier `scripts/benchmark_paper_tasks.py` keeps Horizon prediction and execution, Mouselab prediction and execution, Two-step execution, and probabilistic-posterior reporting. Source data and runtimes follow [DATA.md](DATA.md). Runtime records retain hardware and sharing context, and latency is not a human reaction-time measure.
+All 27 modes now run through `python -m cogjev eval`, and running this validation's reference policy through it reproduces the table below; see [REPRODUCTION.md](REPRODUCTION.md). The earlier `scripts/benchmark_paper_tasks.py` keeps Horizon prediction and execution, Mouselab prediction and execution, Two-step execution, and probabilistic-posterior reporting. Source data and runtimes follow [DATA.md](DATA.md). Runtime records retain hardware and sharing context, and latency is not a human reaction-time measure.
 
 | Task | Mode | Full inputs | Original scored count | Result |
 | --- | --- | ---: | ---: | --- |
@@ -36,4 +36,4 @@ All 27 modes now run through `python -m s1cogbench eval`, and running this valid
 | Nonliteral number interpretation | primary_protocol | 330 | 330 | complete |
 | Performance self assessment | primary_protocol | 108248 | 108248 | complete |
 
-BART ran the 10-run code default here (450 balloons). The accepted five-model rows, and `python -m s1cogbench eval`, use the 20 runs (900 balloons) of the accepted rows.
+BART ran the 10-run code default here (450 balloons). The accepted five-model rows, and `python -m cogjev eval`, use the 20 runs (900 balloons) of the accepted rows.

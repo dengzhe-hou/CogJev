@@ -10,7 +10,7 @@
       "runner_note": "Existing research runner, not a claim of clean-machine validation for this task.",
       "sources": [
         {
-          "source_library": "S1CogBench existing inventory",
+          "source_library": "CogJev existing inventory",
           "manipulations": "prior base rate; urn likelihood and observed color",
           "original_papers": [
             {
@@ -489,7 +489,7 @@
       "runner_note": "Existing research runner, not a claim of clean-machine validation for this task.",
       "sources": [
         {
-          "source_library": "S1CogBench existing inventory",
+          "source_library": "CogJev existing inventory",
           "manipulations": "Set size 2–6; stimulus repetition count; repetition spacing",
           "original_papers": [
             {
@@ -615,7 +615,7 @@
       "runner_note": "Existing research runner, not a claim of clean-machine validation for this task.",
       "sources": [
         {
-          "source_library": "S1CogBench existing inventory",
+          "source_library": "CogJev existing inventory",
           "manipulations": "Hidden sorting-rule switches; feedback valence; rule stability period",
           "original_papers": [
             {
@@ -711,7 +711,7 @@
       "runner_note": "Existing research runner, not a claim of clean-machine validation for this task.",
       "sources": [
         {
-          "source_library": "S1CogBench existing inventory",
+          "source_library": "CogJev existing inventory",
           "manipulations": "Time-varying reward; feedback history; independent confidence report",
           "original_papers": [
             {
@@ -1009,7 +1009,7 @@
       "runner_note": "Existing research runner, not a claim of clean-machine validation for this task.",
       "sources": [
         {
-          "source_library": "S1CogBench existing inventory",
+          "source_library": "CogJev existing inventory",
           "manipulations": "Future opportunities 1/6; forced information 3:1/2:2; initial reward difference",
           "original_papers": [
             {
@@ -1367,7 +1367,7 @@
       "runner_note": "Existing research runner, not a claim of clean-machine validation for this task.",
       "sources": [
         {
-          "source_library": "S1CogBench existing inventory",
+          "source_library": "CogJev existing inventory",
           "manipulations": "Number of arms; reward distribution; duration; full history/statistical summary",
           "original_papers": [
             {
@@ -1565,7 +1565,7 @@
       "runner_note": "Existing research runner, not a claim of clean-machine validation for this task.",
       "sources": [
         {
-          "source_library": "S1CogBench existing inventory",
+          "source_library": "CogJev existing inventory",
           "manipulations": "Left/right sampling information; continue sampling/stop available; sampling phase",
           "original_papers": [
             {
@@ -1622,7 +1622,7 @@
       "runner_note": "Existing research runner, not a claim of clean-machine validation for this task.",
       "sources": [
         {
-          "source_library": "S1CogBench existing inventory",
+          "source_library": "CogJev existing inventory",
           "manipulations": "Hidden payoffs in the tree; information revealing and stopping; information cost",
           "original_papers": [
             {
@@ -2160,7 +2160,7 @@
       "runner_note": "Existing research runner, not a claim of clean-machine validation for this task.",
       "sources": [
         {
-          "source_library": "S1CogBench existing inventory",
+          "source_library": "CogJev existing inventory",
           "manipulations": "Interaction of reward with common/rare transitions 70/30",
           "original_papers": [
             {
@@ -3020,7 +3020,7 @@
       "runner_note": "Existing research runner, not a claim of clean-machine validation for this task.",
       "sources": [
         {
-          "source_library": "S1CogBench existing inventory",
+          "source_library": "CogJev existing inventory",
           "manipulations": "population-difference difficulty; correct/incorrect; independent 1–6 confidence rating",
           "original_papers": [
             {

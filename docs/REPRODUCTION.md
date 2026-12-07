@@ -3,7 +3,7 @@
 This record describes the released arXiv snapshot and its measured validation. Later manuscript evidence is versioned separately as described in [RELEASE_SCOPE.md](RELEASE_SCOPE.md). New offline tooling tests do not extend the neural-reproduction claims recorded below.
 
 
-`python -m s1cogbench eval` dispatches every mode to the original runner and scorer. To check that it changes no protocol, prompt, history, sample, seed or scorer, reference adapters were run through it on the inputs of the 2026-10-26 CPU validation (rebuilt on the lab cluster from the project snapshot), on CPU through Slurm on c01, with the pins of `requirements.txt`.
+`python -m cogjev eval` dispatches every mode to the original runner and scorer. To check that it changes no protocol, prompt, history, sample, seed or scorer, reference adapters were run through it on the inputs of the 2026-10-26 CPU validation (rebuilt on the lab cluster from the project snapshot), on CPU through Slurm on c01, with the pins of `requirements.txt`.
 
 ## CPU reference: 27/27 modes identical
 
@@ -65,7 +65,7 @@ No API call was made. Every saved exchange of the accepted 2026-10-30 runs was r
 
 ## First real-model pass
 
-Llama-3.1-8B-Instruct ran through `python -m s1cogbench eval --smoke --smoke-calls 20` in every mode, with the software versions of the accepted runs (torch 2.10.0+cu128, transformers 5.3.0, accelerate 1.13.0) on one `3g.40gb` MIG slice of an A100 80GB. The job took 6 minutes 34 seconds, about 0.11 GPU-hours, and made no paid call.
+Llama-3.1-8B-Instruct ran through `python -m cogjev eval --smoke --smoke-calls 20` in every mode, with the software versions of the accepted runs (torch 2.10.0+cu128, transformers 5.3.0, accelerate 1.13.0) on one `3g.40gb` MIG slice of an A100 80GB. The job took 6 minutes 34 seconds, about 0.11 GPU-hours, and made no paid call.
 
 The real adapter passes through the original runner of every mode. The one failure is an adapter mismatch: `examples/llama8b_event_agent.py` reads an urn question and stops on nonliteral number. `examples/llama8b_social_numeric_agent.py`, the numeric report of the accepted run, runs that mode.
 

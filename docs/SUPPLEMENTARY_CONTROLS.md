@@ -14,7 +14,7 @@ Nox and CLM were timed on 2026-11-04 with the same requests, warm-up and timer o
 
 ## CLM left-truncation control
 
-CLM's official embedding server keeps the first 2,048 tokens of each text, so in 11 modes a long state loses its end, including the question, on some calls (for example about 66% of WCST calls). The control repeats those 11 modes with `S1COGBENCH_CLM_TRUNCATION_SIDE=left`, which keeps the last 2,048 tokens. It is labeled separately and does not replace the official-setup results. `scripts/check_clm_truncation_side.py` confirms the server honours the setting before the run (cosine 0.999962 with left truncation, 0.903983 under the default).
+CLM's official embedding server keeps the first 2,048 tokens of each text, so in 11 modes a long state loses its end, including the question, on some calls (for example about 66% of WCST calls). The control repeats those 11 modes with `COGJEV_CLM_TRUNCATION_SIDE=left`, which keeps the last 2,048 tokens. It is labeled separately and does not replace the official-setup results. `scripts/check_clm_truncation_side.py` confirms the server honours the setting before the run (cosine 0.999962 with left truncation, 0.903983 under the default).
 
 | Target | Better | Uniform | Official | Left |
 | --- | --- | ---: | ---: | ---: |

@@ -71,7 +71,7 @@
     "No participant/trial responses, original transcripts, per-participant identifiers, gated data or model weights are included."
   ],
   "data_and_code_conditions": {
-    "code_license": "Original S1CogBench project software is MIT licensed. Third-party code, models and source data retain their original terms.",
+    "code_license": "Original CogJev project software is MIT licensed. Third-party code, models and source data retain their original terms.",
     "upstream_data": "Original provider terms apply independently. No blanket redistribution permission is asserted.",
     "psych101_test": "Provider access/conditions required; not redistributed.",
     "cpu_example": "400 newly generated urn queries using a pinned public CogBench source; analytical Bayes, no GPU or model weights.",

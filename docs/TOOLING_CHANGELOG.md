@@ -8,7 +8,9 @@ New runs record the tooling version as `cogjev_version` in `run_config.json`. `p
 
 Environment variables that started with `S1COGBENCH_` now start with `COGJEV_`. They are `COGJEV_EXTRA_PATH`, `COGJEV_EXTENSIONS`, `COGJEV_MINITAUR_MODEL_DIR`, `COGJEV_NOX_MODEL_DIR`, `COGJEV_CLM_HEAD`, `COGJEV_QWEN8B_DIR`, `COGJEV_CLM_EMB_URL`, `COGJEV_CLM_TRUNCATION_SIDE` and `COGJEV_CLM_TRUNCATION_LOG`. The former name is read when the new one is not set, and the new name wins when both are set. The short `S1_*` variables of the adapter templates keep their names.
 
-Files downloaded from the project page start with `cogjev-`. The BibTeX key in `llms.txt` is `hou2026cogjev`, as in the README. Figure 1 on the README and the project page is exported again from the paper's current figure, so it shows the CogJev heading and the current model cards. The plan schema of the P2 decision controls is now `cogjev-p2-original-participant-partition-v1`, and no code reads it. Result files, submissions and other records of past runs are unchanged.
+Files downloaded from the project page start with `cogjev-`. The BibTeX key in `llms.txt` is `hou2026cogjev`, as in the README. Figure 1 on the README and the project page is exported again from the paper's current figure, so it shows the CogJev heading and the current model cards. The plan schema of the P2 decision controls is now `cogjev-p2-original-participant-partition-v1`, and no code reads it.
+
+The name also changed in text fields of the published aggregate files. These are `source_library` in `results/aggregate/tasks.json` and `task_catalog.json`, the title and one description in `results/aggregate/result_schema.json`, and the license note in `results/aggregate/data_manifest.json`. It changed as well in the copyright line of `LICENSE`, in the reproduction notes, and in the Intern adapter's internal module name and calibration note. No result value, result row or submission changed.
 
 ## 2026-11-20
 

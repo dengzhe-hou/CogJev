@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "S1CogBench public aggregate result row",
+  "title": "CogJev public aggregate result row",
   "type": "object",
   "required": [
     "row_id",
@@ -63,7 +63,7 @@
     },
     "status": {
       "type": "string",
-      "description": "Row state. Accepted cells: available_full_protocol and the complete_* source states. Table 3 cells without a value: not_applicable_readout (n.a.: no option probabilities for an NLL target), partial_records_retained (part.), not_evaluated (n.e.: outside the measured scope), non_full_prefix_only (n.f.), cancelled_before_generation (canc.), all_responses_invalid (inv.). Local runs of python -m s1cogbench: user_supplied_full_protocol, user_supplied_incomplete."
+      "description": "Row state. Accepted cells: available_full_protocol and the complete_* source states. Table 3 cells without a value: not_applicable_readout (n.a.: no option probabilities for an NLL target), partial_records_retained (part.), not_evaluated (n.e.: outside the measured scope), non_full_prefix_only (n.f.), cancelled_before_generation (canc.), all_responses_invalid (inv.). Local runs of python -m cogjev: user_supplied_full_protocol, user_supplied_incomplete."
     },
     "notes": {
       "type": "string"

@@ -12,7 +12,7 @@ REVISION = "1e65a988dacbcf00b84aee7366f9e47563407000"
 
 def load_official_inference():
     """Import the inference.py distributed with this exact official checkpoint."""
-    name = "s1cogbench_intern_decision_4b_official"
+    name = "cogjev_intern_decision_4b_official"
     if name not in sys.modules:
         spec = importlib.util.spec_from_file_location(name, MODEL_DIR / "inference.py")
         module = importlib.util.module_from_spec(spec)
@@ -72,7 +72,7 @@ class InternDecisionChoice:
             "interface": "Original masked assistant JSON skeleton; one causal forward; no free-text generation.",
             "max_input_tokens": 8192,
             "history": "Full supplied state; official encoder raises above 8192 tokens without truncation.",
-            "calibration": "Published checkpoint calibration, not fitted on S1CogBench; not transferred to Qwen.",
+            "calibration": "Published checkpoint calibration, not fitted on CogJev; not transferred to Qwen.",
             "numerical_normalization": "Divide official probabilities by their sum; raw values retained. No recalibration.",
             "prior_training_overlap": "Not ruled out by public model documentation.",
         }

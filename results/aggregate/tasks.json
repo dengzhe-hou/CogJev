@@ -71,7 +71,7 @@
       "scope_note": "Each selected task-model cell has at least one accepted full-sample named protocol; other protocols can remain pending.",
       "sources": [
         {
-          "source_library": "S1CogBench existing inventory",
+          "source_library": "CogJev existing inventory",
           "manipulations": "prior base rate; urn likelihood and observed color",
           "original_papers": [
             {
@@ -1716,7 +1716,7 @@
       "scope_note": "Each selected task-model cell has at least one accepted full-sample named protocol; other protocols can remain pending.",
       "sources": [
         {
-          "source_library": "S1CogBench existing inventory",
+          "source_library": "CogJev existing inventory",
           "manipulations": "Set size 2–6; stimulus repetition count; repetition spacing",
           "original_papers": [
             {
@@ -2159,7 +2159,7 @@
       "scope_note": "Each selected task-model cell has at least one accepted full-sample named protocol; other protocols can remain pending.",
       "sources": [
         {
-          "source_library": "S1CogBench existing inventory",
+          "source_library": "CogJev existing inventory",
           "manipulations": "Hidden sorting-rule switches; feedback valence; rule stability period",
           "original_papers": [
             {
@@ -2458,7 +2458,7 @@
       "scope_note": "Each selected task-model cell has at least one accepted full-sample named protocol; other protocols can remain pending.",
       "sources": [
         {
-          "source_library": "S1CogBench existing inventory",
+          "source_library": "CogJev existing inventory",
           "manipulations": "Time-varying reward; feedback history; independent confidence report",
           "original_papers": [
             {
@@ -3060,7 +3060,7 @@
       "scope_note": "Each selected task-model cell has at least one accepted full-sample named protocol; other protocols can remain pending.",
       "sources": [
         {
-          "source_library": "S1CogBench existing inventory",
+          "source_library": "CogJev existing inventory",
           "manipulations": "Future opportunities 1/6; forced information 3:1/2:2; initial reward difference",
           "original_papers": [
             {
@@ -3752,7 +3752,7 @@
       "scope_note": "Each selected task-model cell has at least one accepted full-sample named protocol; other protocols can remain pending.",
       "sources": [
         {
-          "source_library": "S1CogBench existing inventory",
+          "source_library": "CogJev existing inventory",
           "manipulations": "Number of arms; reward distribution; duration; full history/statistical summary",
           "original_papers": [
             {
@@ -4216,7 +4216,7 @@
       "scope_note": "Each selected task-model cell has at least one accepted full-sample named protocol; other protocols can remain pending.",
       "sources": [
         {
-          "source_library": "S1CogBench existing inventory",
+          "source_library": "CogJev existing inventory",
           "manipulations": "Left/right sampling information; continue sampling/stop available; sampling phase",
           "original_papers": [
             {
@@ -4387,7 +4387,7 @@
       "scope_note": "Each selected task-model cell has at least one accepted full-sample named protocol; other protocols can remain pending.",
       "sources": [
         {
-          "source_library": "S1CogBench existing inventory",
+          "source_library": "CogJev existing inventory",
           "manipulations": "Hidden payoffs in the tree; information revealing and stopping; information cost",
           "original_papers": [
             {
@@ -5742,7 +5742,7 @@
       "scope_note": "Each selected task-model cell has at least one accepted full-sample named protocol; other protocols can remain pending.",
       "sources": [
         {
-          "source_library": "S1CogBench existing inventory",
+          "source_library": "CogJev existing inventory",
           "manipulations": "Interaction of reward with common/rare transitions 70/30",
           "original_papers": [
             {
@@ -7441,7 +7441,7 @@
       "scope_note": "Retained in the 31-task catalogue; outside this fixed first-paper evaluation scope.",
       "sources": [
         {
-          "source_library": "S1CogBench existing inventory",
+          "source_library": "CogJev existing inventory",
           "manipulations": "population-difference difficulty; correct/incorrect; independent 1–6 confidence rating",
           "original_papers": [
             {
