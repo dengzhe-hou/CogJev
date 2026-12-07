@@ -39,7 +39,7 @@ def apply_api_update(aggregate, targets, originals, sources):
         if 'table_marker' in point:
             row['table2_marker'] = point['table_marker']
         row.update(value=value, value_raw='' if value is None else str(value), n=point['n'],
-                   n_raw=str(point['n']), value_status='undefined' if value is None else 'finite',
+                   n_raw=str(point['n']), value_status='undefined' if value is None else 'defined_positive_infinity' if value == 'Infinity' else 'finite',
                    status=point.get('status', 'available_full_protocol'),
                    model_access='api', release_id=sources['release_id'], notes=point['notes'],
                    runtime_context={'device': 'provider_hosted', **point['runtime_context']},
@@ -49,6 +49,7 @@ def apply_api_update(aggregate, targets, originals, sources):
         precision = len(target['cells']['Uniform']['printed'].split('.')[-1])
         selected = cell(row, 'results.json', '%' in target['primary_target'], precision)
         assert selected['printed'].removesuffix('s') == point['expected_printed'], (key, selected)
+        selected['printed'] += point.get('note_mark', '')
         target['cells'][label] = selected
         primary[key] = row
 
@@ -108,6 +109,9 @@ def build():
             for name, value in values.items():
                 cells[name].update(best_open=value == ranked[0], second_open=len(ranked) > 1 and value == ranked[1],
                                    not_better_than_uniform=value >= uniform - 1e-12)
+            for name in ('Jev', 'Opus', 'Sonnet', 'Haiku'):
+                if score(cells[name]) is not None:
+                    cells[name]['not_better_than_uniform'] = sign * score(cells[name]) >= uniform - 1e-12
         target['cells'] = {name: cells[name] for name in ['Uniform', *models, 'Jev', 'Opus', 'Sonnet', 'Haiku', 'Reference']}
     # Shared legal readouts retain separate protocols from the main native-readout table.
     for point in controls:

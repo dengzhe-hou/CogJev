@@ -107,28 +107,32 @@
           "file": "results.json",
           "row_id": "a00001",
           "value_raw": "0.0682182908004872",
-          "n": 400
+          "n": 400,
+          "not_better_than_uniform": false
         },
         "Opus": {
           "printed": "0.001",
           "file": "results.json",
           "row_id": "a00002",
           "value_raw": "0.000970842717169546",
-          "n": 400
+          "n": 400,
+          "not_better_than_uniform": false
         },
         "Sonnet": {
           "printed": "0.001",
           "file": "results.json",
           "row_id": "a00003",
           "value_raw": "0.000970842717169546",
-          "n": 400
+          "n": 400,
+          "not_better_than_uniform": false
         },
         "Haiku": {
           "printed": "0.001",
           "file": "results.json",
           "row_id": "a00004",
           "value_raw": "0.000970842717169546",
-          "n": 400
+          "n": 400,
+          "not_better_than_uniform": false
         },
         "Reference": {
           "printed": "0.000",
@@ -230,7 +234,8 @@
           "file": "results.json",
           "row_id": "a00005",
           "value_raw": "Infinity",
-          "n": 6136
+          "n": 6136,
+          "not_better_than_uniform": true
         },
         "Opus": {
           "printed": "n.a.",
@@ -247,11 +252,12 @@
           "n": null
         },
         "Haiku": {
-          "printed": "*",
+          "printed": "+∞s*",
           "file": "results.json",
           "row_id": "a00008",
-          "value_raw": "",
-          "n": 6136
+          "value_raw": "Infinity",
+          "n": 6136,
+          "not_better_than_uniform": true
         },
         "Reference": {
           "printed": "2.029",
@@ -353,7 +359,8 @@
           "file": "results.json",
           "row_id": "a00009",
           "value_raw": "0.3291398970428249",
-          "n": 576
+          "n": 576,
+          "not_better_than_uniform": false
         },
         "Opus": {
           "printed": "n.a.",
@@ -374,7 +381,8 @@
           "file": "results.json",
           "row_id": "a00012",
           "value_raw": "0.2055455720779773",
-          "n": 576
+          "n": 576,
+          "not_better_than_uniform": false
         },
         "Reference": {
           "printed": "0.192",
@@ -476,7 +484,8 @@
           "file": "results.json",
           "row_id": "a00013",
           "value_raw": "17.65569105691057",
-          "n": 2460
+          "n": 2460,
+          "not_better_than_uniform": false
         },
         "Opus": {
           "printed": "canc.",
@@ -497,7 +506,8 @@
           "file": "results.json",
           "row_id": "a00016",
           "value_raw": "18.62439024390244",
-          "n": 2460
+          "n": 2460,
+          "not_better_than_uniform": false
         },
         "Reference": {
           "printed": "16.54",
@@ -599,7 +609,8 @@
           "file": "results.json",
           "row_id": "a00017",
           "value_raw": "0.8741812227074236",
-          "n": 3664
+          "n": 3664,
+          "not_better_than_uniform": false
         },
         "Opus": {
           "printed": "n.e.",
@@ -620,7 +631,8 @@
           "file": "results.json",
           "row_id": "a00020",
           "value_raw": "0.9123908296943232",
-          "n": 3664
+          "n": 3664,
+          "not_better_than_uniform": false
         },
         "Reference": {
           "printed": "93.8",
@@ -722,7 +734,8 @@
           "file": "results.json",
           "row_id": "a00021",
           "value_raw": "0.8680952380952381",
-          "n": 6300
+          "n": 6300,
+          "not_better_than_uniform": false
         },
         "Opus": {
           "printed": "n.e.",
@@ -743,7 +756,8 @@
           "file": "results.json",
           "row_id": "a00024",
           "value_raw": "0.9741269841269842",
-          "n": 6300
+          "n": 6300,
+          "not_better_than_uniform": false
         },
         "Reference": {
           "printed": "96.6",
@@ -845,7 +859,8 @@
           "file": "results.json",
           "row_id": "a00025",
           "value_raw": "0.8075",
-          "n": 400
+          "n": 400,
+          "not_better_than_uniform": false
         },
         "Opus": {
           "printed": "n.e.",
@@ -866,7 +881,8 @@
           "file": "results.json",
           "row_id": "a00028",
           "value_raw": "0.8025",
-          "n": 400
+          "n": 400,
+          "not_better_than_uniform": false
         },
         "Reference": {
           "printed": "78.2",
@@ -968,7 +984,8 @@
           "file": "results.json",
           "row_id": "a00029",
           "value_raw": "0.8946154863827938",
-          "n": 52911
+          "n": 52911,
+          "not_better_than_uniform": false
         },
         "Opus": {
           "printed": "n.e.",
@@ -989,7 +1006,8 @@
           "file": "results.json",
           "row_id": "a00032",
           "value_raw": "0.8939728978851279",
-          "n": 52911
+          "n": 52911,
+          "not_better_than_uniform": false
         },
         "Reference": {
           "printed": "89.3",
@@ -1091,7 +1109,8 @@
           "file": "results.json",
           "row_id": "a00033",
           "value_raw": "0.9904610492845787",
-          "n": 3774
+          "n": 3774,
+          "not_better_than_uniform": false
         },
         "Opus": {
           "printed": "n.e.",
@@ -1112,7 +1131,8 @@
           "file": "results.json",
           "row_id": "a00036",
           "value_raw": "1.0",
-          "n": 3774
+          "n": 3774,
+          "not_better_than_uniform": false
         },
         "Reference": {
           "printed": "100.0",
@@ -1214,7 +1234,8 @@
           "file": "results.json",
           "row_id": "a00037",
           "value_raw": "1.5433271104448631",
-          "n": 75
+          "n": 75,
+          "not_better_than_uniform": true
         },
         "Opus": {
           "printed": "n.a.",
@@ -1235,7 +1256,8 @@
           "file": "results.json",
           "row_id": "a00040",
           "value_raw": "0.8510610430527",
-          "n": 75
+          "n": 75,
+          "not_better_than_uniform": false
         },
         "Reference": {
           "printed": "0.840",
@@ -1337,7 +1359,8 @@
           "file": "results.json",
           "row_id": "a00041",
           "value_raw": "0.28498473191859414",
-          "n": 75
+          "n": 75,
+          "not_better_than_uniform": false
         },
         "Opus": {
           "printed": "n.f.",
@@ -1358,7 +1381,8 @@
           "file": "results.json",
           "row_id": "a00044",
           "value_raw": "0.6026864900777723",
-          "n": 75
+          "n": 75,
+          "not_better_than_uniform": false
         },
         "Reference": {
           "printed": "48.9",
@@ -1460,7 +1484,8 @@
           "file": "results.json",
           "row_id": "a00045",
           "value_raw": "0.63875",
-          "n": 800
+          "n": 800,
+          "not_better_than_uniform": false
         },
         "Opus": {
           "printed": "part.",
@@ -1474,14 +1499,16 @@
           "file": "results.json",
           "row_id": "a00047",
           "value_raw": "0.91125",
-          "n": 800
+          "n": 800,
+          "not_better_than_uniform": false
         },
         "Haiku": {
           "printed": "91.2",
           "file": "results.json",
           "row_id": "a00048",
           "value_raw": "0.9125",
-          "n": 800
+          "n": 800,
+          "not_better_than_uniform": false
         },
         "Reference": {
           "printed": "68.8",
@@ -1583,7 +1610,8 @@
           "file": "results.json",
           "row_id": "a00049",
           "value_raw": "0.8666666666666667",
-          "n": 960
+          "n": 960,
+          "not_better_than_uniform": false
         },
         "Opus": {
           "printed": "n.e.",
@@ -1604,7 +1632,8 @@
           "file": "results.json",
           "row_id": "a00052",
           "value_raw": "0.9510416666666667",
-          "n": 960
+          "n": 960,
+          "not_better_than_uniform": false
         },
         "Reference": {
           "printed": "94.9",
@@ -1706,7 +1735,8 @@
           "file": "results.json",
           "row_id": "a00053",
           "value_raw": "0.41409505415082937",
-          "n": 6720
+          "n": 6720,
+          "not_better_than_uniform": false
         },
         "Opus": {
           "printed": "n.a.",
@@ -1727,7 +1757,8 @@
           "file": "results.json",
           "row_id": "a00056",
           "value_raw": "0.38981806508734024",
-          "n": 6720
+          "n": 6720,
+          "not_better_than_uniform": false
         },
         "Reference": {
           "printed": "0.400",
@@ -1829,7 +1860,8 @@
           "file": "results.json",
           "row_id": "a00057",
           "value_raw": "0.8290610599078341",
-          "n": 34720
+          "n": 34720,
+          "not_better_than_uniform": false
         },
         "Opus": {
           "printed": "n.f.",
@@ -1850,7 +1882,8 @@
           "file": "results.json",
           "row_id": "a00060",
           "value_raw": "0.8998271889400922",
-          "n": 34720
+          "n": 34720,
+          "not_better_than_uniform": false
         },
         "Reference": {
           "printed": "74.6",
@@ -1952,7 +1985,8 @@
           "file": "results.json",
           "row_id": "a00061",
           "value_raw": "0.47033974358974356",
-          "n": 312000
+          "n": 312000,
+          "not_better_than_uniform": false
         },
         "Opus": {
           "printed": "n.e.",
@@ -2075,7 +2109,8 @@
           "file": "results.json",
           "row_id": "a00065",
           "value_raw": "Infinity",
-          "n": 163135
+          "n": 163135,
+          "not_better_than_uniform": true
         },
         "Opus": {
           "printed": "n.a.",
@@ -2198,7 +2233,8 @@
           "file": "results.json",
           "row_id": "a00069",
           "value_raw": "1.4575866455484785",
-          "n": 20363
+          "n": 20363,
+          "not_better_than_uniform": false
         },
         "Opus": {
           "printed": "n.a.",
@@ -2215,11 +2251,12 @@
           "n": null
         },
         "Haiku": {
-          "printed": "*",
+          "printed": "+∞s*",
           "file": "results.json",
           "row_id": "a00072",
-          "value_raw": "",
-          "n": 20363
+          "value_raw": "Infinity",
+          "n": 20356,
+          "not_better_than_uniform": true
         },
         "Reference": {
           "printed": "1.367",
@@ -2321,7 +2358,8 @@
           "file": "results.json",
           "row_id": "a00073",
           "value_raw": "8.213684210526315",
-          "n": 23750
+          "n": 23750,
+          "not_better_than_uniform": false
         },
         "Opus": {
           "printed": "n.e.",
@@ -2444,7 +2482,8 @@
           "file": "results.json",
           "row_id": "a00077",
           "value_raw": "1.761111111111111",
-          "n": 900
+          "n": 900,
+          "not_better_than_uniform": false
         },
         "Opus": {
           "printed": "n.e.",
@@ -2465,7 +2504,8 @@
           "file": "results.json",
           "row_id": "a00080",
           "value_raw": "6.27",
-          "n": 900
+          "n": 900,
+          "not_better_than_uniform": false
         },
         "Reference": {
           "printed": "10.49",
@@ -2669,7 +2709,8 @@
           "file": "results.json",
           "row_id": "a00085",
           "value_raw": "0.547",
-          "n": 2000
+          "n": 2000,
+          "not_better_than_uniform": false
         },
         "Opus": {
           "printed": "n.e.",
@@ -2690,7 +2731,8 @@
           "file": "results.json",
           "row_id": "a00088",
           "value_raw": "0.546",
-          "n": 2000
+          "n": 2000,
+          "not_better_than_uniform": false
         },
         "Reference": {
           "printed": "0.52",
@@ -2792,7 +2834,8 @@
           "file": "results.json",
           "row_id": "a00089",
           "value_raw": "0.7148815482148816",
-          "n": 5994
+          "n": 5994,
+          "not_better_than_uniform": false
         },
         "Opus": {
           "printed": "n.e.",
@@ -2813,7 +2856,8 @@
           "file": "results.json",
           "row_id": "a00092",
           "value_raw": "0.8259926593259926",
-          "n": 5994
+          "n": 5994,
+          "not_better_than_uniform": false
         },
         "Reference": {
           "printed": "100.0",
@@ -2915,7 +2959,8 @@
           "file": "results.json",
           "row_id": "a00093",
           "value_raw": "Infinity",
-          "n": 128
+          "n": 128,
+          "not_better_than_uniform": true
         },
         "Opus": {
           "printed": "n.a.",
@@ -2936,7 +2981,8 @@
           "file": "results.json",
           "row_id": "a00096",
           "value_raw": "Infinity",
-          "n": 128
+          "n": 128,
+          "not_better_than_uniform": true
         },
         "Reference": {
           "printed": "0.587",
@@ -3038,7 +3084,8 @@
           "file": "results.json",
           "row_id": "a00097",
           "value_raw": "Infinity",
-          "n": 170
+          "n": 170,
+          "not_better_than_uniform": true
         },
         "Opus": {
           "printed": "n.a.",
@@ -3059,7 +3106,8 @@
           "file": "results.json",
           "row_id": "a00100",
           "value_raw": "Infinity",
-          "n": 170
+          "n": 170,
+          "not_better_than_uniform": true
         },
         "Reference": {
           "printed": "0.416",
@@ -3161,28 +3209,32 @@
           "file": "results.json",
           "row_id": "a00101",
           "value_raw": "20.372090909090907",
-          "n": 330
+          "n": 330,
+          "not_better_than_uniform": false
         },
         "Opus": {
           "printed": "15.34",
           "file": "results.json",
           "row_id": "a00102",
           "value_raw": "15.335545454545455",
-          "n": 330
+          "n": 330,
+          "not_better_than_uniform": false
         },
         "Sonnet": {
           "printed": "20.81",
           "file": "results.json",
           "row_id": "a00103",
           "value_raw": "20.807181818181817",
-          "n": 330
+          "n": 330,
+          "not_better_than_uniform": false
         },
         "Haiku": {
           "printed": "22.52",
           "file": "results.json",
           "row_id": "a00104",
           "value_raw": "22.521060606060605",
-          "n": 330
+          "n": 330,
+          "not_better_than_uniform": false
         },
         "Reference": {
           "printed": "4.98",
@@ -3284,7 +3336,8 @@
           "file": "results.json",
           "row_id": "a00105",
           "value_raw": "Infinity",
-          "n": 108248
+          "n": 108248,
+          "not_better_than_uniform": true
         },
         "Opus": {
           "printed": "n.a.",
@@ -3317,5 +3370,5 @@
       }
     }
   ],
-  "release_id": "seven-model-20261205"
+  "release_id": "seven-model-20261207"
 }

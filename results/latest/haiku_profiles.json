@@ -1,6 +1,6 @@
 {
   "model": "claude-haiku-5-5",
-  "release": "seven-model-20261205",
+  "release": "seven-model-20261207",
   "horizon": {
     "mean": 0.020250000000000018,
     "ci95_low": -0.013029687392624292,

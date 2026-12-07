@@ -30,7 +30,7 @@ $("#task-grid").querySelectorAll("[data-task]").forEach(b=>b.addEventListener("c
 const MARKERS=new Set(["n.a.","n.e.","n.f.","part.","canc.","inv."]);
 const COLUMNS=["Uniform","Laya","Intern","Llama","Minitaur","Qwen","Nox","CLM","Jev","Opus","Sonnet","Haiku"];
 const ARROWS={lower:" ↓",higher:" ↑",'':""};
-function leaderboardCell(cell){const printed=cell.printed,classes=[];if(cell.best_open)classes.push("best");if(cell.second_open)classes.push("second");if(cell.not_better_than_uniform)classes.push("weak");if(MARKERS.has(printed))classes.push("marker");const text=/s$/.test(printed)?esc(printed.slice(0,-1))+"<sup>s</sup>":esc(printed);return '<td'+(classes.length?' class="'+classes.join(" ")+'"':"")+' title="'+esc(cell.value_raw||printed)+'">'+text+"</td>";}
+function leaderboardCell(cell){const printed=cell.printed,classes=[];if(cell.best_open)classes.push("best");if(cell.second_open)classes.push("second");if(cell.not_better_than_uniform)classes.push("weak");if(MARKERS.has(printed))classes.push("marker");const note=/\*$/.test(printed)?"*":"",core=note?printed.slice(0,-1):printed;const text=(/s$/.test(core)?esc(core.slice(0,-1))+"<sup>s</sup>":esc(core))+(note?"<sup>*</sup>":"");return '<td'+(classes.length?' class="'+classes.join(" ")+'"':"")+' title="'+esc(cell.value_raw||printed)+'">'+text+"</td>";}
 function updateDomainTabs(table){
  const host=$("#domain-tabs");
  if(!host.dataset.ready){

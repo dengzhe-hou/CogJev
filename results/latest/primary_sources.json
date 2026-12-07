@@ -1,5 +1,5 @@
 {
-  "release_id": "seven-model-20261205",
+  "release_id": "seven-model-20261207",
   "paper_source_commit": "20bee5d394268ba2a7c109b0b5069d238da3b80f",
   "models": {
     "Laya": "laya",
@@ -5704,11 +5704,11 @@
   ],
   "model_API_calls_for_export": 0,
   "restricted_participant_transcripts": false,
-  "snapshot_date": "2026-12-05",
+  "snapshot_date": "2026-12-07",
   "api_update": {
     "model": "claude_haiku_5_5",
     "label": "Haiku",
-    "paper_source_commit": "c1ede4ac5191edbfe4b1bfcf5b264c729c6e615d",
+    "paper_source_commit": "4fead26a5867ad9ab37fe47e1d97abd421d86f37",
     "primary_points": [
       {
         "mode_key": "wcst:human_predictive",
@@ -5811,11 +5811,10 @@
       },
       {
         "mode_key": "multiple_cue_judgment",
-        "value": null,
+        "value": "Infinity",
         "n": 6136,
         "decisions": 6136,
-        "expected_printed": "*",
-        "table_marker": "*",
+        "expected_printed": "+∞",
         "status": "available_full_protocol",
         "source": "cogjev_arxiv_v3_final_20261205/CORE_STATS_prediction_reissues.json",
         "source_field": "/prediction_reissues/multiple_cue_judgment",
@@ -5827,15 +5826,15 @@
             8192
           ]
         },
-        "notes": "Table 3 leaves the two task cells blank under the paired reporting rule. 0 of 6,136 replies remain invalid. 664 valid replies have zero probability for the observed human choice. The corresponding full-task NLL and scope are in haiku_evaluation.json."
+        "notes": "Table 3 prints +∞ with an asterisk. After one reissue per invalid first reply, 0 of 6,136 replies remain invalid. 664 valid replies give zero probability to the observed human choice, so NLL without an epsilon is infinite. Reissue and validity counts are in haiku_evaluation.json.",
+        "note_mark": "*"
       },
       {
         "mode_key": "mouselab_tree:human_predictive",
-        "value": null,
-        "n": 20363,
+        "value": "Infinity",
+        "n": 20356,
         "decisions": 20363,
-        "expected_printed": "*",
-        "table_marker": "*",
+        "expected_printed": "+∞",
         "status": "partial_records_retained",
         "source": "cogjev_arxiv_v3_final_20261205/CORE_STATS_prediction_reissues.json",
         "source_field": "/prediction_reissues/mouselab_prediction",
@@ -5847,7 +5846,8 @@
             8192
           ]
         },
-        "notes": "Table 3 leaves the two task cells blank under the paired reporting rule. 7 of 20,363 replies remain invalid. 4,414 valid replies have zero probability for the observed human choice. The corresponding full-task NLL and scope are in haiku_evaluation.json."
+        "notes": "Table 3 prints +∞ with an asterisk. After one reissue per invalid first reply, 7 of 20,363 replies remain invalid. 4,414 of the 20,356 valid replies give zero probability to the observed human choice, so NLL on valid replies is infinite, whatever score the 7 invalid replies receive. Reissue and validity counts are in haiku_evaluation.json.",
+        "note_mark": "*"
       }
     ],
     "additional_metrics": [

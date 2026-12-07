@@ -1,7 +1,7 @@
 {
   "model": "claude-haiku-5-5",
-  "release": "seven-model-20261205",
-  "paper_source_commit": "c1ede4ac5191edbfe4b1bfcf5b264c729c6e615d",
+  "release": "seven-model-20261207",
+  "paper_source_commit": "4fead26a5867ad9ab37fe47e1d97abd421d86f37",
   "prediction_reissues": {
     "multiple_cue_judgment": {
       "expected": 6136,
@@ -13,8 +13,9 @@
       "original_zeros": 663,
       "zeros": 664,
       "verified_full_nll": "+inf",
-      "main_table_eligible": false,
-      "one_reissue_per_invalid_first_reply": true
+      "main_table_eligible": true,
+      "one_reissue_per_invalid_first_reply": true,
+      "valid_reply_nll": "+inf"
     },
     "mouselab_prediction": {
       "expected": 20363,
@@ -28,8 +29,9 @@
       "original_zeros": 4377,
       "zeros": 4414,
       "verified_full_nll": null,
-      "main_table_eligible": false,
-      "one_reissue_per_invalid_first_reply": true
+      "main_table_eligible": true,
+      "one_reissue_per_invalid_first_reply": true,
+      "valid_reply_nll": "+inf"
     }
   },
   "first_output_cap": 4096,
@@ -37,7 +39,6 @@
     "4096": 112,
     "8192": 33
   },
-  "author_paired_main_table_eligible": false,
   "wcst_human_history_accuracy": {
     "participant_mean": 0.5504970456284984,
     "correct": 7026,

@@ -71,7 +71,7 @@ def main():
     shutil.copytree(ROOT / 'results/aggregate', SITE / 'data', dirs_exist_ok=True)
     for name in ['results.json', 'results.csv', 'table2.json', 'table2.csv', 'primary_sources.json', 'readout_sources.json']:
         shutil.copy2(ROOT / 'results/latest' / name, SITE / 'data' / name)
-    for name in ['haiku_evaluation.json', 'haiku_uniform_intervals.json', 'haiku_timing.json', 'haiku_profiles.json', 'api_time_cost_per_target.csv', 'haiku_rlwm_curves.csv']:
+    for name in ['haiku_evaluation.json', 'haiku_uniform_intervals.json', 'haiku_timing.json', 'haiku_profiles.json', 'api_time_cost_per_target.csv', 'haiku_rlwm_curves.csv', 'figure4_rlwm_curves.csv']:
         shutil.copy2(ROOT / 'results/latest' / name, SITE / 'data' / name)
     shutil.copy2(ROOT / 'results/aggregate/table2.json', SITE / 'data/table2_arxiv_20261031.json')
     shutil.copy2(ROOT / 'results/aggregate/table2.csv', SITE / 'data/table2_arxiv_20261031.csv')

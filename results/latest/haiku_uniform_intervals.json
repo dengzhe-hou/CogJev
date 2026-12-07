@@ -547,7 +547,25 @@
       "status": "not_run"
     },
     "17": {
-      "status": "full_nll_undefined"
+      "row_index": 17,
+      "row": "Mouselab, prediction",
+      "mode_key": "mouselab_tree:human_predictive",
+      "target": "Human NLL",
+      "direction": "lower",
+      "model": "Haiku",
+      "printed": null,
+      "uniform_printed": "1.634",
+      "records_read": 20363,
+      "n_reported": 20356,
+      "point_model": "+inf",
+      "point_uniform": 1.6336348460418304,
+      "point_diff": "+inf",
+      "point_better_than_uniform": false,
+      "status": "degenerate_inf",
+      "lo": null,
+      "hi": null,
+      "class": null,
+      "handling": "point is +inf on the 20,356 valid replies (4,414 give zero probability to the observed human choice) and stays +inf whatever score the 7 replies still invalid after one reissue receive; no resampling run; no interval reported"
     },
     "18": {
       "status": "not_run"
@@ -774,12 +792,11 @@
   },
   "counts": {
     "interval": 17,
-    "degenerate_inf": 3,
+    "degenerate_inf": 4,
     "degenerate_constant": 1,
-    "not_run": 4,
-    "full_nll_undefined": 1
+    "not_run": 4
   },
-  "n_defined": 21,
+  "n_defined": 22,
   "n_run": 22,
   "eligible_total": 26,
   "reliably_better": 17,

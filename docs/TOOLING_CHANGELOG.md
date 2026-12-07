@@ -12,6 +12,8 @@ Files downloaded from the project page start with `cogjev-`. The BibTeX key in `
 
 The name also changed in text fields of the published aggregate files. These are `source_library` in `results/aggregate/tasks.json` and `task_catalog.json`, the title and one description in `results/aggregate/result_schema.json`, and the license note in `results/aggregate/data_manifest.json`. It changed as well in the copyright line of `LICENSE`, in the reproduction notes, and in the Intern adapter's internal module name and calibration note. No result value, result row or submission changed.
 
+`scripts/build_latest_results.py` now marks API-model cells in gray when they are not better than Uniform, as Table 3 of the paper does, and keeps bold and underlining for the open models. An API point can carry a note mark, which the leaderboard prints as a superscript after the value, and an infinite API value is stored with the status `defined_positive_infinity`. The results that use this are release `seven-model-20261207` in [LATEST_RESULTS.md](LATEST_RESULTS.md).
+
 ## 2026-11-20
 
 `--adapter hf:<model>[@<revision>]` runs a Hugging Face causal language model through `examples/templates/hf_causal_lm_choice.py` without an adapter file, in `plan`, `doctor` and `eval`. It sets `S1_HF_MODEL` and `S1_HF_REVISION` for the workers, records the spec as `adapter_spec` in `run_config.json`, and labels the results with the model name unless `--model-label` is given. Adapter files work as before and keep the default label `user_model`. `examples/colab_lite.ipynb` uses it to run the lite targets in Colab.
