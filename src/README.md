@@ -1,6 +1,6 @@
 # src
 
-Task loaders, environments and scorers used by the paper's evaluation runs. The command line in `s1cogbench/` and the runners in `scripts/` import these modules. They are kept at their original paths, because the accepted result records in `results/` cite them.
+Task loaders, environments and scorers used by the paper's evaluation runs. The command line in `cogjev/` and the runners in `scripts/` import these modules. They are kept at their original paths, because the accepted result records in `results/` cite them.
 
 | Files | What they hold |
 | --- | --- |

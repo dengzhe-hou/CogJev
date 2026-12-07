@@ -12,9 +12,9 @@ from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from s1cogbench import cli, results, worker
-from s1cogbench.modes import BY_KEY
-from s1cogbench.planning import describe, inspect_adapter
+from cogjev import cli, results, worker
+from cogjev.modes import BY_KEY
+from cogjev.planning import describe, inspect_adapter
 
 
 class ToyAgent:
@@ -61,7 +61,7 @@ class EvaluationEntryTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             p = Path(tmp) / 'agent.py'
             p.write_text("raise RuntimeError('adapter import must not happen')\ndef create_agent(device):\n    return None\n")
-            run = subprocess.run([sys.executable, '-B', '-m', 's1cogbench', 'plan', '--adapter', str(p), '--json'],
+            run = subprocess.run([sys.executable, '-B', '-m', 'cogjev', 'plan', '--adapter', str(p), '--json'],
                                  cwd=ROOT, capture_output=True, text=True)
             self.assertEqual(run.returncode, 0, run.stderr)
             report = json.loads(run.stdout)
@@ -128,7 +128,7 @@ class EvaluationEntryTests(unittest.TestCase):
             cli.adapter_spec('hf:')
 
     def test_plan_accepts_hf_adapter_without_importing_it(self):
-        out = subprocess.run([sys.executable, '-B', '-m', 's1cogbench', 'plan', '--adapter', 'hf:org/model',
+        out = subprocess.run([sys.executable, '-B', '-m', 'cogjev', 'plan', '--adapter', 'hf:org/model',
                               '--tasks', 'lite', '--json'], cwd=ROOT, capture_output=True, text=True, check=True)
         report = json.loads(out.stdout)
         self.assertEqual(report['adapter']['spec'], 'hf:org/model')

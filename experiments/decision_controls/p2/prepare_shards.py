@@ -73,7 +73,7 @@ def build_plan(root,task,model,parts,pilot_dir,results_root):
                        "expected_decisions":sum(x["decisions"] for x in bucket),
                        "expected_source_rows":sum(x["source_rows"] for x in bucket),
                        "output_relative":f"s{i:03d}"})
-    plan={"schema":"s1cogbench-p2-original-participant-partition-v1","model":model,"task":task,
+    plan={"schema":"cogjev-p2-original-participant-partition-v1","model":model,"task":task,
           "recorded_utc":datetime.datetime.now(datetime.timezone.utc).isoformat(),"source_file":source,
           "root":str(root),"pilot_dir":str(pilot_dir),"results_root":str(results_root),
           "original_participant_ids":[x["participant_id"] for x in units],"original_units":units,

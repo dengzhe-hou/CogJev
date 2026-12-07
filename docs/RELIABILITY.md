@@ -20,8 +20,8 @@ The reliability count is the number of the 26 directional Table 3 targets on whi
 Eight targets are cheap to run: politeness, pragmatic interpretation, multi-attribute choice, instrumental learning, false-belief QA, two-step, the Restless bandit and Horizon prediction. Nox runs them in about 50 minutes on an A100 MIG slice, whereas the full suite took about 52 hours on the same slice. On the eight models above, the lite count ranks the models as the full count does (Spearman 0.98, Kendall 0.96). The targets were chosen with these same models, so this agreement is in-sample, and a new model can rank differently.
 
 ```bash
-python -m s1cogbench eval --tasks lite --adapter path/to/adapter.py --device cuda:0 --output runs/my_model
-python -m s1cogbench score runs/my_model
+python -m cogjev eval --tasks lite --adapter path/to/adapter.py --device cuda:0 --output runs/my_model
+python -m cogjev score runs/my_model
 ```
 
 [The Colab notebook](../examples/colab_lite.ipynb) runs both steps for a Hugging Face model ([open in Colab](https://colab.research.google.com/github/dengzhe-hou/CogJev/blob/main/examples/colab_lite.ipynb)).

@@ -4,7 +4,7 @@ This directory contains the execution and merge code for the supplementary P2 an
 
 ## Required sources and runtime
 
-Run from the S1CogBench repository root. Use the original source materials associated with [Namazova et al.](https://arxiv.org/abs/2508.07887) and the source links in [the catalogue](../../task_catalog.json). Obtain and retain their redistribution and access terms. Do not substitute a browser demonstration, a generated timeline, or a different participant split.
+Run from the CogJev repository root. Use the original source materials associated with [Namazova et al.](https://arxiv.org/abs/2508.07887) and the source links in [the catalogue](../../task_catalog.json). Obtain and retain their redistribution and access terms. Do not substitute a browser demonstration, a generated timeline, or a different participant split.
 
 The task helpers expect the following original layout:
 
@@ -85,4 +85,4 @@ Both legal readouts use the same frozen model, complete source history, original
 
 The published files are the same runner implementations used by the current study. Direct preparation checks cover syntax, command arguments, participant partition, response parsing, and prefix reuse. Complete neural execution and result acceptance remain in progress. No clean-machine end-to-end neural reproduction is claimed here.
 
-Original S1CogBench software is covered by the repository's [MIT license](../../LICENSE). Upstream task code, data, SDKs, and checkpoints retain their own terms.
+Original CogJev software is covered by the repository's [MIT license](../../LICENSE). Upstream task code, data, SDKs, and checkpoints retain their own terms.

@@ -1,6 +1,6 @@
 # scripts
 
-Run every script from the repository root. Most of them belong to the paper runs and are kept at their original paths, because the accepted result records in `results/` cite them. To evaluate a new model, use `python -m s1cogbench` instead ([quickstart](../docs/QUICKSTART.md)).
+Run every script from the repository root. Most of them belong to the paper runs and are kept at their original paths, because the accepted result records in `results/` cite them. To evaluate a new model, use `python -m cogjev` instead ([quickstart](../docs/QUICKSTART.md)).
 
 | Files | Purpose |
 | --- | --- |

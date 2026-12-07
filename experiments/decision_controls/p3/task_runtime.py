@@ -92,7 +92,7 @@ class OriginalPromptModel:
         else:
             from transformers import AutoModelForCausalLM, AutoTokenizer
             directories = {'llama8b': self.root / 'models/llama-3.1-8b-instruct',
-                           'minitaur8b': Path(os.environ.get('S1COGBENCH_MINITAUR_MODEL_DIR', str(self.root / 'models/minitaur8b')))}
+                           'minitaur8b': Path(os.environ.get('COGJEV_MINITAUR_MODEL_DIR', os.environ.get('S1COGBENCH_MINITAUR_MODEL_DIR', str(self.root / 'models/minitaur8b'))))}
             self.model_directory = directories[name]
             self.tokenizer = AutoTokenizer.from_pretrained(self.model_directory, local_files_only=True)
             self.model = AutoModelForCausalLM.from_pretrained(self.model_directory,

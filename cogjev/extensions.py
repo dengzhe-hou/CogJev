@@ -9,14 +9,13 @@ extension task ID selects that task.
 """
 import importlib.util
 import math
-import os
 from pathlib import Path
 import re
 
-from s1cogbench import ROOT
-from s1cogbench.modes import BY_KEY, MODES, TASKS, Mode, context, select as select_core
+from cogjev import ROOT, getenv
+from cogjev.modes import BY_KEY, MODES, TASKS, Mode, context, select as select_core
 
-DIRECTORY = Path(os.environ.get('S1COGBENCH_EXTENSIONS', ROOT / 'extensions'))
+DIRECTORY = Path(getenv('EXTENSIONS', ROOT / 'extensions'))
 # Built-in metrics: adapter method, better direction and the trial field that holds the target.
 METRICS = {'human_nll': ('choice_probabilities', 'lower', 'observed'),
            'accuracy': ('choice_probabilities', 'higher', 'correct'),
@@ -27,7 +26,7 @@ REFERENCE = ('value', 'description', 'provenance')
 
 
 def _load(path):
-    spec = importlib.util.spec_from_file_location(f's1cogbench_extension_{path.parent.name}', path)
+    spec = importlib.util.spec_from_file_location(f'cogjev_extension_{path.parent.name}', path)
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
     return module

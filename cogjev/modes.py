@@ -235,6 +235,6 @@ def select(names):
     for name in names:
         hits = [m for m in MODES if name in (m.key, m.task)]
         if not hits:
-            raise SystemExit(f'Unknown task or mode {name!r}. Run `python -m s1cogbench list`.')
+            raise SystemExit(f'Unknown task or mode {name!r}. Run `python -m cogjev list`.')
         chosen += [m for m in hits if m not in chosen]
     return chosen

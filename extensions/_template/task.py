@@ -1,7 +1,7 @@
 """Template for an extension task. Copy this directory to extensions/<task_id>/ and replace every value.
 
 Directories whose names start with an underscore are not loaded, so this file never
-enters `python -m s1cogbench list`. docs/ADD_TASK.md explains each field and the
+enters `python -m cogjev list`. docs/ADD_TASK.md explains each field and the
 review criteria. Keep imports light and read data only inside load_trials() or run(),
 because the command line imports this file to list tasks.
 """

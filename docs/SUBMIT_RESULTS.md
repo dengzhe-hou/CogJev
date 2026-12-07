@@ -9,9 +9,9 @@ Maintainer result snapshots are versioned, and the original arXiv table stays av
 Follow [ADD_MODEL.md](ADD_MODEL.md), then run one or more complete task modes. Use `--tasks all` for the whole suite or select a task or mode with `--tasks`. A submission can cover a single complete mode. Smoke tests and incomplete mode runs cannot enter the leaderboard.
 
 ```bash
-python -m s1cogbench plan --adapter my_agent.py --tasks all --json
-python -m s1cogbench doctor --adapter my_agent.py
-python -m s1cogbench eval --adapter my_agent.py --device cuda:0 \
+python -m cogjev plan --adapter my_agent.py --tasks all --json
+python -m cogjev doctor --adapter my_agent.py
+python -m cogjev eval --adapter my_agent.py --device cuda:0 \
     --model-label my-model --tasks all --output runs/my-model
 ```
 
@@ -24,10 +24,10 @@ Extension tasks are submitted the same way. Select them with `--tasks extensions
 Copy [the metadata template](../examples/submission_metadata.json) to `runs/my-model/metadata.json`. Replace every field with the actual checkpoint revision, code revision, adapter, prompt, readout, precision, seeds, hardware and command. Set `model_name` to the exact label passed to `eval`. The `evidence_url` should link to reproducible instructions and evidence that you are permitted to share. Keep the adapter and prompt available at a fixed code revision. Describe how original sources were obtained.
 
 ```bash
-python -m s1cogbench package --run runs/my-model \
+python -m cogjev package --run runs/my-model \
     --metadata runs/my-model/metadata.json --id my-model-20261111 \
     --output submissions/my-model-20261111.json
-python -m s1cogbench check-submissions
+python -m cogjev check-submissions
 ```
 
 The package command reads the completed run, checks the aggregate against the saved mode result, and copies the aggregates and coverage counts. It preserves the original scoring denominator, which may count participants rather than actions. It does not copy raw trials, load an adapter, run inference, upload files or create a pull request.

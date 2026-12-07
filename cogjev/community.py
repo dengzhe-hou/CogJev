@@ -5,9 +5,9 @@ from pathlib import Path
 import re
 from urllib.parse import urlsplit
 
-from s1cogbench import ROOT
-from s1cogbench.extensions import ALL_BY_KEY as BY_KEY
-from s1cogbench.planning import comparison_context, validate_action_rules
+from cogjev import ROOT
+from cogjev.extensions import ALL_BY_KEY as BY_KEY
+from cogjev.planning import comparison_context, validate_action_rules
 
 BENCHMARK = 'arxiv-2611.00911'
 CONTEXT = ('task', 'protocol', 'mode', 'metric', 'metric_variant', 'scope',
@@ -110,9 +110,11 @@ def prepare(run_dir, metadata_path, submission_id):
                 raise ValueError(f'{key} aggregate disagrees with its saved mode result.')
         coverage.append({k: record[k] for k in ('status', 'inputs', 'scored')})
         coverage[-1].update(mode_key=key, primary_n=primary['n'])
+    # Runs from before the rename to CogJev recorded the tooling version as s1cogbench_version.
+    version = 's1cogbench_version' if 's1cogbench_version' in config else 'cogjev_version'
     item = {'format_version': 1, 'benchmark': BENCHMARK, 'submission_id': submission_id,
             'metadata': read_json(metadata_path),
-            'run': {k: config[k] for k in ('s1cogbench_version', 'action_rule', 'probability_readout')},
+            'run': {k: config[k] for k in (version, 'action_rule', 'probability_readout')},
             'coverage': coverage, 'rows': rows}
     return validate_submission(item)
 

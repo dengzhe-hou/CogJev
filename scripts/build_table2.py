@@ -14,7 +14,7 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from s1cogbench.modes import MODES  # noqa: E402
+from cogjev.modes import MODES  # noqa: E402
 
 AGG = ROOT / 'results/aggregate'
 OPEN = {'Laya': 'laya', 'Intern': 'intern_decision_4b', 'Llama': 'llama8b', 'Minitaur': 'minitaur8b',

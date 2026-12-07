@@ -8,7 +8,7 @@
 public_sources.json declares every source, its revision and the local file
 layout the task loaders read. Files already present are kept. Gated sources
 download only with your own provider credentials; otherwise their steps are
-printed. Afterwards run `python -m s1cogbench doctor`.
+printed. Afterwards run `python -m cogjev doctor`.
 """
 import argparse
 import json
@@ -174,7 +174,7 @@ def main():
         print(f'{name} needs your access first:')
         for i, step in enumerate(SOURCES[name]['steps'], 1):
             print(f'  {i}. {step}')
-    print('Next: python -m s1cogbench doctor' + ('' if root == ROOT else f' --data-root {root}'))
+    print('Next: python -m cogjev doctor' + ('' if root == ROOT else f' --data-root {root}'))
     raise SystemExit(1 if gated else 0)
 
 

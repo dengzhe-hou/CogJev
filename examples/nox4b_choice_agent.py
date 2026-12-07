@@ -14,7 +14,7 @@ from examples.templates.decision_api_choice import parse_choice, parse_event
 PROBABILITY_READOUT = True
 MODEL_ID = 'vllm-sr/Decision-2.0-Nox-4B'
 REVISION = 'ae269ecf34a0b3a89026bc1afd9c995279212fad'
-MODEL_DIR = Path(os.environ.get('S1COGBENCH_NOX_MODEL_DIR', 'models/decision-2.0-nox-4b'))
+MODEL_DIR = Path(os.environ.get('COGJEV_NOX_MODEL_DIR', os.environ.get('S1COGBENCH_NOX_MODEL_DIR', 'models/decision-2.0-nox-4b')))
 
 
 class Nox4BChoice:

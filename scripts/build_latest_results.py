@@ -8,8 +8,8 @@ import sys
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from scripts.build_table2 import cell, score
-from s1cogbench.results import COLUMNS
-from s1cogbench.modes import BY_KEY
+from cogjev.results import COLUMNS
+from cogjev.modes import BY_KEY
 
 ARCHIVE = ROOT / 'results/aggregate'
 LATEST = ROOT / 'results/latest'

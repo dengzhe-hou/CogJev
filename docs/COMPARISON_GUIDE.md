@@ -1,6 +1,6 @@
 # Compare results under the same protocol
 
-Use `python -m s1cogbench plan --tasks all --json` to inspect the evaluation targets. Human-response prediction, autonomous execution and event reports are separate comparisons. Do not pool them into a cognitive score.
+Use `python -m cogjev plan --tasks all --json` to inspect the evaluation targets. Human-response prediction, autonomous execution and event reports are separate comparisons. Do not pool them into a cognitive score.
 
 Match the task, protocol, mode, metric, metric variant, scope, target, unit and aggregation. Also inspect checkpoint, prompt, probability extraction, context retention, action rule and full sample counts. Matching column names alone does not establish comparable inputs or readouts. Latency additionally requires matched hardware and timing boundaries.
 

@@ -124,7 +124,7 @@ def write_json(path, value):
 def new_output(path):
     path = path.resolve()
     if not path.is_relative_to(ROOT):
-        raise ValueError('Write benchmark artifacts inside S1CogBench.')
+        raise ValueError('Write benchmark artifacts inside CogJev.')
     path.mkdir(parents=True, exist_ok=False)
     return path
 

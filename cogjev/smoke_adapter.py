@@ -3,5 +3,5 @@ the user's adapter, loaded once per worker, under the smoke call budget."""
 
 
 def create_agent(device):
-    from s1cogbench import smoke
+    from cogjev import smoke
     return smoke.budget_agent(device)

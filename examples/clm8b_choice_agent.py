@@ -20,13 +20,14 @@ MODEL_ID = 'Contrastive-LM/CLM-v0.1-8B'
 REVISION = 'e939398d4556fcd9400c76fa8c5a513202f42b0a'
 ENCODER_ID = 'Qwen/Qwen3-8B'
 ENCODER_REVISION = 'b968826d9c46dd6066d109eabc6255188de91218'
-HEAD_FILE = Path(os.environ.get('S1COGBENCH_CLM_HEAD', 'models/clm-v0.1-8b/CLM_v0.1-8B.pt'))
-ENCODER_DIR = Path(os.environ.get('S1COGBENCH_QWEN8B_DIR', 'models/qwen3-8b'))
-EMBEDDINGS_URL = os.environ.get('S1COGBENCH_CLM_EMB_URL', 'http://127.0.0.1:8090/v1/embeddings')
+HEAD_FILE = Path(os.environ.get('COGJEV_CLM_HEAD', os.environ.get('S1COGBENCH_CLM_HEAD', 'models/clm-v0.1-8b/CLM_v0.1-8B.pt')))
+ENCODER_DIR = Path(os.environ.get('COGJEV_QWEN8B_DIR', os.environ.get('S1COGBENCH_QWEN8B_DIR', 'models/qwen3-8b')))
+EMBEDDINGS_URL = os.environ.get('COGJEV_CLM_EMB_URL', os.environ.get('S1COGBENCH_CLM_EMB_URL', 'http://127.0.0.1:8090/v1/embeddings'))
 MAX_TOKENS = 2048
 # Unset is the official setup: vLLM's pooling runner then keeps the first 2,048 tokens, which drops the
 # question at the end of a long state. 'left' keeps the last 2,048 tokens, for a separately labeled control.
-TRUNCATION_SIDE = os.environ.get('S1COGBENCH_CLM_TRUNCATION_SIDE')
+TRUNCATION_SIDE = os.environ.get('COGJEV_CLM_TRUNCATION_SIDE', os.environ.get('S1COGBENCH_CLM_TRUNCATION_SIDE'))
+TRUNCATION_LOG = os.environ.get('COGJEV_CLM_TRUNCATION_LOG', os.environ.get('S1COGBENCH_CLM_TRUNCATION_LOG'))
 
 
 class SidedEmbedder(Embedder):
@@ -39,7 +40,7 @@ class SidedEmbedder(Embedder):
 class CLM8BChoice:
     def __init__(self, device):
         self.calls, self.truncated_calls, self.max_state_tokens = 0, 0, 0
-        if os.environ.get('S1COGBENCH_CLM_TRUNCATION_LOG'):
+        if TRUNCATION_LOG:
             atexit.register(self.write_truncation_log)
         from transformers import AutoTokenizer
         self.tokenizer = AutoTokenizer.from_pretrained(str(ENCODER_DIR), local_files_only=True)
@@ -64,7 +65,7 @@ class CLM8BChoice:
         return answer
 
     def write_truncation_log(self):
-        Path(os.environ['S1COGBENCH_CLM_TRUNCATION_LOG']).write_text(json.dumps(
+        Path(TRUNCATION_LOG).write_text(json.dumps(
             {'calls': self.calls, 'truncated_calls': self.truncated_calls, 'max_state_tokens': self.max_state_tokens, 'limit': MAX_TOKENS}))
 
     def choice_probabilities(self, state, question, output_keys):

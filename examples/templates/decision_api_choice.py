@@ -1,4 +1,4 @@
-"""Template: a decision API in the Jev style as an S1CogBench adapter.
+"""Template: a decision API in the Jev style as a CogJev adapter.
 
 The API receives the visible state and the typed question and returns a
 native answer. This is the readout of the accepted Jev 1.14 rows
@@ -20,7 +20,7 @@ The key is read from the environment only and never written anywhere.
 Every request is billed by the provider. Try a few calls first:
 
     export S1_DECISION_API_KEY=...        # do not put it in a file under the repo
-    python -m s1cogbench eval --smoke --adapter my_decision_agent.py --output runs/api-smoke
+    python -m cogjev eval --smoke --adapter my_decision_agent.py --output runs/api-smoke
 """
 import json
 import math

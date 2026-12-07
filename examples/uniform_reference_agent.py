@@ -4,7 +4,7 @@ choice_probabilities is uniform over the legal keys. last_native_choice is the
 first legal key, the action the runners' documented argmax rule takes on a
 uniform tie, so modes that require a native choice (WCST, the stationary
 bandits) also run. posterior_probability and confidence_probability report
-0.5. `python -m s1cogbench eval --smoke` uses this file; its stored expected
+0.5. `python -m cogjev eval --smoke` uses this file; its stored expected
 values were produced with it.
 
 The Table 3 Uniform column is the expected score of uniform legal choice. For

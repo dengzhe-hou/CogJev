@@ -11,7 +11,7 @@ body:
     id: paradigm
     attributes:
       label: Paradigm
-      description: Its name and what it manipulates, in one sentence. For a different study of a paradigm already in S1CogBench, also name that task.
+      description: Its name and what it manipulates, in one sentence. For a different study of a paradigm already in CogJev, also name that task.
     validations:
       required: true
   - type: textarea
@@ -40,8 +40,8 @@ body:
     attributes:
       label: Relation to existing tasks
       options:
-        - A paradigm not yet in S1CogBench
-        - A different study of a paradigm already in S1CogBench
+        - A paradigm not yet in CogJev
+        - A different study of a paradigm already in CogJev
     validations:
       required: true
   - type: textarea

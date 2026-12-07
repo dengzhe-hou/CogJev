@@ -7,7 +7,7 @@ Every task keeps its source participant IDs, official splits, complete histories
 ```bash
 python scripts/fetch_public_sources.py list    # sources, access, license, modes
 python scripts/fetch_public_sources.py all     # every source; gated ones print their steps
-python -m s1cogbench doctor                    # which modes can now run
+python -m cogjev doctor                        # which modes can now run
 ```
 
 [public_sources.json](../public_sources.json) pins each source and maps its files to the layout the task loaders read (`data/`, `external/`, `literature/`, `.tools/`, all git-ignored). GitHub sources come as archives of the pinned commits, so git is not needed. Files already present are kept, so the command can be rerun. `--data-root DIR` writes the same layout elsewhere; pass the same `--data-root` to `doctor` and `eval`.

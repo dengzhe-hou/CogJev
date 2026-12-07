@@ -1,6 +1,6 @@
 """Run the modes of one task through their original runners and scorers.
 
-`python -m s1cogbench eval` starts one worker process per task, in the same
+`python -m cogjev eval` starts one worker process per task, in the same
 order as scripts/validate_cpu_reuse_24.py, so module state and global random
 streams start fresh for every task. Each family function below performs the
 same calls as the matching function of that validation driver, with the
@@ -20,9 +20,9 @@ import time
 import traceback
 from types import SimpleNamespace
 
-from s1cogbench import ROOT, smoke
-from s1cogbench.extensions import ALL_BY_KEY as BY_KEY
-from s1cogbench.results import primary_value
+from cogjev import ROOT, smoke
+from cogjev.extensions import ALL_BY_KEY as BY_KEY
+from cogjev.results import primary_value
 
 sys.path.insert(0, str(ROOT))
 COGBENCH = {'instrumental_learning': 'instrumental', 'bart': 'bart', 'temporal_discounting': 'temporal'}
@@ -44,7 +44,7 @@ def module(name):
     value = importlib.import_module(name)
     if not Path(value.__file__).resolve().is_relative_to(ROOT):
         raise RuntimeError(f'{name} was imported from {value.__file__}, not from {ROOT}. '
-                           'Remove other S1CogBench copies from PYTHONPATH.')
+                           'Remove other CogJev copies from PYTHONPATH.')
     return value
 
 
@@ -64,7 +64,7 @@ class Context:
         self._agent = None
         # Runners that load the adapter file themselves get the smoke shim,
         # which returns the same adapter instance under the same call budget.
-        self.runner_adapter = ROOT / 's1cogbench/smoke_adapter.py' if self.smoke else self.adapter
+        self.runner_adapter = ROOT / 'cogjev/smoke_adapter.py' if self.smoke else self.adapter
 
     def begin(self, mode):
         if self.smoke:
@@ -487,7 +487,7 @@ def temporal_items(records):
 
 def extension(mode, out, ctx):
     """An extension task: its own run() or the built-in scorer over load_trials()."""
-    from s1cogbench.extensions import MODULES, score_trials
+    from cogjev.extensions import MODULES, score_trials
     m = MODULES[mode.task]
     agent = ctx.agent()
     if callable(getattr(m, 'run', None)):

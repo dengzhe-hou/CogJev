@@ -1,16 +1,16 @@
-"""Template: a Hugging Face causal language model as an S1CogBench adapter.
+"""Template: a Hugging Face causal language model as a CogJev adapter.
 
 Run it as it is with `--adapter hf:<model>[@<revision>]`, which sets
 S1_HF_MODEL and S1_HF_REVISION for every worker and labels the results with
 the model name:
 
-    python -m s1cogbench eval --adapter hf:meta-llama/Llama-3.1-8B-Instruct \\
+    python -m cogjev eval --adapter hf:meta-llama/Llama-3.1-8B-Instruct \\
         --device cuda:0 --tasks all --output runs/llama
 
 To change the readout, copy this file and pass the copy instead:
 
     S1_HF_MODEL=meta-llama/Llama-3.1-8B-Instruct \\
-    python -m s1cogbench eval --adapter my_hf_agent.py --device cuda:0 \\
+    python -m cogjev eval --adapter my_hf_agent.py --device cuda:0 \\
         --model-label my-llama --tasks all --output runs/my-llama
 
 S1_HF_MODEL is a local directory or Hub id; S1_HF_DTYPE (default bfloat16)
@@ -91,7 +91,7 @@ class HFCausalLMChoice:
     def _turn_end(self):
         if not self.chat:
             return self.tokenizer.eos_token or ''
-        probe = 'S1COGBENCH_REPLY_PROBE'
+        probe = 'COGJEV_REPLY_PROBE'
         text = self.tokenizer.apply_chat_template(
             [{'role': 'user', 'content': 'u'}, {'role': 'assistant', 'content': probe}],
             tokenize=False, enable_thinking=False)

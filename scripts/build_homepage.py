@@ -15,7 +15,7 @@ import markdown
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from s1cogbench.community import build_board
+from cogjev.community import build_board
 SITE = ROOT / 'homepage'
 GITHUB = 'https://github.com/dengzhe-hou/CogJev/blob/main/'
 PAGE = '''<!doctype html>

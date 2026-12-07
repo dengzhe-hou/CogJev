@@ -1,5 +1,15 @@
 # Tooling changelog
 
+## 2026-12-07
+
+The package and command follow the benchmark's rename to CogJev on 2026-11-30. The command is now `python -m cogjev`, and the package directory is `cogjev/`. `python -m s1cogbench`, `import s1cogbench` and `from s1cogbench.<module> import ...` still work through a small forwarding package, which gives the same cogjev module objects rather than copies. The old command prints one notice on stderr, and its standard output and exit codes are unchanged. Running a submodule as a script under the old name, such as `python -m s1cogbench.worker`, is not supported.
+
+New runs record the tooling version as `cogjev_version` in `run_config.json`. `package` still reads runs that recorded `s1cogbench_version` and keeps that field as it was, and `check-submissions` accepts both.
+
+Environment variables that started with `S1COGBENCH_` now start with `COGJEV_`. They are `COGJEV_EXTRA_PATH`, `COGJEV_EXTENSIONS`, `COGJEV_MINITAUR_MODEL_DIR`, `COGJEV_NOX_MODEL_DIR`, `COGJEV_CLM_HEAD`, `COGJEV_QWEN8B_DIR`, `COGJEV_CLM_EMB_URL`, `COGJEV_CLM_TRUNCATION_SIDE` and `COGJEV_CLM_TRUNCATION_LOG`. The former name is read when the new one is not set, and the new name wins when both are set. The short `S1_*` variables of the adapter templates keep their names.
+
+Files downloaded from the project page start with `cogjev-`. The BibTeX key in `llms.txt` is `hou2026cogjev`, as in the README. Figure 1 on the README and the project page is exported again from the paper's current figure, so it shows the CogJev heading and the current model cards. The plan schema of the P2 decision controls is now `cogjev-p2-original-participant-partition-v1`, and no code reads it. Result files, submissions and other records of past runs are unchanged.
+
 ## 2026-11-20
 
 `--adapter hf:<model>[@<revision>]` runs a Hugging Face causal language model through `examples/templates/hf_causal_lm_choice.py` without an adapter file, in `plan`, `doctor` and `eval`. It sets `S1_HF_MODEL` and `S1_HF_REVISION` for the workers, records the spec as `adapter_spec` in `run_config.json`, and labels the results with the model name unless `--model-label` is given. Adapter files work as before and keep the default label `user_model`. `examples/colab_lite.ipynb` uses it to run the lite targets in Colab.

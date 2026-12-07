@@ -10,8 +10,8 @@ from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from s1cogbench import community, results
-from s1cogbench.modes import BY_KEY
+from cogjev import community, results
+from cogjev.modes import BY_KEY
 
 
 def fixture(key='bayesian_urn_inference', rule='native', value=.2, status='finite', n=None):
@@ -24,7 +24,7 @@ def fixture(key='bayesian_urn_inference', rule='native', value=.2, status='finit
     metadata.update(model_name='fixture-model', evidence_url='https://example.org/fixture')
     return {'format_version': 1, 'benchmark': community.BENCHMARK, 'submission_id': 'fixture-model',
             'metadata': metadata,
-            'run': {'s1cogbench_version': '0.2.0rc1', 'action_rule': rule, 'probability_readout': True},
+            'run': {'cogjev_version': '0.2.0rc1', 'action_rule': rule, 'probability_readout': True},
             'coverage': [{'mode_key': key, 'status': 'complete', 'inputs': mode.inputs_expected,
                           'scored': mode.scored_expected, 'primary_n': n}], 'rows': [row]}, record
 
@@ -77,17 +77,57 @@ class CommunityTests(unittest.TestCase):
             save_run(run, item, record)
             (run / 'private_trials.jsonl').write_text('RESTRICTED_FIXTURE_MUST_STAY_LOCAL')
             output = submissions / 'fixture-model.json'
-            proc = subprocess.run([sys.executable, '-B', '-m', 's1cogbench', 'package',
+            proc = subprocess.run([sys.executable, '-B', '-m', 'cogjev', 'package',
                                    '--run', str(run), '--metadata', str(run / 'metadata.json'),
                                    '--id', 'fixture-model', '--output', str(output)],
                                   cwd=ROOT, capture_output=True, text=True)
             self.assertEqual(proc.returncode, 0, proc.stderr)
             self.assertNotIn('RESTRICTED_FIXTURE', output.read_text())
             self.assertEqual(list(submissions.iterdir()), [output])
-            checked = subprocess.run([sys.executable, '-B', '-m', 's1cogbench', 'check-submissions',
+            checked = subprocess.run([sys.executable, '-B', '-m', 'cogjev', 'check-submissions',
                                       '--directory', str(submissions)], cwd=ROOT, capture_output=True, text=True)
             self.assertEqual(checked.returncode, 0, checked.stderr)
             self.assertEqual(community.read_json(output)['rows'], item['rows'])
+
+    def test_runs_recorded_before_the_rename_still_package(self):
+        # Runs from before the rename to CogJev recorded s1cogbench_version; package keeps that field.
+        item, record = fixture()
+        run_fields = dict(item['run'])
+        run_fields['s1cogbench_version'] = run_fields.pop('cogjev_version')
+        item['run'] = run_fields
+        with tempfile.TemporaryDirectory() as tmp:
+            run, submissions = Path(tmp) / 'run', Path(tmp) / 'submissions'
+            save_run(run, item, record)
+            output = submissions / 'fixture-model.json'
+            packaged = subprocess.run([sys.executable, '-B', '-m', 's1cogbench', 'package',
+                                       '--run', str(run), '--metadata', str(run / 'metadata.json'),
+                                       '--id', 'fixture-model', '--output', str(output)],
+                                      cwd=ROOT, capture_output=True, text=True)
+            self.assertEqual(packaged.returncode, 0, packaged.stderr)
+            self.assertEqual(community.read_json(output)['run'], item['run'])
+            checked = subprocess.run([sys.executable, '-B', '-m', 's1cogbench', 'check-submissions',
+                                      '--directory', str(submissions)], cwd=ROOT, capture_output=True, text=True)
+            self.assertEqual(checked.returncode, 0, checked.stderr)
+
+    def test_old_package_name_gives_the_same_modules(self):
+        # Shared module objects keep one smoke call budget and one set of discovered extension tasks.
+        import cogjev
+        import cogjev.extensions
+        import cogjev.smoke
+        import s1cogbench
+        from s1cogbench import smoke
+        from s1cogbench.extensions import MODULES
+        self.assertIs(s1cogbench, cogjev)
+        self.assertIs(smoke, cogjev.smoke)
+        self.assertIs(MODULES, cogjev.extensions.MODULES)
+        self.assertEqual(cogjev.extensions.__spec__.name, 'cogjev.extensions')
+
+    def test_old_command_gives_the_same_output_and_exit_code(self):
+        new, old = (subprocess.run([sys.executable, '-B', '-m', name, 'list'], cwd=ROOT,
+                                   capture_output=True, text=True) for name in ('cogjev', 's1cogbench'))
+        self.assertEqual(new.returncode, 0, new.stderr)
+        self.assertEqual((old.returncode, old.stdout), (new.returncode, new.stdout))
+        self.assertIn('python -m cogjev', old.stderr)
 
     def test_smoke_and_partial_runs_are_not_packaged(self):
         item, record = fixture()

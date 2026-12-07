@@ -32,7 +32,7 @@ The active seven-model result release is dated 2026-11-10. The original five-mod
 ## Citation
 
 ```bibtex
-@misc{hou2026s1cogbench,
+@misc{hou2026cogjev,
   title         = {{CogJev}: What System One Decision Models Can and Cannot Do on Cognitive Experiments},
   author        = {Hou, Dengzhe and Yamada, Kazunori D},
   year          = {2026},

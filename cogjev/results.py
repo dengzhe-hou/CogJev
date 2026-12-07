@@ -10,8 +10,8 @@ import math
 from pathlib import Path
 import statistics
 
-from s1cogbench.modes import PROBABILITY_METRICS
-from s1cogbench.planning import effective_action_rule, comparison_context
+from cogjev.modes import PROBABILITY_METRICS
+from cogjev.planning import effective_action_rule, comparison_context
 
 COLUMNS = ['row_id', 'task', 'model', 'protocol', 'mode', 'metric', 'metric_variant', 'scope',
            'target', 'unit', 'aggregation', 'n', 'n_raw', 'steps', 'value_raw', 'value_status',

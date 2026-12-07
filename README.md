@@ -32,8 +32,8 @@ Read the paper on [arXiv](https://arxiv.org/abs/2611.00911). The aggregate resul
 Start with [the new-model guide](docs/ADD_MODEL.md). The plan command lists the original inputs, denominators and adapter requirements without importing a model or reading datasets.
 
 ```bash
-python -m s1cogbench plan --tasks all --json
-python -m s1cogbench plan --adapter my_agent.py --tasks all --json
+python -m cogjev plan --tasks all --json
+python -m cogjev plan --adapter my_agent.py --tasks all --json
 ```
 
 Use [the comparison guide](docs/COMPARISON_GUIDE.md) to distinguish action rules and score targets. [Release scope](docs/RELEASE_SCOPE.md) separates the released aggregate from later manuscript evidence and tooling changes. Existing numeric results are preserved.
@@ -41,6 +41,8 @@ Use [the comparison guide](docs/COMPARISON_GUIDE.md) to distinguish action rules
 ## Quick Start
 
 **Run every mode through its original runner and scorer in about two minutes.** The smoke run makes a few calls per mode with a uniform reference adapter, on one CPU, with no model weights.
+
+CogJev and its command were called S1CogBench and `python -m s1cogbench` until 2026-11-30. The old command still works and runs `python -m cogjev`.
 
 > [!NOTE]
 > Use Python 3.12, as in the commands below. Only a bit-for-bit match with the 2026-10-26 CPU validation needs Python 3.11. Under Python 3.12, 6 of the 27 modes differ from it in the last digits of floats, at most 3e-14 relative, because Python 3.12 made the built-in float `sum()` compensated ([reproduction record](docs/REPRODUCTION.md)).
@@ -57,11 +59,11 @@ python -m pip install -r requirements.txt
 
 ```bash
 python scripts/fetch_public_sources.py all     # public sources at pinned revisions
-python -m s1cogbench doctor                    # which of the 27 modes can run here, and why not
+python -m cogjev doctor                        # which of the 27 modes can run here, and why not
 ```
 
 ```bash
-python -m s1cogbench eval --smoke --output runs/smoke
+python -m cogjev eval --smoke --output runs/smoke
 ```
 
 The last line says `SMOKE PASSED`, or lists the differences in `runs/smoke/smoke_check.json`.
@@ -72,9 +74,9 @@ The last line says `SMOKE PASSED`, or lists the differences in `runs/smoke/smoke
 > `--output` must be a new directory inside the repository, for example `runs/my-model`. The original runners refuse to write anywhere else.
 
 ```bash
-python -m s1cogbench eval --adapter hf:Qwen/Qwen2.5-1.5B-Instruct --device cuda:0 \
+python -m cogjev eval --adapter hf:Qwen/Qwen2.5-1.5B-Instruct --device cuda:0 \
     --tasks all --output runs/qwen2.5-1.5b
-python -m s1cogbench eval --adapter my_agent.py --device cuda:0 --model-label my-model \
+python -m cogjev eval --adapter my_agent.py --device cuda:0 --model-label my-model \
     --tasks all --output runs/my-model
 ```
 
@@ -87,8 +89,8 @@ Add `@<commit>` after the model id to pin a revision, and set `S1_HF_DTYPE=float
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dengzhe-hou/CogJev/blob/main/examples/colab_lite.ipynb)
 
 ```bash
-python -m s1cogbench eval --adapter hf:Qwen/Qwen2.5-1.5B-Instruct --device cuda:0 --tasks lite --output runs/qwen2.5-1.5b-lite
-python -m s1cogbench score runs/qwen2.5-1.5b-lite
+python -m cogjev eval --adapter hf:Qwen/Qwen2.5-1.5B-Instruct --device cuda:0 --tasks lite --output runs/qwen2.5-1.5b-lite
+python -m cogjev score runs/qwen2.5-1.5b-lite
 ```
 
 ## Reliability against uniform choice
@@ -112,10 +114,10 @@ Evaluate your model, compare its `results.json` locally on the [project page](ht
 
 ```bash
 # Fill examples/submission_metadata.json and save it as runs/my-model/metadata.json.
-python -m s1cogbench package --run runs/my-model \
+python -m cogjev package --run runs/my-model \
     --metadata runs/my-model/metadata.json --id my-model-20261111 \
     --output submissions/my-model-20261111.json
-python -m s1cogbench check-submissions
+python -m cogjev check-submissions
 ```
 
 Open a GitHub pull request with the submission JSON. After maintainer review and merge, the leaderboard updates automatically. Each task and action rule is compared separately using the original metric. Maintainer result snapshots are versioned, and no overall cognitive score is added. Read [the submission guide](docs/SUBMIT_RESULTS.md) for evidence and data-sharing requirements.
@@ -126,7 +128,7 @@ The 24 paper tasks stay fixed, and new paradigms join a separate extension track
 
 ```bash
 cp -r extensions/_template extensions/my_task      # then fill in TASK and load_trials()
-python -m s1cogbench eval --smoke --tasks my_task --output runs/my-task-smoke
+python -m cogjev eval --smoke --tasks my_task --output runs/my-task-smoke
 ```
 
 Read [the task guide](docs/ADD_TASK.md) for the review criteria, and [CONTRIBUTING.md](CONTRIBUTING.md) for all ways to contribute. To suggest a paradigm without writing code, open a [paradigm proposal](https://github.com/dengzhe-hou/CogJev/issues/new?template=propose_paradigm.yml). To report an error in the documentation, code, data, results or leaderboard, open an [error report](https://github.com/dengzhe-hou/CogJev/issues/new?template=correction.yml).
@@ -225,7 +227,7 @@ Each reference keeps its own target, fit and provenance. A human-action NLL is n
 
 Each main folder has a README that explains its files.
 
-**Use the benchmark.** [`s1cogbench/`](s1cogbench/) is the command line that lists, plans, checks, runs and packages evaluations. [`examples/templates/`](examples/templates/) has adapter templates for your own model, [`examples/colab_lite.ipynb`](examples/colab_lite.ipynb) runs the lite targets in Colab, and [`docs/`](docs/) has the guides.
+**Use the benchmark.** [`cogjev/`](cogjev/) is the command line that lists, plans, checks, runs and packages evaluations. [`examples/templates/`](examples/templates/) has adapter templates for your own model, [`examples/colab_lite.ipynb`](examples/colab_lite.ipynb) runs the lite targets in Colab, and [`docs/`](docs/) has the guides.
 
 **Share results and tasks.** [`submissions/`](submissions/) holds community result files, and [`extensions/`](extensions/) holds contributed tasks outside the paper suite.
 

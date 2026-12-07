@@ -1,13 +1,13 @@
 # Community result
 
-Add the JSON produced by `python -m s1cogbench package` under `submissions/` and retain the original run locally. Follow [the submission guide](https://github.com/dengzhe-hou/CogJev/blob/main/docs/SUBMIT_RESULTS.md).
+Add the JSON produced by `python -m cogjev package` under `submissions/` and retain the original run locally. Follow [the submission guide](https://github.com/dengzhe-hou/CogJev/blob/main/docs/SUBMIT_RESULTS.md).
 
 - [ ] The run uses the original full inputs and scorer for each submitted mode.
 - [ ] Checkpoint, code revision, prompt, readout, precision, seeds and hardware are recorded.
 - [ ] Infinite, undefined and invalid outcomes retain the original scoring rules.
 - [ ] Supporting instructions and permitted evidence are linked in `evidence_url`.
 - [ ] No restricted participant inputs, per-item participant outputs, credentials or model weights are included.
-- [ ] `python -m s1cogbench check-submissions` passes.
+- [ ] `python -m cogjev check-submissions` passes.
 
 Describe any protocol differences here. A different protocol must not be presented as a matched leaderboard result.
 

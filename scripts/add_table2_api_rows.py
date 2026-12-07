@@ -7,7 +7,7 @@ VALUES.json holds source_acceptance, accepted_utc, models, cells and references,
 exported from the closed acceptance records of the Table 3 cells. Existing rows
 stay byte for byte: JSON files are rewritten with their original serialization
 and the CSV is only appended to. A new row takes the comparison context of its
-mode's Table 3 primary target (s1cogbench/modes.py), so it groups with the
+mode's Table 3 primary target (cogjev/modes.py), so it groups with the
 accepted open-model rows; a cell's own protocol replaces the primary one where
 the run used another history. A marker cell (n.a., part., n.e., n.f., canc.,
 inv.) becomes a row with no value whose status names the marker. A cell's n is
@@ -23,7 +23,7 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from s1cogbench.modes import BY_KEY  # noqa: E402
+from cogjev.modes import BY_KEY  # noqa: E402
 
 AGG = ROOT / 'results/aggregate'
 MARKERS = {'n.a.': 'not_applicable_readout', 'part.': 'partial_records_retained', 'n.e.': 'not_evaluated',
@@ -59,7 +59,7 @@ def parse_value(raw, status):
 
 
 def mode_key(entry):
-    """A cell names its mode by key (python -m s1cogbench list) or by its Table 3 row label."""
+    """A cell names its mode by key (python -m cogjev list) or by its Table 3 row label."""
     key = entry.get('mode') or BY_LABEL.get(entry.get('table2_row'))
     if key not in BY_KEY:
         raise ValueError(f'Unknown mode {entry.get("mode")!r} / Table 3 row {entry.get("table2_row")!r}')

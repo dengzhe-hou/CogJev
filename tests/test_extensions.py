@@ -15,9 +15,9 @@ from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from s1cogbench import community, extensions, results, worker
-from s1cogbench.modes import MODES
-from s1cogbench.planning import comparison_context, describe, effective_action_rule
+from cogjev import community, extensions, results, worker
+from cogjev.modes import MODES
+from cogjev.planning import comparison_context, describe, effective_action_rule
 
 FIXTURES = ROOT / 'tests/fixtures/extensions'
 UNIFORM = ROOT / 'examples/uniform_reference_agent.py'
@@ -139,7 +139,7 @@ class ExtensionTests(unittest.TestCase):
                 rows.append(results.row(mode, result, 'fixture-model'))
             self.assertAlmostEqual(rows[0]['value'], math.log(3))
             self.assertEqual(rows[1]['value'], 1.0)
-            files = {'run_config.json': {'smoke': False, 'modes': keys, 's1cogbench_version': 'test',
+            files = {'run_config.json': {'smoke': False, 'modes': keys, 'cogjev_version': 'test',
                                          'action_rule': 'native', 'probability_readout': True},
                      'summary.json': {'modes': 3, 'complete': 3}, 'results.json': {'rows': rows}}
             metadata = {name: 'Synthetic fixture, not measured' for name in community.METADATA}
@@ -165,12 +165,22 @@ class ExtensionTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 community.validate_submission(relabeled)
 
+    def test_former_environment_variable_names_still_apply(self):
+        import cogjev
+        with patch.dict(os.environ, {'S1COGBENCH_EXTENSIONS': 'old'}):
+            os.environ.pop('COGJEV_EXTENSIONS', None)
+            self.assertEqual(cogjev.getenv('EXTENSIONS'), 'old')
+            os.environ['COGJEV_EXTENSIONS'] = 'new'
+            self.assertEqual(cogjev.getenv('EXTENSIONS'), 'new')
+            del os.environ['S1COGBENCH_EXTENSIONS'], os.environ['COGJEV_EXTENSIONS']
+            self.assertEqual(cogjev.getenv('EXTENSIONS', 'default'), 'default')
+
     @unittest.skipUnless(importlib.util.find_spec('torch'), 'the CLI worker imports torch')
     def test_cli_eval_of_extension_tasks(self):
         out = ROOT / 'runs' / f'_test_extensions_{os.getpid()}'
-        env = dict(os.environ, S1COGBENCH_EXTENSIONS=str(FIXTURES), PYTHONDONTWRITEBYTECODE='1')
+        env = dict(os.environ, COGJEV_EXTENSIONS=str(FIXTURES), PYTHONDONTWRITEBYTECODE='1')
         try:
-            done = subprocess.run([sys.executable, '-B', '-m', 's1cogbench', 'eval', '--adapter', str(UNIFORM),
+            done = subprocess.run([sys.executable, '-B', '-m', 'cogjev', 'eval', '--adapter', str(UNIFORM),
                                    '--tasks', 'extensions', '--output', str(out)],
                                   cwd=ROOT, env=env, capture_output=True, text=True)
             self.assertEqual(done.returncode, 0, done.stdout + done.stderr)
@@ -178,7 +188,7 @@ class ExtensionTests(unittest.TestCase):
             self.assertAlmostEqual(rows['toy_choice']['value'], math.log(3))
             self.assertAlmostEqual(rows['toy_report']['value'], .7 / 3)
             self.assertEqual(rows['toy_environment']['value'], 0.0)  # the uniform adapter's native choice is A
-            listed = subprocess.run([sys.executable, '-B', '-m', 's1cogbench', 'list'], cwd=ROOT, env=env,
+            listed = subprocess.run([sys.executable, '-B', '-m', 'cogjev', 'list'], cwd=ROOT, env=env,
                                     capture_output=True, text=True, check=True).stdout
             self.assertIn('Extension tasks (3)', listed)
         finally:

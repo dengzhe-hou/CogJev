@@ -39,11 +39,11 @@ A task whose source scorer is different, or that runs an environment on the mode
 ## Check the task
 
 ```bash
-python -m s1cogbench list                                   # the task appears under Extension tasks
-python -m s1cogbench plan --tasks my_task --json            # comparison context and adapter methods
-python -m s1cogbench doctor --tasks my_task                 # inputs present
-python -m s1cogbench eval --smoke --tasks my_task --output runs/my-task-smoke
-python -m s1cogbench eval --adapter examples/uniform_reference_agent.py \
+python -m cogjev list                                   # the task appears under Extension tasks
+python -m cogjev plan --tasks my_task --json            # comparison context and adapter methods
+python -m cogjev doctor --tasks my_task                 # inputs present
+python -m cogjev eval --smoke --tasks my_task --output runs/my-task-smoke
+python -m cogjev eval --adapter examples/uniform_reference_agent.py \
     --tasks my_task --output runs/my-task-uniform           # full run, the uniform control
 python -m unittest discover -s tests -p 'test_*.py'
 ```

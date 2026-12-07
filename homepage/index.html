@@ -83,13 +83,13 @@
 <pre class="code-block" id="quickstart-code"><code>python3.12 -m venv .venv &amp;&amp; source .venv/bin/activate
 python -m pip install -r requirements.txt
 python scripts/fetch_public_sources.py all
-python -m s1cogbench doctor
-python -m s1cogbench eval --smoke --output runs/smoke
-python -m s1cogbench eval --adapter my_agent.py --device cuda:0 --model-label my-model \
+python -m cogjev doctor
+python -m cogjev eval --smoke --output runs/smoke
+python -m cogjev eval --adapter my_agent.py --device cuda:0 --model-label my-model \
     --tasks all --output runs/my-model
-python -m s1cogbench eval --adapter hf:Qwen/Qwen2.5-1.5B-Instruct --device cuda:0 \
+python -m cogjev eval --adapter hf:Qwen/Qwen2.5-1.5B-Instruct --device cuda:0 \
     --tasks lite --output runs/qwen2.5-1.5b-lite
-python -m s1cogbench score runs/qwen2.5-1.5b-lite</code></pre>
+python -m cogjev score runs/qwen2.5-1.5b-lite</code></pre>
 <p class="copy-row"><button class="text-button" data-copy="quickstart-code">Copy the commands</button></p>
 <ul class="cautions">
 <li>Psych-101-test is gated. Eight modes stop at <code>doctor</code> until you accept its conditions on Hugging Face and run <code>fetch_public_sources.py psych101</code>.</li>

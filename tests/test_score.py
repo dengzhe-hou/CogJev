@@ -2,7 +2,7 @@ import math
 
 import pytest
 
-from s1cogbench.score import Units, interval
+from cogjev.score import Units, interval
 
 
 def units(rows):

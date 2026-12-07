@@ -1,4 +1,4 @@
-"""python -m s1cogbench {list,plan,doctor,eval,package,check-submissions}
+"""python -m cogjev {list,plan,doctor,eval,package,check-submissions}
 
   list    the 27 evaluated modes and the extension tasks, their adapter methods and inputs
   plan    selected modes, adapter contract and action rules without importing the adapter
@@ -19,10 +19,10 @@ import subprocess
 import sys
 import time
 
-from s1cogbench import ROOT, VERSION, results, smoke
-from s1cogbench.extensions import EXTENSION_MODES, select
-from s1cogbench.modes import MODES
-from s1cogbench.planning import describe, effective_action_rule, inspect_adapter, validate_action_rules
+from cogjev import ROOT, VERSION, getenv, results, smoke
+from cogjev.extensions import EXTENSION_MODES, select
+from cogjev.modes import MODES
+from cogjev.planning import describe, effective_action_rule, inspect_adapter, validate_action_rules
 
 UNIFORM = ROOT / 'examples/uniform_reference_agent.py'
 HF_TEMPLATE = ROOT / 'examples/templates/hf_causal_lm_choice.py'
@@ -106,13 +106,13 @@ def link_data_root(data_root, modes):
 
 
 def extra_path():
-    """Directories in S1COGBENCH_EXTRA_PATH, for adapter code outside the active environment."""
-    return [p for p in os.environ.get('S1COGBENCH_EXTRA_PATH', '').split(os.pathsep) if p]
+    """Directories in COGJEV_EXTRA_PATH, for adapter code outside the active environment."""
+    return [p for p in getenv('EXTRA_PATH', '').split(os.pathsep) if p]
 
 
 def adapter_module(path):
     sys.path[:0] = [p for p in extra_path() if p not in sys.path]
-    spec = importlib.util.spec_from_file_location('s1cogbench_adapter_check', path)
+    spec = importlib.util.spec_from_file_location('cogjev_adapter_check', path)
     m = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(m)
     if not callable(getattr(m, 'create_agent', None)):
@@ -150,7 +150,7 @@ def cmd_list(args):
 
 
 def cmd_package(args):
-    from s1cogbench.community import prepare
+    from cogjev.community import prepare
     try:
         item = prepare(args.run, args.metadata, args.id)
     except (ValueError, KeyError, OSError) as exc:
@@ -163,7 +163,7 @@ def cmd_package(args):
 
 
 def cmd_check_submissions(args):
-    from s1cogbench.community import load_submissions
+    from cogjev.community import load_submissions
     try:
         items = load_submissions(args.directory)
     except (ValueError, KeyError, OSError) as exc:
@@ -267,7 +267,7 @@ def cmd_eval(args):
                LITELLM_LOCAL_MODEL_COST_MAP='True', PYTHONPATH=os.pathsep.join([str(ROOT), *extra_path()]))
     env.setdefault('MPLCONFIGDIR', str(out / '.runtime/matplotlib'))
     env.update(spec.env if spec else {})
-    config = {'s1cogbench_version': VERSION, 'started_utc': now(), 'adapter': str(adapter),
+    config = {'cogjev_version': VERSION, 'started_utc': now(), 'adapter': str(adapter),
               'adapter_spec': spec.spec if spec else None,
               'model_label': args.model_label, 'device': args.device, 'action_rule': args.action_rule,
               'threads': args.threads, 'smoke': args.smoke, 'data_root': str(data_root),
@@ -282,7 +282,7 @@ def cmd_eval(args):
     for task in tasks:
         keys = [m.key for m in modes if m.task == task and m.key not in blocked]
         (out / task).mkdir()
-        command = [sys.executable, '-B', '-m', 's1cogbench.worker', '--modes', ','.join(keys),
+        command = [sys.executable, '-B', '-m', 'cogjev.worker', '--modes', ','.join(keys),
                    '--adapter', str(adapter), '--output', str(out), '--device', args.device,
                    '--action-rule', args.action_rule, '--model-label', args.model_label,
                    '--threads', threads] + (['--smoke', '--smoke-calls', str(args.smoke_calls)] if args.smoke else [])
@@ -364,7 +364,7 @@ def smoke_check(out, modes, states, adapter, write_expected, calls):
 
 
 def cmd_score(args):
-    from s1cogbench import score  # numpy is needed only here, not by package or check-submissions
+    from cogjev import score  # numpy is needed only here, not by package or check-submissions
     rows, n = score.score(args.run)
     out = Path(args.run) / 'reliability.json'
     out.write_text(json.dumps({'run': str(args.run), 'reliably_better_than_uniform': n, 'targets': len(score.TARGETS),
@@ -376,7 +376,7 @@ def cmd_score(args):
 
 
 def main(argv=None):
-    p = argparse.ArgumentParser(prog='python -m s1cogbench', description=__doc__,
+    p = argparse.ArgumentParser(prog='python -m cogjev', description=__doc__,
                                 formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = p.add_subparsers(dest='command', required=True)
     sub.add_parser('list', help='List the 27 modes and the extension tasks.').set_defaults(func=cmd_list)
