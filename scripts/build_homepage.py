@@ -18,6 +18,14 @@ sys.path.insert(0, str(ROOT))
 from cogjev.community import build_board
 SITE = ROOT / 'homepage'
 GITHUB = 'https://github.com/dengzhe-hou/CogJev'
+# The leaderboard uses the latest files at their usual URLs. Documentation
+# links into results/aggregate must still serve the original snapshot.
+ARCHIVE_DOWNLOADS = {
+    'table2.json': 'table2_arxiv_20261031.json',
+    'table2.csv': 'table2_arxiv_20261031.csv',
+    'results.json': 'results_aggregate.json',
+    'api_time_cost_per_target.csv': 'api_time_cost_per_target_aggregate.csv',
+}
 PAGE = '''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title} · CogJev</title>
@@ -44,7 +52,8 @@ def site_link(match):
     elif path.endswith('/'):
         target = f'{GITHUB}/tree/main/{repo_path}'
     elif path.startswith('../results/aggregate/'):
-        target = '../data/' + path.split('/')[-1]
+        name = Path(path).name
+        target = '../data/' + ARCHIVE_DOWNLOADS.get(name, name)
     elif path == '../public_sources.json':
         target = '../data/public_sources.json'
     elif path == '../LICENSE':
@@ -76,8 +85,8 @@ def main():
         shutil.copy2(ROOT / 'results/latest' / name, SITE / 'data' / name)
     for name in ['haiku_evaluation.json', 'haiku_uniform_intervals.json', 'haiku_timing.json', 'haiku_profiles.json', 'api_time_cost_per_target.csv', 'haiku_rlwm_curves.csv', 'figure4_rlwm_curves.csv']:
         shutil.copy2(ROOT / 'results/latest' / name, SITE / 'data' / name)
-    shutil.copy2(ROOT / 'results/aggregate/table2.json', SITE / 'data/table2_arxiv_20261031.json')
-    shutil.copy2(ROOT / 'results/aggregate/table2.csv', SITE / 'data/table2_arxiv_20261031.csv')
+    for original, download in ARCHIVE_DOWNLOADS.items():
+        shutil.copy2(ROOT / 'results/aggregate' / original, SITE / 'data' / download)
     catalog = json.loads((SITE / 'data/tasks.json').read_text())
     latest = json.loads((SITE / 'data/results.json').read_text())
     for task in catalog['tasks']:
