@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from cogjev.community import build_board
 SITE = ROOT / 'homepage'
-GITHUB = 'https://github.com/dengzhe-hou/CogJev/blob/main/'
+GITHUB = 'https://github.com/dengzhe-hou/CogJev'
 PAGE = '''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title} · CogJev</title>
@@ -38,8 +38,11 @@ def site_link(match):
         return match.group(0)
     path, _, anchor = link.partition('#')
     anchor = '#' + anchor if anchor else ''
+    repo_path = Path('docs', path).as_posix().removeprefix('docs/../')
     if '/' not in path and path.endswith('.md'):
         target = path[:-3] + '.html'
+    elif path.endswith('/'):
+        target = f'{GITHUB}/tree/main/{repo_path}'
     elif path.startswith('../results/aggregate/'):
         target = '../data/' + path.split('/')[-1]
     elif path == '../public_sources.json':
@@ -47,7 +50,7 @@ def site_link(match):
     elif path == '../LICENSE':
         target = '../LICENSE.txt'
     else:
-        target = GITHUB + str(Path('docs', path).as_posix()).replace('docs/../', '')
+        target = f'{GITHUB}/blob/main/{repo_path}'
     return f'href="{target}{anchor}"'
 
 
